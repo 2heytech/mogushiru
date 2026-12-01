@@ -1,7 +1,7 @@
 {
  "store": "ファミリーマート",
  "site": "https://www.family.co.jp/",
- "fetchedAt": "2026-11-30",
+ "fetchedAt": "2026-12-01",
  "items": [
   {
    "store": "famima",
@@ -16,7 +16,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -31,7 +31,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -46,7 +46,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -61,7 +61,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -76,7 +76,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -91,7 +91,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -106,7 +106,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -121,7 +121,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -136,7 +136,7 @@
     "salt": 0.28
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -151,7 +151,7 @@
     "salt": 0.1
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -166,7 +166,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -181,7 +181,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -196,7 +196,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -211,7 +211,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -226,7 +226,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -241,7 +241,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -256,7 +256,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -271,7 +271,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -286,7 +286,7 @@
     "salt": 0.17
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -301,7 +301,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -316,7 +316,7 @@
     "salt": 0.03
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -331,7 +331,7 @@
     "salt": 0.11
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -346,7 +346,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -361,7 +361,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -376,7 +376,7 @@
     "salt": 0.07
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -391,7 +391,7 @@
     "salt": 0.14
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -406,7 +406,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -421,7 +421,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -436,7 +436,7 @@
     "salt": 0.11
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -451,7 +451,7 @@
     "salt": 0.1
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -466,7 +466,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -481,7 +481,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -496,7 +496,7 @@
     "salt": 0.19
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -511,7 +511,7 @@
     "salt": 0.03
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -526,7 +526,7 @@
     "salt": 0.13
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -541,7 +541,7 @@
     "salt": 0.04
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -556,7 +556,7 @@
     "salt": 0.9
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -571,7 +571,7 @@
     "salt": 0.9
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -586,7 +586,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -601,7 +601,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -616,7 +616,7 @@
     "salt": 1.4
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -631,7 +631,7 @@
     "salt": 0.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -646,7 +646,7 @@
     "salt": 1.6
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -661,7 +661,7 @@
     "salt": 1.4
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -676,7 +676,7 @@
     "salt": 0.6
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -691,7 +691,7 @@
     "salt": 1.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -706,7 +706,7 @@
     "salt": 1.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -721,7 +721,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -736,7 +736,7 @@
     "salt": 0.6
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -751,7 +751,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -766,7 +766,7 @@
     "salt": 1.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -781,7 +781,7 @@
     "salt": 1.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -796,7 +796,7 @@
     "salt": 1.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -811,7 +811,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -826,7 +826,7 @@
     "salt": 1.9
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -841,7 +841,7 @@
     "salt": 2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -856,7 +856,7 @@
     "salt": 1.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -871,7 +871,7 @@
     "salt": 1.4
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -886,7 +886,7 @@
     "salt": 1.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -901,7 +901,7 @@
     "salt": 1.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -916,7 +916,7 @@
     "salt": 1.6
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -931,7 +931,7 @@
     "salt": 0.5
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -946,7 +946,7 @@
     "salt": 0.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -961,7 +961,7 @@
     "salt": 0.004
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -976,7 +976,7 @@
     "salt": 0
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -991,7 +991,7 @@
     "salt": 0.03
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1006,7 +1006,7 @@
     "salt": 0.5
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1021,7 +1021,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1036,7 +1036,7 @@
     "salt": 0.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1051,7 +1051,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1066,7 +1066,7 @@
     "salt": 1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1081,7 +1081,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1096,7 +1096,7 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1111,7 +1111,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1126,7 +1126,7 @@
     "salt": 0.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1246,7 +1246,7 @@
     "salt": 1.4
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1306,7 +1306,7 @@
     "salt": 1.1
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1336,7 +1336,7 @@
     "salt": 0.9
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1351,7 +1351,7 @@
     "salt": 0.7
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1366,7 +1366,7 @@
     "salt": 1.4
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1381,7 +1381,7 @@
     "salt": 1.1
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1396,7 +1396,7 @@
     "salt": 2.1
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1471,7 +1471,7 @@
     "salt": 3.3
    },
    "category": "bento",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1531,7 +1531,7 @@
     "salt": 2.8
    },
    "category": "bento",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1546,7 +1546,7 @@
     "salt": 1.3
    },
    "category": "bento",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1576,7 +1576,7 @@
     "salt": 4
    },
    "category": "bento",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1621,7 +1621,7 @@
     "salt": 3.9
    },
    "category": "bento",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1726,7 +1726,7 @@
     "salt": 4.1
    },
    "category": "bento",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1801,7 +1801,7 @@
     "salt": 3.9
    },
    "category": "bento",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1876,7 +1876,7 @@
     "salt": 5.9
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1921,7 +1921,7 @@
     "salt": 5.3
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1936,7 +1936,7 @@
     "salt": 4
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1951,7 +1951,7 @@
     "salt": 6.8
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -1996,7 +1996,7 @@
     "salt": 3.4
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2011,7 +2011,7 @@
     "salt": 3.5
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2026,7 +2026,7 @@
     "salt": 6
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2056,7 +2056,7 @@
     "salt": 2.6
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2086,7 +2086,7 @@
     "salt": 6.7
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2161,7 +2161,7 @@
     "salt": 3.4
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2176,7 +2176,7 @@
     "salt": 2.9
    },
    "category": "sandwich",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2221,7 +2221,7 @@
     "salt": 1.7
    },
    "category": "sandwich",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2236,7 +2236,7 @@
     "salt": 1.9
    },
    "category": "sandwich",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2251,7 +2251,7 @@
     "salt": 1.6
    },
    "category": "sandwich",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2266,7 +2266,7 @@
     "salt": 1.6
    },
    "category": "sandwich",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2296,7 +2296,7 @@
     "salt": 2.2
    },
    "category": "sandwich",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2341,7 +2341,7 @@
     "salt": 2.4
    },
    "category": "sandwich",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2371,7 +2371,7 @@
     "salt": 3.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2386,7 +2386,7 @@
     "salt": 3.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2401,7 +2401,7 @@
     "salt": 3.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2446,7 +2446,7 @@
     "salt": 2.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2461,7 +2461,7 @@
     "salt": 2.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2476,7 +2476,7 @@
     "salt": 2.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2521,7 +2521,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2536,7 +2536,7 @@
     "salt": 1.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2701,7 +2701,7 @@
     "salt": 3.9
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2746,7 +2746,7 @@
     "salt": 1.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2791,7 +2791,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2806,7 +2806,7 @@
     "salt": 0.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2821,7 +2821,7 @@
     "salt": 2.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2836,7 +2836,7 @@
     "salt": 2.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2881,7 +2881,7 @@
     "salt": 1.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2896,7 +2896,7 @@
     "salt": 2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2911,7 +2911,7 @@
     "salt": 0.11
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2926,7 +2926,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2941,7 +2941,7 @@
     "salt": 0.14
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2956,7 +2956,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2971,7 +2971,7 @@
     "salt": 0.09
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -2986,7 +2986,7 @@
     "salt": 0.12
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3001,7 +3001,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3016,7 +3016,7 @@
     "salt": 0.03
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3031,7 +3031,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3046,7 +3046,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3061,7 +3061,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3076,7 +3076,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3091,7 +3091,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3106,7 +3106,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3121,7 +3121,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3136,7 +3136,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3151,7 +3151,7 @@
     "salt": 0.18
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3166,7 +3166,7 @@
     "salt": 0.18
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3181,7 +3181,7 @@
     "salt": 0.2
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3196,7 +3196,7 @@
     "salt": 0.12
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3211,7 +3211,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3226,7 +3226,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3241,7 +3241,7 @@
     "salt": 0.37
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3256,7 +3256,7 @@
     "salt": 1.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3271,7 +3271,7 @@
     "salt": 0.14
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3286,7 +3286,7 @@
     "salt": 0.09
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3301,7 +3301,7 @@
     "salt": 0.9
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3316,7 +3316,7 @@
     "salt": 0.08
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3331,7 +3331,7 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3346,7 +3346,7 @@
     "salt": 0.2
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3361,7 +3361,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3376,7 +3376,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3391,7 +3391,7 @@
     "salt": 0.11
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3406,7 +3406,7 @@
     "salt": 0.12
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3421,7 +3421,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3436,7 +3436,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3451,7 +3451,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3466,7 +3466,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3481,7 +3481,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3496,7 +3496,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3511,7 +3511,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3526,7 +3526,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3541,7 +3541,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3556,7 +3556,7 @@
     "salt": 0.09
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3571,7 +3571,7 @@
     "salt": 0.27
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3586,7 +3586,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3601,7 +3601,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3616,7 +3616,7 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3631,7 +3631,7 @@
     "salt": 0.4
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3646,7 +3646,7 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3661,7 +3661,7 @@
     "salt": 0.17
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3676,7 +3676,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3691,7 +3691,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3706,7 +3706,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3721,7 +3721,7 @@
     "salt": 1.4
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3736,7 +3736,7 @@
     "salt": 0.8
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3751,7 +3751,7 @@
     "salt": 0.9
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3766,7 +3766,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3781,7 +3781,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3796,7 +3796,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   },
   {
    "store": "famima",
@@ -3811,7 +3811,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-11-30"
+   "fetchedAt": "2026-12-01"
   }
  ]
 }
