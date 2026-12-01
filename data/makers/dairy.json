@@ -1363,25 +1363,6 @@
    "containerMl": 200
   },
   {
-   "jan": "maker-kikkoman-k581529",
-   "name": "キッコーマン 豆乳飲料 ブラックチョコ 200ml",
-   "maker": "キッコーマンソイフーズ",
-   "category": "drink",
-   "url": "https://www.kikkoman.co.jp/products/K58/detail/K581529.html",
-   "basis": "200mlあたり",
-   "servingAmount": 200,
-   "servingUnit": "ml",
-   "energyKcal": 103,
-   "protein": 4.2,
-   "fat": 3.3,
-   "carb": 16.4,
-   "salt": 0.23,
-   "fiber": 4.4,
-   "fetchedAt": "2026-10-14",
-   "note": "上記は 200mlの栄養成分表示です。",
-   "containerMl": 200
-  },
-  {
    "jan": "maker-kikkoman-k581527",
    "name": "キッコーマン 豆乳飲料 プリン 200ml",
    "maker": "キッコーマンソイフーズ",
@@ -7597,22 +7578,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-luna-isey-skyr-skyr-vanilla",
-   "name": "スキル 華やかバニラ 80g",
-   "maker": "日本ルナ",
-   "category": "dairy",
-   "url": "https://www.nipponluna.co.jp/products/isey_skyr/skyr_vanilla.html",
-   "basis": "80g/1個あたり",
-   "servingAmount": 80,
-   "servingUnit": "g",
-   "energyKcal": 71,
-   "protein": 8,
-   "fat": 0.2,
-   "carb": 9.3,
-   "salt": 0.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-luna-vanilla-vanilla",
    "name": "バニラヨーグルト",
    "maker": "日本ルナ",
@@ -9606,12 +9571,12 @@
    "basis": "1本(200ml)あたり",
    "servingAmount": 200,
    "servingUnit": "ml",
-   "energyKcal": 116,
-   "protein": 5.6,
+   "energyKcal": 117,
+   "protein": 5.7,
    "fat": 4.7,
-   "carb": 12.7,
-   "salt": 0.25,
-   "fetchedAt": "2026-10-14",
+   "carb": 13.0,
+   "salt": 0.24,
+   "fetchedAt": "2026-12-01",
    "note": "JAN taken from product page URL"
   },
   {
@@ -9623,12 +9588,12 @@
    "basis": "コップ1杯(200ml)あたり",
    "servingAmount": 200,
    "servingUnit": "ml",
-   "energyKcal": 116,
-   "protein": 5.6,
+   "energyKcal": 117,
+   "protein": 5.7,
    "fat": 4.7,
-   "carb": 12.7,
-   "salt": 0.25,
-   "fetchedAt": "2026-10-14",
+   "carb": 13.0,
+   "salt": 0.24,
+   "fetchedAt": "2026-12-01",
    "note": "JAN taken from product page URL"
   },
   {
@@ -11438,22 +11403,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-morinaga-mtr-caffelatte-10018",
-   "name": "マウントレーニア カフェラッテ シナモンヘーゼルナッツ 240ml",
-   "maker": "森永乳業",
-   "category": "drink",
-   "url": "https://www.morinagamilk.co.jp/products/drink/mtr_caffelatte/10018.html",
-   "basis": "1本(240ml)当たり",
-   "servingAmount": 240,
-   "servingUnit": "ml",
-   "energyKcal": 144,
-   "protein": 6,
-   "fat": 3.5,
-   "carb": 22.2,
-   "salt": 0.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-morinaga-mtr-caffelatte-30",
    "name": "マウントレーニア カフェラッテ ノンシュガー 240ml",
    "maker": "森永乳業",
@@ -11745,38 +11694,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-morinaga-lipton-9986",
-   "name": "リプトン 白桃烏龍ティーエード 240ml",
-   "maker": "森永乳業",
-   "category": "drink",
-   "url": "https://www.morinagamilk.co.jp/products/drink/lipton/9986.html",
-   "basis": "1本(240ml)当たり",
-   "servingAmount": 240,
-   "servingUnit": "ml",
-   "energyKcal": 91,
-   "protein": 0,
-   "fat": 0,
-   "carb": 22.7,
-   "salt": 0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-morinaga-lipton-10097",
-   "name": "リプトン 蜜芋ミルクティー 450ml",
-   "maker": "森永乳業",
-   "category": "drink",
-   "url": "https://www.morinagamilk.co.jp/products/drink/lipton/10097.html",
-   "basis": "コップ1杯(200ml)当たり",
-   "servingAmount": 200,
-   "servingUnit": "ml",
-   "energyKcal": 90,
-   "protein": 1.5,
-   "fat": 1.2,
-   "carb": 18.2,
-   "salt": 0.074,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-morinaga-eiyoumilk-9860",
    "name": "森永の栄養ミルク 125ml",
    "maker": "森永乳業",
@@ -11881,12 +11798,12 @@
    "basis": "1本330ml当たり",
    "servingAmount": 330,
    "servingUnit": "ml",
-   "energyKcal": 140,
-   "protein": 20.4,
+   "energyKcal": 138,
+   "protein": 20.2,
    "fat": 0,
-   "carb": 14.6,
+   "carb": 14.4,
    "salt": 0.3,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-morinaga-kokusan-tofu-6979",
@@ -12960,14 +12877,14 @@
    "maker": "相模屋食料",
    "category": "side",
    "url": "https://www.sagamiya-kk.co.jp/products/tofusoup_clam_chowder.html",
-   "basis": "1食(豆腐300g、ソース25g)あたり",
-   "energyKcal": 224,
-   "protein": 16.6,
-   "fat": 12,
-   "carb": 12.7,
-   "salt": 2.1,
+   "basis": "製品1食(豆腐250g、ソース25g)あたり",
+   "energyKcal": 201,
+   "protein": 12.9,
+   "fat": 11.6,
+   "carb": 11.8,
+   "salt": 2.2,
    "fiber": 1.3,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-sagamiya-tofusoup-pumpkin",
@@ -13005,14 +12922,14 @@
    "maker": "相模屋食料",
    "category": "side",
    "url": "https://www.sagamiya-kk.co.jp/products/tofusoup_ebi_bisque.html",
-   "basis": "製品1食(豆腐300g、ソース25g)あたり",
-   "energyKcal": 205,
-   "protein": 16.3,
+   "basis": "製品1食(豆腐250g、ソース25g)あたり",
+   "energyKcal": 193,
+   "protein": 13.8,
    "fat": 10.7,
-   "carb": 11.4,
-   "salt": 2.5,
+   "carb": 11.0,
+   "salt": 2.6,
    "fiber": 1.3,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-sagamiya-ka-h-hamaguri-sundubu",
@@ -16605,6 +16522,31 @@
    "name": "森永マミー 1日不足分の鉄分 240ml",
    "maker": "森永乳業",
    "reason": "公式の商品ページがなくなった（HTTP 404、2026-11-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.morinagamilk.co.jp/products/drink/mammy/9765.html"
+  },
+  {
+   "name": "キッコーマン 豆乳飲料 ブラックチョコ 200ml",
+   "maker": "キッコーマンソイフーズ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.kikkoman.co.jp/products/K58/detail/K581529.html"
+  },
+  {
+   "name": "スキル 華やかバニラ 80g",
+   "maker": "日本ルナ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nipponluna.co.jp/products/isey_skyr/skyr_vanilla.html"
+  },
+  {
+   "name": "マウントレーニア カフェラッテ シナモンヘーゼルナッツ 240ml",
+   "maker": "森永乳業",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.morinagamilk.co.jp/products/drink/mtr_caffelatte/10018.html"
+  },
+  {
+   "name": "リプトン 白桃烏龍ティーエード 240ml",
+   "maker": "森永乳業",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.morinagamilk.co.jp/products/drink/lipton/9986.html"
+  },
+  {
+   "name": "リプトン 蜜芋ミルクティー 450ml",
+   "maker": "森永乳業",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.morinagamilk.co.jp/products/drink/lipton/10097.html"
   }
  ]
 }

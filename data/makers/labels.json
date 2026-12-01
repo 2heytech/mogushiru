@@ -1008,13 +1008,14 @@
    "basis": "1個当り",
    "servingAmount": 140,
    "servingUnit": "ml",
-   "energyKcal": 147,
+   "energyKcal": 158,
    "protein": 2.3,
-   "fat": 6.5,
-   "carb": 19.9,
+   "fat": 7.1,
+   "carb": 21.2,
    "salt": 0.12,
-   "fetchedAt": "2026-10-11",
-   "containerMl": 140
+   "fetchedAt": "2026-12-01",
+   "containerMl": 140,
+   "note": "2026-12-01時点の公式ページは秋冬限定の「濃い品質」の値"
   },
   {
    "jan": "4902102137089",
@@ -2001,12 +2002,12 @@
    "basis": "100gあたり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 252,
-   "protein": 14.3,
-   "fat": 20.2,
-   "carb": 3.2,
-   "salt": 3.1,
-   "fetchedAt": "2026-10-12",
+   "energyKcal": 251,
+   "protein": 15.0,
+   "fat": 20.0,
+   "carb": 2.7,
+   "salt": 2.7,
+   "fetchedAt": "2026-12-01",
    "note": "ページに内容量の記載なし"
   },
   {
@@ -2051,12 +2052,12 @@
    "basis": "1パック（71g）当たり（推定値）",
    "servingAmount": 71,
    "servingUnit": "g",
-   "energyKcal": 203,
-   "protein": 9.6,
-   "fat": 16.8,
-   "carb": 3.3,
-   "salt": 1.8,
-   "fetchedAt": "2026-10-12"
+   "energyKcal": 220,
+   "protein": 9.2,
+   "fat": 18.7,
+   "carb": 3.6,
+   "salt": 1.6,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-asanofresh-roast-ham",
@@ -4045,13 +4046,13 @@
    "basis": "１粒 （標準３．９g） 当たり",
    "servingAmount": 3.9,
    "servingUnit": "g",
-   "energyKcal": 23,
+   "energyKcal": 24,
    "protein": 0.3,
-   "fat": 1.5,
+   "fat": 1.6,
    "carb": 2.0,
    "salt": 0.01,
    "note": "表示は推定値",
-   "fetchedAt": "2026-10-12"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "4902888116209",
@@ -4094,12 +4095,13 @@
    "url": "https://www.lotte.co.jp/products/catalogue/ice/01/detail01.html",
    "basis": "1個当り",
    "containerMl": 190,
-   "energyKcal": 230,
-   "protein": 3.2,
-   "fat": 11.4,
-   "carb": 28.6,
-   "salt": 0.17,
-   "fetchedAt": "2026-10-12"
+   "energyKcal": 198,
+   "protein": 2.8,
+   "fat": 9.8,
+   "carb": 24.7,
+   "salt": 0.14,
+   "fetchedAt": "2026-12-01",
+   "note": "2026-12-01時点の公式ページは期間限定の「濃い品質」の値"
   },
   {
    "jan": "maker-lotte-koala-choco-48",

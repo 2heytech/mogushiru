@@ -4355,13 +4355,13 @@
    "basis": "1袋50g当り",
    "servingAmount": 50,
    "servingUnit": "g",
-   "energyKcal": 43,
-   "protein": 9.7,
-   "fat": 0.4,
-   "carb": 0.2,
+   "energyKcal": 35,
+   "protein": 8.7,
+   "fat": 0.3,
+   "carb": 0.1,
    "salt": 0.6,
    "fiber": 0.2,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "4901133121760",
@@ -8643,22 +8643,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-sugiyo-49928",
-   "name": "素材の味 えだまめ 4枚",
-   "maker": "スギヨ",
-   "category": "ingredient",
-   "url": "https://www.sugiyo.co.jp/product/49928/",
-   "basis": "製品4枚（標準100g）当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 207,
-   "protein": 13.3,
-   "fat": 11.6,
-   "carb": 12.3,
-   "salt": 1.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-sugiyo-49834",
    "name": "素材の味 ごぼう 90g",
    "maker": "スギヨ",
@@ -8672,22 +8656,6 @@
    "fat": 6.0,
    "carb": 19.4,
    "salt": 1.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-sugiyo-49929",
-   "name": "素材の味 れんこん 4枚",
-   "maker": "スギヨ",
-   "category": "ingredient",
-   "url": "https://www.sugiyo.co.jp/product/49929/",
-   "basis": "〈製品4枚（標準100ｇ）当たり〉",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 132,
-   "protein": 8.7,
-   "fat": 3.8,
-   "carb": 15.7,
-   "salt": 1.8,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -9949,12 +9917,12 @@
    "basis": "100g当たり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 192,
-   "protein": 4.7,
-   "fat": 5.6,
-   "carb": 30.7,
-   "salt": 1.1,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 191,
+   "protein": 4.5,
+   "fat": 5.4,
+   "carb": 31.2,
+   "salt": 1.2,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "4902130134890",
@@ -10765,12 +10733,12 @@
    "basis": "1個当たり(34g)",
    "servingAmount": 34,
    "servingUnit": "g",
-   "energyKcal": 73,
-   "protein": 1.4,
-   "fat": 4.2,
-   "carb": 7.3,
+   "energyKcal": 70,
+   "protein": 1.6,
+   "fat": 4.5,
+   "carb": 5.7,
    "salt": 0.4,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "4902130303333",
@@ -15755,22 +15723,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-primaham-0125",
-   "name": "ギルティ ソーセージ ハバネロガーリックマヨ （悪魔のブラック）",
-   "maker": "プリマハム",
-   "category": "ingredient",
-   "url": "https://www.primaham.co.jp/products/detail/0125.html",
-   "basis": "100ｇ当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 393,
-   "protein": 10.0,
-   "fat": 37.5,
-   "carb": 3.8,
-   "salt": 2.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-primaham-0122",
    "name": "ギルティ 厚切りベーコン ガーリックバター",
    "maker": "プリマハム",
@@ -17212,22 +17164,6 @@
    "fat": 30.8,
    "carb": 2.2,
    "salt": 1.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-primaham-0110",
-   "name": "つまみ豚 炭火焼 豚ハラミ にんにく醤油たれ",
-   "maker": "プリマハム",
-   "category": "side",
-   "url": "https://www.primaham.co.jp/products/detail/0110.html",
-   "basis": "80g当たり",
-   "servingAmount": 80,
-   "servingUnit": "g",
-   "energyKcal": 163,
-   "protein": 12.9,
-   "fat": 9.0,
-   "carb": 7.7,
-   "salt": 2.2,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -19127,22 +19063,6 @@
    "fat": 2.6,
    "carb": 2.8,
    "salt": 0.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4970050013403",
-   "name": "笹竹 ちくわ 4本",
-   "maker": "一正蒲鉾",
-   "category": "ingredient",
-   "url": "https://www.ichimasa.co.jp/products/products_item.asp?id=1052",
-   "basis": "1本(約20g)当たり",
-   "servingAmount": 20,
-   "servingUnit": "g",
-   "energyKcal": 26,
-   "protein": 2.4,
-   "fat": 0.4,
-   "carb": 3.3,
-   "salt": 0.4,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -21111,13 +21031,13 @@
    "basis": "100g当たり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 190,
-   "protein": 12.2,
-   "fat": 5.9,
-   "carb": 22.1,
-   "salt": 1.6,
+   "energyKcal": 198,
+   "protein": 12.4,
+   "fat": 7.6,
+   "carb": 19.9,
+   "salt": 1.8,
    "sodiumMg": 642,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-marudai-00254",
@@ -21505,13 +21425,13 @@
    "basis": "100g当たり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 190,
-   "protein": 12.2,
-   "fat": 5.9,
-   "carb": 22.1,
-   "salt": 1.6,
+   "energyKcal": 198,
+   "protein": 12.4,
+   "fat": 7.6,
+   "carb": 19.9,
+   "salt": 1.8,
    "sodiumMg": 642,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-marudai-00228",
@@ -22311,15 +22231,15 @@
    "maker": "伊藤ハム",
    "category": "ingredient",
    "url": "https://www.itoham.co.jp/product/product/detail.html?pdid=1",
-   "basis": "1パック（91g）当たり（推定値）",
-   "servingAmount": 91,
+   "basis": "1パック（82g）当たり（推定値）",
+   "servingAmount": 82,
    "servingUnit": "g",
-   "energyKcal": 99,
-   "protein": 16.4,
-   "fat": 1.9,
-   "carb": 4.0,
-   "salt": 2.7,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 89,
+   "protein": 14.8,
+   "fat": 1.7,
+   "carb": 3.5,
+   "salt": 2.4,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-462",
@@ -22455,15 +22375,15 @@
    "maker": "伊藤ハム",
    "category": "ingredient",
    "url": "https://www.itoham.co.jp/product/product/detail.html?pdid=53",
-   "basis": "1パック（79g）当たり（推定値）",
-   "servingAmount": 79,
+   "basis": "1パック（71g）当たり（推定値）",
+   "servingAmount": 71,
    "servingUnit": "g",
-   "energyKcal": 221,
-   "protein": 9.6,
-   "fat": 18.9,
-   "carb": 3.2,
-   "salt": 1.7,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 199,
+   "protein": 8.6,
+   "fat": 17.0,
+   "carb": 2.9,
+   "salt": 1.5,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-1243",
@@ -22731,12 +22651,12 @@
    "basis": "100g当たり（推定値）",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 286,
-   "protein": 13.5,
-   "fat": 23.6,
-   "carb": 4.8,
-   "salt": 2.5,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 310,
+   "protein": 12.9,
+   "fat": 26.4,
+   "carb": 5.1,
+   "salt": 2.3,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-1278",
@@ -22747,12 +22667,12 @@
    "basis": "100g当たり（推定値）",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 286,
-   "protein": 13.5,
-   "fat": 23.6,
-   "carb": 4.8,
-   "salt": 2.5,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 310,
+   "protein": 12.9,
+   "fat": 26.4,
+   "carb": 5.1,
+   "salt": 2.3,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-57",
@@ -23490,12 +23410,12 @@
    "basis": "1パック（162g）当たり（推定値）",
    "servingAmount": 162,
    "servingUnit": "g",
-   "energyKcal": 105,
-   "protein": 5.1,
-   "fat": 1.5,
+   "energyKcal": 104,
+   "protein": 5.2,
+   "fat": 1.3,
    "carb": 17.8,
-   "salt": 2.5,
-   "fetchedAt": "2026-10-14"
+   "salt": 2.6,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-1485",
@@ -23535,15 +23455,15 @@
    "maker": "伊藤ハム",
    "category": "side",
    "url": "https://www.itoham.co.jp/product/product/detail.html?pdid=600",
-   "basis": "1パック（205ｇ）当たり（推定値）",
-   "servingAmount": 205,
+   "basis": "1パック（230g）当たり（推定値）",
+   "servingAmount": 230,
    "servingUnit": "g",
-   "energyKcal": 72,
-   "protein": 4.5,
-   "fat": 2.7,
-   "carb": 7.5,
-   "salt": 3.5,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 51,
+   "protein": 4.6,
+   "fat": 0.9,
+   "carb": 6.2,
+   "salt": 3.3,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-1439",
@@ -24141,12 +24061,12 @@
    "basis": "1袋（155g）当たり（推定値）",
    "servingAmount": 155,
    "servingUnit": "g",
-   "energyKcal": 244,
-   "protein": 12.9,
-   "fat": 10.2,
-   "carb": 25.1,
-   "salt": 2.5,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 241,
+   "protein": 10.5,
+   "fat": 9.1,
+   "carb": 29.2,
+   "salt": 2.9,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-1438",
@@ -24157,12 +24077,12 @@
    "basis": "1パック（130g）当たり（推定値）",
    "servingAmount": 130,
    "servingUnit": "g",
-   "energyKcal": 166,
-   "protein": 10.1,
-   "fat": 3.5,
-   "carb": 23.4,
+   "energyKcal": 185,
+   "protein": 8.5,
+   "fat": 6.1,
+   "carb": 24.0,
    "salt": 2.4,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-itoham-17831",
@@ -24676,13 +24596,14 @@
    "maker": "味の素冷凍食品",
    "category": "bento",
    "url": "https://www.ffa.ajinomoto.com/products/detail/id/97",
-   "basis": "1/2袋（290g）当たり",
-   "energyKcal": 515,
-   "protein": 11.0,
-   "fat": 15.0,
-   "carb": 84.0,
-   "salt": 3.8,
-   "fetchedAt": "2026-10-14"
+   "basis": "100g当たり",
+   "energyKcal": 178,
+   "protein": 3.8,
+   "fat": 5.2,
+   "carb": 29,
+   "salt": 1.3,
+   "fetchedAt": "2026-12-01",
+   "servingAmount": 100
   },
   {
    "jan": "4901001572618",
@@ -25779,14 +25700,14 @@
    "name": "Pizza Feliceria®（ピッツァ フェリッチェリア） コーンピザ",
    "maker": "日本ハム",
    "category": "bread",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=24216",
+   "url": "https://www.nipponham.co.jp/products/processed_foods/bread_pizza/24216/",
    "basis": "１枚当たり",
-   "energyKcal": 355,
-   "protein": 10.3,
-   "fat": 12.5,
-   "carb": 50.2,
-   "salt": 1.7,
-   "fetchedAt": "2026-10-14",
+   "energyKcal": 330,
+   "protein": 9.9,
+   "fat": 11.9,
+   "carb": 45.9,
+   "salt": 1.8,
+   "fetchedAt": "2026-12-01",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より"
   },
   {
@@ -25794,14 +25715,14 @@
    "name": "Pizza Feliceria®（ピッツァ フェリッチェリア） ソーセージピザ",
    "maker": "日本ハム",
    "category": "bread",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=20493",
+   "url": "https://www.nipponham.co.jp/products/processed_foods/bread_pizza/20493/",
    "basis": "１枚当たり",
-   "energyKcal": 298,
-   "protein": 10.8,
-   "fat": 9.6,
-   "carb": 42.2,
-   "salt": 1.6,
-   "fetchedAt": "2026-10-14",
+   "energyKcal": 294,
+   "protein": 11.2,
+   "fat": 10.3,
+   "carb": 39.0,
+   "salt": 1.7,
+   "fetchedAt": "2026-12-01",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より"
   },
   {
@@ -25809,14 +25730,14 @@
    "name": "Pizza Feliceria®（ピッツァ フェリッチェリア） チーズピザ",
    "maker": "日本ハム",
    "category": "bread",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=21224",
+   "url": "https://www.nipponham.co.jp/products/processed_foods/bread_pizza/21224/",
    "basis": "1枚当たり",
-   "energyKcal": 335,
-   "protein": 10.3,
-   "fat": 13.8,
-   "carb": 42.4,
-   "salt": 1.4,
-   "fetchedAt": "2026-10-14",
+   "energyKcal": 320,
+   "protein": 10.2,
+   "fat": 13.6,
+   "carb": 39.3,
+   "salt": 1.5,
+   "fetchedAt": "2026-12-01",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より"
   },
   {
@@ -25824,14 +25745,14 @@
    "name": "Pizza Feliceria®（ピッツァ フェリッチェリア） マルゲリータ",
    "maker": "日本ハム",
    "category": "bread",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=20492",
+   "url": "https://www.nipponham.co.jp/products/processed_foods/bread_pizza/20492/",
    "basis": "1枚当たり",
-   "energyKcal": 313,
-   "protein": 10.9,
-   "fat": 10.5,
-   "carb": 43.6,
+   "energyKcal": 300,
+   "protein": 11.0,
+   "fat": 9.5,
+   "carb": 42.5,
    "salt": 1.6,
-   "fetchedAt": "2026-10-14",
+   "fetchedAt": "2026-12-01",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より"
   },
   {
@@ -27097,16 +27018,16 @@
    "name": "たれづけ竜田揚げ",
    "maker": "日本ハム",
    "category": "side",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=1829",
-   "basis": "1個（標準17g）あたり",
-   "servingAmount": 17,
+   "url": "https://www.nipponham.co.jp/products/processed_foods/frozen/fly/6804/",
+   "basis": "1個（標準16g）あたり",
+   "servingAmount": 16,
    "servingUnit": "g",
-   "energyKcal": 39,
-   "protein": 1.5,
+   "energyKcal": 37,
+   "protein": 1.6,
    "fat": 1.9,
-   "carb": 3.9,
+   "carb": 3.3,
    "salt": 0.3,
-   "fetchedAt": "2026-10-14",
+   "fetchedAt": "2026-12-01",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より"
   },
   {
@@ -28073,16 +27994,16 @@
    "name": "和風おろしハンバーグ",
    "maker": "日本ハム",
    "category": "side",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=19416",
-   "basis": "1個（85g）あたり",
-   "servingAmount": 85,
+   "url": "https://www.nipponham.co.jp/products/processed_foods/hamburger/19416/",
+   "basis": "1個（82g）あたり",
+   "servingAmount": 82,
    "servingUnit": "g",
-   "energyKcal": 141,
-   "protein": 8.0,
-   "fat": 6.7,
-   "carb": 12.2,
-   "salt": 1.5,
-   "fetchedAt": "2026-10-14",
+   "energyKcal": 124,
+   "protein": 9.7,
+   "fat": 6.0,
+   "carb": 7.7,
+   "salt": 1.3,
+   "fetchedAt": "2026-12-01",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より"
   },
   {
@@ -28388,23 +28309,6 @@
    "fat": 17.0,
    "carb": 10.6,
    "salt": 2.9,
-   "fetchedAt": "2026-10-14",
-   "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より; 一覧の1行目の表示（別添品・他構成品は含まない）"
-  },
-  {
-   "jan": "maker-nipponham-24729",
-   "name": "水餃子",
-   "maker": "日本ハム",
-   "category": "side",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=24729",
-   "basis": "餃子1パック(156g)12個当たり",
-   "servingAmount": 156,
-   "servingUnit": "g",
-   "energyKcal": 274,
-   "protein": 12.9,
-   "fat": 3.1,
-   "carb": 48.7,
-   "salt": 2.6,
    "fetchedAt": "2026-10-14",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より; 一覧の1行目の表示（別添品・他構成品は含まない）"
   },
@@ -28818,16 +28722,16 @@
    "name": "若鶏塩竜田揚げ",
    "maker": "日本ハム",
    "category": "side",
-   "url": "https://www.nipponham.co.jp/topics_detail1/id=20230",
-   "basis": "1個（標準16g）あたり",
-   "servingAmount": 16,
+   "url": "https://www.nipponham.co.jp/products/processed_foods/frozen/fly/20230/",
+   "basis": "1個（標準15g）あたり",
+   "servingAmount": 15,
    "servingUnit": "g",
-   "energyKcal": 43,
+   "energyKcal": 40,
    "protein": 1.9,
    "fat": 2.5,
-   "carb": 3.1,
+   "carb": 2.5,
    "salt": 0.3,
-   "fetchedAt": "2026-10-14",
+   "fetchedAt": "2026-12-01",
    "note": "数値は公式「栄養成分・アレルギー情報一覧」(https://www.nipponham.co.jp/products/ingredients_list/)より"
   },
   {
@@ -30593,23 +30497,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-ishii-8210418",
-   "name": "1.5倍ミートボール 180ｇ（固形量115ｇ）",
-   "maker": "石井食品",
-   "category": "side",
-   "url": "https://shop.directishii.net/shop/g/g8210418/",
-   "basis": "1袋 （180g）当たり",
-   "servingAmount": 180,
-   "servingUnit": "g",
-   "energyKcal": 291,
-   "protein": 12.6,
-   "fat": 15.3,
-   "carb": 26.0,
-   "salt": 2.4,
-   "fetchedAt": "2026-10-14",
-   "note": "公式オンラインストアの商品ページ（複数袋セット販売ページの1袋当たり表示）"
-  },
-  {
    "jan": "maker-ishii-8210044",
    "name": "カレーミートボール 120ｇ（固形量75ｇ）",
    "maker": "石井食品",
@@ -31325,12 +31212,12 @@
    "basis": "100g当たり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 237,
-   "protein": 6.5,
-   "fat": 9.6,
+   "energyKcal": 243,
+   "protein": 6.3,
+   "fat": 10.4,
    "carb": 31.1,
-   "salt": 1.1,
-   "fetchedAt": "2026-10-14"
+   "salt": 1.3,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-yonekyu-567",
@@ -31570,22 +31457,6 @@
    "fat": 5.6,
    "carb": 24.2,
    "salt": 1.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-yonekyu-589",
-   "name": "レンジで簡単大きなロールキャベツ",
-   "maker": "米久",
-   "category": "side",
-   "url": "https://www.yonekyu.co.jp/product/detail.html?pdid=589",
-   "basis": "100g当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 76,
-   "protein": 5.2,
-   "fat": 4.0,
-   "carb": 4.7,
-   "salt": 0.6,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -34212,6 +34083,46 @@
    "name": "ロース生ハムツインパック 期間限定10％増量",
    "maker": "米久",
    "reason": "公式の商品ページがなくなった（HTTP 404、2026-11-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.yonekyu.co.jp/product/detail.html?pdid=40"
+  },
+  {
+   "name": "素材の味 えだまめ 4枚",
+   "maker": "スギヨ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.sugiyo.co.jp/product/49928/"
+  },
+  {
+   "name": "素材の味 れんこん 4枚",
+   "maker": "スギヨ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.sugiyo.co.jp/product/49929/"
+  },
+  {
+   "name": "ギルティ ソーセージ ハバネロガーリックマヨ （悪魔のブラック）",
+   "maker": "プリマハム",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.primaham.co.jp/products/detail/0125.html"
+  },
+  {
+   "name": "つまみ豚 炭火焼 豚ハラミ にんにく醤油たれ",
+   "maker": "プリマハム",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.primaham.co.jp/products/detail/0110.html"
+  },
+  {
+   "name": "笹竹 ちくわ 4本",
+   "maker": "一正蒲鉾",
+   "reason": "公式の商品ページがなくなった（https://www.ichimasa.co.jp/products/search.asp に転送、2026-12-01確認）ため外した https://www.ichimasa.co.jp/products/products_item.asp?id=1052"
+  },
+  {
+   "name": "水餃子",
+   "maker": "日本ハム",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nipponham.co.jp/topics_detail1/id=24729"
+  },
+  {
+   "name": "1.5倍ミートボール 180ｇ（固形量115ｇ）",
+   "maker": "石井食品",
+   "reason": "公式の通販ページに「販売終了か、ただ今お取扱いできない商品」と出る（2026-12-01確認）ため外した https://shop.directishii.net/shop/g/g8210418/"
+  },
+  {
+   "name": "レンジで簡単大きなロールキャベツ",
+   "maker": "米久",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.yonekyu.co.jp/product/detail.html?pdid=589"
   }
  ]
 }

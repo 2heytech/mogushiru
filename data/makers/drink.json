@@ -4771,22 +4771,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-dydo-1217",
-   "name": "ダイドー TOMORROW X TOGETHER （トゥモローバイトゥギャザー） グリーンアップルウォーター 250g",
-   "maker": "ダイドードリンコ",
-   "category": "drink",
-   "url": "https://www.dydo.co.jp/products/detail/1217/",
-   "basis": "100g当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 20,
-   "protein": 0,
-   "fat": 0,
-   "carb": 5,
-   "salt": 0.04,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-dydo-1236",
    "name": "ダイドー おいしい麦茶 600ml",
    "maker": "ダイドードリンコ",
@@ -5771,23 +5755,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-dydo-1136",
-   "name": "復刻堂 バナナオ・レ 430ml",
-   "maker": "ダイドードリンコ",
-   "category": "drink",
-   "url": "https://www.dydo.co.jp/products/detail/1136/",
-   "basis": "100ml当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "containerMl": 430,
-   "energyKcal": 29,
-   "protein": 0.8,
-   "fat": 0.6,
-   "carb": 5,
-   "salt": 0.04,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-dydo-1067",
    "name": "復刻堂 フルーツオ・レ 280ml",
    "maker": "ダイドードリンコ",
@@ -5835,39 +5802,6 @@
    "fat": 0,
    "carb": 8.7,
    "salt": 0.05,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-dydo-1192",
-   "name": "日本のおいしい天然水 スパークリング 500ml",
-   "maker": "ダイドードリンコ",
-   "category": "drink",
-   "url": "https://www.dydo.co.jp/products/detail/1192/",
-   "basis": "100ml当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "containerMl": 500,
-   "energyKcal": 0,
-   "protein": 0,
-   "fat": 0,
-   "carb": 0,
-   "salt": 0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-dydo-1214",
-   "name": "旨辛ユッケジャンクッパ風スープ 185g",
-   "maker": "ダイドードリンコ",
-   "category": "drink",
-   "url": "https://www.dydo.co.jp/products/detail/1214/",
-   "basis": "100g当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 16,
-   "protein": 0.3,
-   "fat": 0.3,
-   "carb": 3,
-   "salt": 0.78,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -6002,23 +5936,6 @@
    "fat": 0,
    "carb": 5.2,
    "salt": 0.008,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-dydo-1228",
-   "name": "超！クールスパークリング フリスクレモン＆ライム 490ml",
-   "maker": "ダイドードリンコ",
-   "category": "drink",
-   "url": "https://www.dydo.co.jp/products/detail/1228/",
-   "basis": "100ml当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "containerMl": 490,
-   "energyKcal": 0,
-   "protein": 0,
-   "fat": 0,
-   "carb": 0,
-   "salt": 0.16,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -8366,23 +8283,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901085658598",
-   "name": "おいしく大豆イソフラボン黒豆茶 PET 500ml",
-   "maker": "伊藤園",
-   "category": "drink",
-   "url": "https://www.itoen.jp/products/41932/",
-   "basis": "1本(500ml)当たり",
-   "servingAmount": 500,
-   "servingUnit": "ml",
-   "containerMl": 500,
-   "energyKcal": 0,
-   "protein": 0,
-   "fat": 0,
-   "carb": 0,
-   "salt": 0.15,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901085663394",
    "name": "お～いお茶 LEMON GREEN PET 600ml",
    "maker": "伊藤園",
@@ -9244,23 +9144,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901085658758",
-   "name": "マロン烏龍 PET 480ml",
-   "maker": "伊藤園",
-   "category": "drink",
-   "url": "https://www.itoen.jp/products/60348/",
-   "basis": "100ml当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "containerMl": 480,
-   "energyKcal": 55,
-   "protein": 0.8,
-   "fat": 0.5,
-   "carb": 12,
-   "salt": 0.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901085648865",
    "name": "ミルクがおいしい ミルクコーヒー  紙パック 200ml",
    "maker": "伊藤園",
@@ -9782,23 +9665,6 @@
    "fiber": 1.55,
    "fetchedAt": "2026-10-14",
    "note": "salt 表示 0~0.25g; fiber 表示 0.5~2.6"
-  },
-  {
-   "jan": "4901085653142",
-   "name": "芒果烏龍 PET 480ml",
-   "maker": "伊藤園",
-   "category": "drink",
-   "url": "https://www.itoen.jp/products/51155/",
-   "basis": "100ml当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "containerMl": 480,
-   "energyKcal": 50,
-   "protein": 0,
-   "fat": 0,
-   "carb": 12.4,
-   "salt": 0.12,
-   "fetchedAt": "2026-10-14"
   },
   {
    "jan": "4901085637227",
@@ -14674,40 +14540,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-cocacola-container-09a5c5b12f",
-   "name": "リアルゴールド X",
-   "maker": "日本コカ・コーラ",
-   "category": "drink",
-   "url": "https://www.coca-cola.com/jp/ja/brands/real-xy",
-   "basis": "100ml当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "energyKcal": 52,
-   "protein": 0,
-   "fat": 0,
-   "carb": 13,
-   "salt": 0.03,
-   "caffeineMg": 30,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-cocacola-container-591c9d9d0f",
-   "name": "リアルゴールド Y",
-   "maker": "日本コカ・コーラ",
-   "category": "drink",
-   "url": "https://www.coca-cola.com/jp/ja/brands/real-xy",
-   "basis": "100ml当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "energyKcal": 52,
-   "protein": 0,
-   "fat": 0,
-   "carb": 13,
-   "salt": 0.01,
-   "caffeineMg": 30,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-cocacola-realgold-original",
    "name": "リアルゴールド オリジナル",
    "maker": "日本コカ・コーラ",
@@ -15866,24 +15698,6 @@
    "note": "アルコール分 表示 13度以上 14度未満; 栄養成分値は推定値（公式表記）"
   },
   {
-   "jan": "maker-gekkeikan-43",
-   "name": "月桂冠サムライロックパック",
-   "maker": "月桂冠",
-   "category": "alcohol",
-   "url": "https://www.gekkeikan.co.jp/products/ingredient/",
-   "basis": "100mL当たり",
-   "servingAmount": 100,
-   "servingUnit": "ml",
-   "energyKcal": 76,
-   "protein": 0.1,
-   "fat": 0,
-   "carb": 8.5,
-   "salt": 0.002,
-   "alcoholPercent": 7,
-   "fetchedAt": "2026-10-14",
-   "note": "栄養成分値は推定値（公式表記）"
-  },
-  {
    "jan": "maker-gekkeikan-44",
    "name": "月桂冠ピングレロックパック",
    "maker": "月桂冠",
@@ -16117,6 +15931,61 @@
    "name": "ジョージア 匠の一杯 贅沢ブレイク",
    "maker": "日本コカ・コーラ",
    "reason": "公式の商品一覧に載らなくなった（2026-11-01確認）ため外した https://www.coca-cola.com/jp/ja/brands/georgia/products"
+  },
+  {
+   "name": "ダイドー TOMORROW X TOGETHER （トゥモローバイトゥギャザー） グリーンアップルウォーター 250g",
+   "maker": "ダイドードリンコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.dydo.co.jp/products/detail/1217/"
+  },
+  {
+   "name": "復刻堂 バナナオ・レ 430ml",
+   "maker": "ダイドードリンコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.dydo.co.jp/products/detail/1136/"
+  },
+  {
+   "name": "日本のおいしい天然水 スパークリング 500ml",
+   "maker": "ダイドードリンコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.dydo.co.jp/products/detail/1192/"
+  },
+  {
+   "name": "旨辛ユッケジャンクッパ風スープ 185g",
+   "maker": "ダイドードリンコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.dydo.co.jp/products/detail/1214/"
+  },
+  {
+   "name": "超！クールスパークリング フリスクレモン＆ライム 490ml",
+   "maker": "ダイドードリンコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.dydo.co.jp/products/detail/1228/"
+  },
+  {
+   "name": "おいしく大豆イソフラボン黒豆茶 PET 500ml",
+   "maker": "伊藤園",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.itoen.jp/products/41932/"
+  },
+  {
+   "name": "マロン烏龍 PET 480ml",
+   "maker": "伊藤園",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.itoen.jp/products/60348/"
+  },
+  {
+   "name": "芒果烏龍 PET 480ml",
+   "maker": "伊藤園",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.itoen.jp/products/51155/"
+  },
+  {
+   "name": "リアルゴールド X",
+   "maker": "日本コカ・コーラ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.coca-cola.com/jp/ja/brands/real-xy"
+  },
+  {
+   "name": "リアルゴールド Y",
+   "maker": "日本コカ・コーラ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.coca-cola.com/jp/ja/brands/real-xy"
+  },
+  {
+   "name": "月桂冠サムライロックパック",
+   "maker": "月桂冠",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.gekkeikan.co.jp/products/ingredient/"
   }
  ]
 }

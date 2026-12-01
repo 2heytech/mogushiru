@@ -3175,22 +3175,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901734063193",
-   "name": "サッポロ一番 久世福商店監修 「毎日だし」で仕上げた 仙台和風辛味噌らーめん 67g（50g）",
-   "maker": "サンヨー食品",
-   "category": "noodle",
-   "url": "https://www.sanyofoods.co.jp/products/11511/",
-   "basis": "1食（67g）当たり",
-   "servingAmount": 67,
-   "servingUnit": "g",
-   "energyKcal": 310,
-   "protein": 7.7,
-   "fat": 14.4,
-   "carb": 37.3,
-   "salt": 4.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901734059905",
    "name": "サッポロ一番 久世福商店監修 「毎日だし」で仕上げた 和風塩らーめん 63g（50g）",
    "maker": "サンヨー食品",
@@ -3998,12 +3982,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#uruoisand_blueberry",
    "basis": "1個当たり",
-   "energyKcal": 234,
-   "protein": 5.0,
-   "fat": 3.1,
-   "carb": 46.5,
+   "energyKcal": 238,
+   "protein": 5.2,
+   "fat": 1.9,
+   "carb": 50,
    "salt": 0.87,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-fujipan-uruoiring_caramelnuts",
@@ -4026,12 +4010,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#uruoiringchoco",
    "basis": "1個当たり",
-   "energyKcal": 265,
+   "energyKcal": 277,
    "protein": 6.3,
    "fat": 6.5,
-   "carb": 45.4,
-   "salt": 0.84,
-   "fetchedAt": "2026-10-14"
+   "carb": 48.3,
+   "salt": 0.82,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-fujipan-oishii_tamago_mushi1",
@@ -4124,12 +4108,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_pancakes",
    "basis": "1包装あたり",
-   "energyKcal": 380,
-   "protein": 6.0,
-   "fat": 9.4,
-   "carb": 67.8,
-   "salt": 1.69,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 382,
+   "protein": 6.1,
+   "fat": 10.8,
+   "carb": 65,
+   "salt": 1.68,
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-fujipan-anpanman_minicream_pan",
@@ -4409,20 +4393,6 @@
    "fat": 3.3,
    "carb": 21.5,
    "salt": 0.38,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-fujipan-snacksand_sucre",
-   "name": "スナックサンド シュクレ ２個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#snacksand_sucre",
-   "basis": "1個当たり",
-   "energyKcal": 177,
-   "protein": 2.1,
-   "fat": 9.2,
-   "carb": 21.5,
-   "salt": 0.53,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -4748,20 +4718,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-fujipan-snacksand_kagosimakensankurobutacurry_cheese",
-   "name": "スナックサンド 鹿児島県産黒豚入りカレー＆チーズ ２個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#snacksand_kagosimakensankurobutacurry_cheese",
-   "basis": "1個当たり",
-   "energyKcal": 106,
-   "protein": 2.6,
-   "fat": 2.7,
-   "carb": 17.8,
-   "salt": 0.72,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-fujipan-souse_korokke",
    "name": "ソースコロッケ １個入",
    "maker": "フジパン",
@@ -4916,20 +4872,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-fujipan-puchiham_mayo",
-   "name": "プチハム＆チーズマヨ １個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#puchiham_mayo",
-   "basis": "1個当たり",
-   "energyKcal": 247,
-   "protein": 6.8,
-   "fat": 7.4,
-   "carb": 38.2,
-   "salt": 1.13,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-fujipan-mini_croissant",
    "name": "ミニクロワッサン ４個入",
    "maker": "フジパン",
@@ -5025,20 +4967,6 @@
    "fat": 17.8,
    "carb": 46.4,
    "salt": 1.06,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-fujipan-keihanoimorengo",
-   "name": "京阪おいも連合 １個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#keihanoimorengo",
-   "basis": "1個当たり",
-   "energyKcal": 343,
-   "protein": 6.6,
-   "fat": 8.5,
-   "carb": 60.0,
-   "salt": 0.69,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -5361,20 +5289,6 @@
    "fat": 6.5,
    "carb": 60.4,
    "salt": 0.42,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-fujipan-namaoimoanpan",
-   "name": "生おいもあんぱん ほいっぷ １個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#namaoimoanpan",
-   "basis": "1個当たり",
-   "energyKcal": 276,
-   "protein": 4.9,
-   "fat": 6.0,
-   "carb": 50.5,
-   "salt": 0.36,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -8051,20 +7965,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-pasco-5646",
-   "name": "喫茶店風めんたいチーズトースト",
-   "maker": "敷島製パン（Pasco）",
-   "category": "bread",
-   "url": "https://www.pasconet.co.jp/products/nutrition/",
-   "basis": "1個当たり",
-   "energyKcal": 274,
-   "protein": 6.5,
-   "fat": 13.5,
-   "carb": 31.6,
-   "salt": 1.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-pasco-4547",
    "name": "喫茶店風小倉バタートースト",
    "maker": "敷島製パン（Pasco）",
@@ -8155,12 +8055,12 @@
    "category": "bread",
    "url": "https://www.pasconet.co.jp/products/nutrition/",
    "basis": "1個当たり",
-   "energyKcal": 250,
-   "protein": 4.0,
-   "fat": 9.4,
-   "carb": 37.4,
+   "energyKcal": 242,
+   "protein": 3.9,
+   "fat": 8.2,
+   "carb": 38.1,
    "salt": 0.4,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   },
   {
    "jan": "maker-pasco-113",
@@ -8498,20 +8398,6 @@
    "fat": 14.5,
    "carb": 30.0,
    "salt": 1.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-pasco-5669",
-   "name": "塩パン 渋皮マロンあん＆ホイップ",
-   "maker": "敷島製パン（Pasco）",
-   "category": "bread",
-   "url": "https://www.pasconet.co.jp/products/nutrition/",
-   "basis": "1個当たり",
-   "energyKcal": 312,
-   "protein": 5.7,
-   "fat": 11.6,
-   "carb": 46.2,
-   "salt": 0.8,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -9057,23 +8943,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901620181819",
-   "name": "おいしい全粒穀物オートミールごはん 180g",
-   "maker": "日清シスコ",
-   "category": "snack",
-   "url": "https://www.nissin.com/jp/product/items/13541/",
-   "basis": "1食分(30g)当たり",
-   "servingAmount": 30,
-   "servingUnit": "g",
-   "energyKcal": 119,
-   "protein": 3.9,
-   "fat": 2.7,
-   "carb": 21.6,
-   "salt": 0.006,
-   "fiber": 3.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901620181833",
    "name": "おいしい全粒穀物オートミールフレーク 160g",
    "maker": "日清シスコ",
@@ -9088,23 +8957,6 @@
    "carb": 32.8,
    "salt": 0.015,
    "fiber": 5.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901620181826",
-   "name": "おいしい全粒穀物オートミールロールドオーツ 270g",
-   "maker": "日清シスコ",
-   "category": "snack",
-   "url": "https://www.nissin.com/jp/product/items/13542/",
-   "basis": "1食分(30g)当たり",
-   "servingAmount": 30,
-   "servingUnit": "g",
-   "energyKcal": 118,
-   "protein": 4.1,
-   "fat": 3.1,
-   "carb": 21.1,
-   "salt": 0.005,
-   "fiber": 4.4,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -9137,40 +8989,6 @@
    "fat": 5.6,
    "carb": 22.0,
    "salt": 0.14,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901620162603",
-   "name": "ごろグラ Gran meal いちごとカシューナッツ 300g",
-   "maker": "日清シスコ",
-   "category": "snack",
-   "url": "https://www.nissin.com/jp/product/items/13162/",
-   "basis": "1食分(50g)当たり",
-   "servingAmount": 50,
-   "servingUnit": "g",
-   "energyKcal": 227,
-   "protein": 5.3,
-   "fat": 11.6,
-   "carb": 30.8,
-   "salt": 0.06,
-   "fiber": 7.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901620162702",
-   "name": "ごろグラ Gran meal マカダミアとアーモンド 300g",
-   "maker": "日清シスコ",
-   "category": "snack",
-   "url": "https://www.nissin.com/jp/product/items/13163/",
-   "basis": "1食分(50g)当たり",
-   "servingAmount": 50,
-   "servingUnit": "g",
-   "energyKcal": 233,
-   "protein": 5.6,
-   "fat": 12.6,
-   "carb": 29.5,
-   "salt": 0.05,
-   "fiber": 7.4,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -9396,24 +9214,6 @@
    "carb": 22.7,
    "salt": 0.2,
    "fiber": 1.4,
-   "fetchedAt": "2026-10-14",
-   "note": "シリアル単体の値（ページには牛乳込みの括弧値も併記）"
-  },
-  {
-   "jan": "4901620171186",
-   "name": "シスコーン サクサクスター メープル味 120g",
-   "maker": "日清シスコ",
-   "category": "snack",
-   "url": "https://www.nissin.com/jp/product/items/12927/",
-   "basis": "1食分(30g)当たり",
-   "servingAmount": 30,
-   "servingUnit": "g",
-   "energyKcal": 114,
-   "protein": 2.1,
-   "fat": 0.42,
-   "carb": 26.1,
-   "salt": 0.26,
-   "fiber": 1.1,
    "fetchedAt": "2026-10-14",
    "note": "シリアル単体の値（ページには牛乳込みの括弧値も併記）"
   },
@@ -10891,23 +10691,6 @@
    "note": "発売地域: 近畿"
   },
   {
-   "jan": "4902105231050",
-   "name": "まねきのえきそば 天ぷら [近畿] 85g(65g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/10622/",
-   "basis": "1食 (85g) 当たり",
-   "servingAmount": 85,
-   "servingUnit": "g",
-   "energyKcal": 416,
-   "protein": 7.2,
-   "fat": 21.6,
-   "carb": 48.3,
-   "salt": 5.3,
-   "fetchedAt": "2026-10-14",
-   "note": "発売地域: 近畿"
-  },
-  {
    "jan": "4902105287125",
    "name": "アンパンマンおうどん やさしいおだし 32g(30g)",
    "maker": "日清食品",
@@ -11017,22 +10800,6 @@
    "fat": 22.2,
    "carb": 48.9,
    "salt": 4.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105296509",
-   "name": "カップヌードル シビ辛スタミナ ビッグ 102g(80g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13832/",
-   "basis": "1食 (102g) 当たり",
-   "servingAmount": 102,
-   "servingUnit": "g",
-   "energyKcal": 482,
-   "protein": 9.9,
-   "fat": 22.7,
-   "carb": 59.4,
-   "salt": 6.2,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11225,22 +10992,6 @@
    "fat": 6.8,
    "carb": 20.7,
    "salt": 2.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105296493",
-   "name": "カップヌードル レッドシーフードヌードル 74g(60g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13762/",
-   "basis": "1食 (74g) 当たり",
-   "servingAmount": 74,
-   "servingUnit": "g",
-   "energyKcal": 335,
-   "protein": 9.0,
-   "fat": 13.4,
-   "carb": 44.5,
-   "salt": 4.6,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11616,22 +11367,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105297049",
-   "name": "チキンラーメン汁なしどんぶり 台湾まぜそば味 92g(80g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13833/",
-   "basis": "1食 (92g) 当たり",
-   "servingAmount": 92,
-   "servingUnit": "g",
-   "energyKcal": 427,
-   "protein": 10.1,
-   "fat": 19.2,
-   "carb": 53.5,
-   "salt": 4.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902105291337",
    "name": "ラーメン山岡家 醤油ラーメン 118g(70g)",
    "maker": "日清食品",
@@ -11661,38 +11396,6 @@
    "fat": 13.7,
    "carb": 55.8,
    "salt": 6.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105295472",
-   "name": "冷しカップヌードル ピリ辛キムチ味 60g(45g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13761/",
-   "basis": "1食 (60g) 当たり",
-   "servingAmount": 60,
-   "servingUnit": "g",
-   "energyKcal": 285,
-   "protein": 7.1,
-   "fat": 13.3,
-   "carb": 34.1,
-   "salt": 4.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105295489",
-   "name": "冷しカップヌードル 鶏塩レモン味 59g(45g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13760/",
-   "basis": "1食 (59g) 当たり",
-   "servingAmount": 59,
-   "servingUnit": "g",
-   "energyKcal": 278,
-   "protein": 7.3,
-   "fat": 12.6,
-   "carb": 33.8,
-   "salt": 4.2,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -12657,22 +12360,6 @@
    "fat": 11.6,
    "carb": 68.0,
    "salt": 5.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105118788",
-   "name": "日清ラ王 冷しらぁめん 貝だし塩 2食パック 174g(140g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13751/",
-   "basis": "1食 (87g) 当たり",
-   "servingAmount": 87,
-   "servingUnit": "g",
-   "energyKcal": 285,
-   "protein": 7.2,
-   "fat": 4.6,
-   "carb": 53.8,
-   "salt": 5.2,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -13799,22 +13486,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902881459624",
-   "name": "明星 一平ちゃん夜店の焼そば 大盛 レモン香る豚肉塩だれ味 172g(130g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13806/",
-   "basis": "1食 (172g) 当たり",
-   "servingAmount": 172,
-   "servingUnit": "g",
-   "energyKcal": 770,
-   "protein": 15.4,
-   "fat": 36.5,
-   "carb": 95.0,
-   "salt": 6.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902881404570",
    "name": "明星 一平ちゃん夜店の焼そば 大盛 今だけ！肉２倍量 177g(130g)",
    "maker": "明星食品",
@@ -14135,22 +13806,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902881419116",
-   "name": "明星 中華三昧カップ 四川飯店 汁なし四川麻辣麺 117g(85g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13808/",
-   "basis": "1食 (117g) 当たり",
-   "servingAmount": 117,
-   "servingUnit": "g",
-   "energyKcal": 481,
-   "protein": 10.1,
-   "fat": 18.0,
-   "carb": 69.6,
-   "salt": 5.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902881458108",
    "name": "明星 中華三昧タテ型 スーツァンレストラン陳 豆乳担々麺 65g(47g)",
    "maker": "明星食品",
@@ -14279,38 +13934,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902881414753",
-   "name": "明星 大相撲NOODLES 味噌ちゃんこ味ラーメン 71g(55g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13844/",
-   "basis": "1食 (71g) 当たり",
-   "servingAmount": 71,
-   "servingUnit": "g",
-   "energyKcal": 315,
-   "protein": 8.5,
-   "fat": 12.0,
-   "carb": 43.3,
-   "salt": 3.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902881414715",
-   "name": "明星 大相撲NOODLES 鶏塩ちゃんこ味うどん 70g(55g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13843/",
-   "basis": "1食 (70g) 当たり",
-   "servingAmount": 70,
-   "servingUnit": "g",
-   "energyKcal": 310,
-   "protein": 6.3,
-   "fat": 11.8,
-   "carb": 44.7,
-   "salt": 3.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902881412742",
    "name": "明星 大砲ラーメン 昔ラーメン こってりとんこつ味 128g( 65g)",
    "maker": "明星食品",
@@ -14388,22 +14011,6 @@
    "fat": 32.8,
    "carb": 91.2,
    "salt": 6.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902881406635",
-   "name": "明星 築地銀だこ監修 たこ焼味焼そば 112g(90g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13807/",
-   "basis": "1食 (112g) 当たり",
-   "servingAmount": 112,
-   "servingUnit": "g",
-   "energyKcal": 479,
-   "protein": 7.5,
-   "fat": 18.9,
-   "carb": 69.7,
-   "salt": 4.8,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -15980,38 +15587,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901990384698",
-   "name": "でかまる バリシャキ!辛もやし中華そば 151g(めん90g)",
-   "maker": "東洋水産",
-   "category": "noodle",
-   "url": "https://www.maruchan.co.jp/products/search/206926.html",
-   "basis": "1食(151g)当たり",
-   "servingAmount": 151,
-   "servingUnit": "g",
-   "energyKcal": 523,
-   "protein": 11.6,
-   "fat": 23.7,
-   "carb": 65.9,
-   "salt": 7.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901990384612",
-   "name": "とんこつパラダイス 辛黒豚骨 103g(めん75g)",
-   "maker": "東洋水産",
-   "category": "noodle",
-   "url": "https://www.maruchan.co.jp/products/search/206922.html",
-   "basis": "1食(103g)当たり",
-   "servingAmount": 103,
-   "servingUnit": "g",
-   "energyKcal": 493,
-   "protein": 14.1,
-   "fat": 25.4,
-   "carb": 52.0,
-   "salt": 6.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901990348911",
    "name": "ふっくらうどん 3食入 540g(180g×3)",
    "maker": "東洋水産",
@@ -17054,22 +16629,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901990384773",
-   "name": "マルちゃん正麺 カップ 豚骨醤油 125g(めん75g)",
-   "maker": "東洋水産",
-   "category": "noodle",
-   "url": "https://www.maruchan.co.jp/products/search/206931.html",
-   "basis": "1食(125g)当たり",
-   "servingAmount": 125,
-   "servingUnit": "g",
-   "energyKcal": 444,
-   "protein": 12.6,
-   "fat": 14.9,
-   "carb": 64.8,
-   "salt": 7.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901990515153",
    "name": "マルちゃん正麺 中華そば 和風醤油味 105g(めん75g)",
    "maker": "東洋水産",
@@ -17330,22 +16889,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901990380393",
-   "name": "マルちゃん焼そば スープ付 109g(めん90g)",
-   "maker": "東洋水産",
-   "category": "noodle",
-   "url": "https://www.maruchan.co.jp/products/search/206921.html",
-   "basis": "1食(109g)当たり",
-   "servingAmount": 109,
-   "servingUnit": "g",
-   "energyKcal": 503,
-   "protein": 8.4,
-   "fat": 21.9,
-   "carb": 68.0,
-   "salt": 5.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901990345996",
    "name": "マルちゃん焼そば 塩 3人前 477g(めん150g×3)",
    "maker": "東洋水産",
@@ -17357,20 +16900,6 @@
    "fat": 3.2,
    "carb": 52.5,
    "salt": 3.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901990349314",
-   "name": "マルちゃん焼そば 期間限定 ほたてバター醤油味 3人前 462g(めん135g×3)",
-   "maker": "東洋水産",
-   "category": "noodle",
-   "url": "https://www.maruchan.co.jp/products/search/304251.html",
-   "basis": "1人前(めん135g、ソース1袋)当たり",
-   "energyKcal": 257,
-   "protein": 7.6,
-   "fat": 4.5,
-   "carb": 46.4,
-   "salt": 3.0,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -18437,22 +17966,6 @@
    "note": "販売エリア: 東北・甲信越・関東・静岡・中京・北陸・近畿・中国・四国・九州・沖縄"
   },
   {
-   "jan": "4901990384735",
-   "name": "汁なし黒い豚カレーうどん 83g(めん66g)",
-   "maker": "東洋水産",
-   "category": "noodle",
-   "url": "https://www.maruchan.co.jp/products/search/206929.html",
-   "basis": "1食(83g)当たり",
-   "servingAmount": 83,
-   "servingUnit": "g",
-   "energyKcal": 377,
-   "protein": 7.3,
-   "fat": 17.4,
-   "carb": 47.8,
-   "salt": 3.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901990364263",
    "name": "激めん ワンタンメン 92g(めん60g)",
    "maker": "東洋水産",
@@ -18944,22 +18457,6 @@
    "salt": 6.2,
    "fetchedAt": "2026-10-14",
    "note": "販売エリア: 北海道、東北、静岡、中京"
-  },
-  {
-   "jan": "4901990384759",
-   "name": "辛い豚汁うどん 101g(めん66g)",
-   "maker": "東洋水産",
-   "category": "noodle",
-   "url": "https://www.maruchan.co.jp/products/search/206930.html",
-   "basis": "1食(101g)当たり",
-   "servingAmount": 101,
-   "servingUnit": "g",
-   "energyKcal": 399,
-   "protein": 9.2,
-   "fat": 19.1,
-   "carb": 47.5,
-   "salt": 5.2,
-   "fetchedAt": "2026-10-14"
   },
   {
    "jan": "4901990383158",
@@ -19524,48 +19021,6 @@
    "note": "推定値"
   },
   {
-   "jan": "maker-daiichipan-e45dfc8b",
-   "name": "3種のきのこカレーパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 266,
-   "protein": 5.3,
-   "fat": 13.1,
-   "carb": 31.4,
-   "salt": 1.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-0b5eb9d7",
-   "name": "3種のきのこグラタンデニッシュ",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 264,
-   "protein": 6.0,
-   "fat": 14.1,
-   "carb": 28.2,
-   "salt": 1.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-f4f12944",
-   "name": "3種のきのこデミハンバーグ",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 232,
-   "protein": 8.3,
-   "fat": 7.1,
-   "carb": 33.8,
-   "salt": 1.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-daiichipan-bcb89e92",
    "name": "3種のチーズパン",
    "maker": "第一屋製パン",
@@ -19622,20 +19077,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-daiichipan-16cef179",
-   "name": "ひとくちつつみソーセージピザ6個入",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 67,
-   "protein": 2.3,
-   "fat": 2.3,
-   "carb": 9.4,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-daiichipan-e8f5ba30",
    "name": "ひとくちつつみハムチーズ6個入",
    "maker": "第一屋製パン",
@@ -19661,20 +19102,6 @@
    "fat": 2.7,
    "carb": 32.5,
    "salt": 1.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-e95dc009",
-   "name": "もちショコラ",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 285,
-   "protein": 6.5,
-   "fat": 8.2,
-   "carb": 46.4,
-   "salt": 0.8,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -19731,20 +19158,6 @@
    "fat": 14.4,
    "carb": 51.9,
    "salt": 0.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-be6eb473",
-   "name": "コッペパン 安納芋&ホイップ",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 318,
-   "protein": 7.6,
-   "fat": 8.6,
-   "carb": 52.9,
-   "salt": 0.9,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -19860,90 +19273,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-daiichipan-c1934f23",
-   "name": "ダイドーブレンドコーヒーあんぱん",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 291,
-   "protein": 6.3,
-   "fat": 5.7,
-   "carb": 54.0,
-   "salt": 0.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-a1d44781",
-   "name": "ダイドーブレンドコーヒーデニッシュ",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 319,
-   "protein": 5.4,
-   "fat": 16.9,
-   "carb": 36.6,
-   "salt": 0.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-69ef53a4",
-   "name": "ハローキティとクロミのリンゴ&ミルクデニッシュ",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 231,
-   "protein": 4.3,
-   "fat": 11.6,
-   "carb": 27.5,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-8ec208ee",
-   "name": "ヒトカゲのたまごパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 256,
-   "protein": 5.1,
-   "fat": 15.4,
-   "carb": 24.1,
-   "salt": 1.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-d1384a5e",
-   "name": "ピカチュウのコーンマヨパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 236,
-   "protein": 4.8,
-   "fat": 12.5,
-   "carb": 26.0,
-   "salt": 0.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-ad6dcafa",
-   "name": "ピカチュウのパンプキンメロンパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 270,
-   "protein": 5.6,
-   "fat": 6.6,
-   "carb": 47.2,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-daiichipan-7f29bdc7",
    "name": "ブリオッシュシュガーマーガリン",
    "maker": "第一屋製パン",
@@ -19955,48 +19284,6 @@
    "fat": 20.1,
    "carb": 50.4,
    "salt": 0.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-e3952cf6",
-   "name": "プリキュアチョコチップメロンパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 273,
-   "protein": 5.7,
-   "fat": 6.9,
-   "carb": 47.3,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-0435d5e3",
-   "name": "プリキュアプリン風味クリームパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 228,
-   "protein": 4.2,
-   "fat": 8.6,
-   "carb": 33.5,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-30cfcce6",
-   "name": "ポケモンいちごメロンパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 271,
-   "protein": 5.6,
-   "fat": 6.7,
-   "carb": 47.0,
-   "salt": 0.5,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -20039,34 +19326,6 @@
    "fat": 4.1,
    "carb": 37.7,
    "salt": 0.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-a7eb2aee",
-   "name": "ポケモンチーズカレーパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 160,
-   "protein": 5.5,
-   "fat": 3.7,
-   "carb": 26.4,
-   "salt": 1.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-8e24fa82",
-   "name": "ポムポムプリンのかぼちゃプリン風クリームパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 208,
-   "protein": 4.4,
-   "fat": 7.2,
-   "carb": 31.6,
-   "salt": 0.6,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -20322,34 +19581,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-daiichipan-e0f4a3ed",
-   "name": "大きなデニッシュ 和栗",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 431,
-   "protein": 6.7,
-   "fat": 23.5,
-   "carb": 47.8,
-   "salt": 1.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-f7b5ec9b",
-   "name": "安納芋とろけるクリームパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 293,
-   "protein": 5.2,
-   "fat": 11.0,
-   "carb": 43.5,
-   "salt": 0.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-daiichipan-4ace1083",
    "name": "完熟クランベリーチーズ",
    "maker": "第一屋製パン",
@@ -20389,20 +19620,6 @@
    "fat": 30.3,
    "carb": 43.3,
    "salt": 0.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-4b71203f",
-   "name": "感動あんぱん 栗入りつぶあん",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 245,
-   "protein": 6.5,
-   "fat": 2.6,
-   "carb": 49.2,
-   "salt": 0.3,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -20448,32 +19665,18 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-daiichipan-7598a4a4",
-   "name": "紅茶チョコラ",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 365,
-   "protein": 4.6,
-   "fat": 14.6,
-   "carb": 54.2,
-   "salt": 0.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-daiichipan-f9e3744b",
    "name": "鹿児島黒豚カレーパン",
    "maker": "第一屋製パン",
    "category": "bread",
    "url": "https://www.daiichipan.co.jp/products/nutrient/",
    "basis": "1個当たり",
-   "energyKcal": 306,
-   "protein": 6.7,
-   "fat": 15.3,
-   "carb": 35.2,
+   "energyKcal": 326,
+   "protein": 6.9,
+   "fat": 18.3,
+   "carb": 33.2,
    "salt": 1.1,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2026-12-01"
   }
  ],
  "notFound": [
@@ -20746,6 +19949,271 @@
    "name": "大きなデニッシュ 安納芋クリーム",
    "maker": "第一屋製パン",
    "reason": "公式の栄養成分一覧に載らなくなった（2026-11-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "サッポロ一番 久世福商店監修 「毎日だし」で仕上げた 仙台和風辛味噌らーめん 67g（50g）",
+   "maker": "サンヨー食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.sanyofoods.co.jp/products/11511/"
+  },
+  {
+   "name": "スナックサンド シュクレ ２個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "スナックサンド 鹿児島県産黒豚入りカレー＆チーズ ２個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "プチハム＆チーズマヨ １個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "京阪おいも連合 １個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "生おいもあんぱん ほいっぷ １個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "喫茶店風めんたいチーズトースト",
+   "maker": "敷島製パン（Pasco）",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.pasconet.co.jp/products/nutrition/"
+  },
+  {
+   "name": "塩パン 渋皮マロンあん＆ホイップ",
+   "maker": "敷島製パン（Pasco）",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した https://www.pasconet.co.jp/products/nutrition/"
+  },
+  {
+   "name": "おいしい全粒穀物オートミールごはん 180g",
+   "maker": "日清シスコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13541/"
+  },
+  {
+   "name": "おいしい全粒穀物オートミールロールドオーツ 270g",
+   "maker": "日清シスコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13542/"
+  },
+  {
+   "name": "ごろグラ Gran meal いちごとカシューナッツ 300g",
+   "maker": "日清シスコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13162/"
+  },
+  {
+   "name": "ごろグラ Gran meal マカダミアとアーモンド 300g",
+   "maker": "日清シスコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13163/"
+  },
+  {
+   "name": "シスコーン サクサクスター メープル味 120g",
+   "maker": "日清シスコ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/12927/"
+  },
+  {
+   "name": "まねきのえきそば 天ぷら [近畿] 85g(65g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/10622/"
+  },
+  {
+   "name": "カップヌードル シビ辛スタミナ ビッグ 102g(80g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13832/"
+  },
+  {
+   "name": "カップヌードル レッドシーフードヌードル 74g(60g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13762/"
+  },
+  {
+   "name": "チキンラーメン汁なしどんぶり 台湾まぜそば味 92g(80g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13833/"
+  },
+  {
+   "name": "冷しカップヌードル ピリ辛キムチ味 60g(45g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13761/"
+  },
+  {
+   "name": "冷しカップヌードル 鶏塩レモン味 59g(45g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13760/"
+  },
+  {
+   "name": "日清ラ王 冷しらぁめん 貝だし塩 2食パック 174g(140g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.nissin.com/jp/product/items/13751/"
+  },
+  {
+   "name": "明星 一平ちゃん夜店の焼そば 大盛 レモン香る豚肉塩だれ味 172g(130g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.myojofoods.co.jp/products/items/13806/"
+  },
+  {
+   "name": "明星 中華三昧カップ 四川飯店 汁なし四川麻辣麺 117g(85g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.myojofoods.co.jp/products/items/13808/"
+  },
+  {
+   "name": "明星 大相撲NOODLES 味噌ちゃんこ味ラーメン 71g(55g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.myojofoods.co.jp/products/items/13844/"
+  },
+  {
+   "name": "明星 大相撲NOODLES 鶏塩ちゃんこ味うどん 70g(55g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.myojofoods.co.jp/products/items/13843/"
+  },
+  {
+   "name": "明星 築地銀だこ監修 たこ焼味焼そば 112g(90g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.myojofoods.co.jp/products/items/13807/"
+  },
+  {
+   "name": "でかまる バリシャキ!辛もやし中華そば 151g(めん90g)",
+   "maker": "東洋水産",
+   "reason": "公式の商品ページがなくなった（https://www.maruchan.co.jp/products/ に転送、2026-12-01確認）ため外した https://www.maruchan.co.jp/products/search/206926.html"
+  },
+  {
+   "name": "とんこつパラダイス 辛黒豚骨 103g(めん75g)",
+   "maker": "東洋水産",
+   "reason": "公式の商品ページがなくなった（https://www.maruchan.co.jp/products/ に転送、2026-12-01確認）ため外した https://www.maruchan.co.jp/products/search/206922.html"
+  },
+  {
+   "name": "マルちゃん正麺 カップ 豚骨醤油 125g(めん75g)",
+   "maker": "東洋水産",
+   "reason": "公式の商品ページがなくなった（https://www.maruchan.co.jp/products/ に転送、2026-12-01確認）ため外した https://www.maruchan.co.jp/products/search/206931.html"
+  },
+  {
+   "name": "マルちゃん焼そば スープ付 109g(めん90g)",
+   "maker": "東洋水産",
+   "reason": "公式の商品ページがなくなった（https://www.maruchan.co.jp/products/ に転送、2026-12-01確認）ため外した https://www.maruchan.co.jp/products/search/206921.html"
+  },
+  {
+   "name": "マルちゃん焼そば 期間限定 ほたてバター醤油味 3人前 462g(めん135g×3)",
+   "maker": "東洋水産",
+   "reason": "公式の商品ページがなくなった（https://www.maruchan.co.jp/products/ に転送、2026-12-01確認）ため外した https://www.maruchan.co.jp/products/search/304251.html"
+  },
+  {
+   "name": "汁なし黒い豚カレーうどん 83g(めん66g)",
+   "maker": "東洋水産",
+   "reason": "公式の商品ページがなくなった（https://www.maruchan.co.jp/products/ に転送、2026-12-01確認）ため外した https://www.maruchan.co.jp/products/search/206929.html"
+  },
+  {
+   "name": "辛い豚汁うどん 101g(めん66g)",
+   "maker": "東洋水産",
+   "reason": "公式の商品ページがなくなった（https://www.maruchan.co.jp/products/ に転送、2026-12-01確認）ため外した https://www.maruchan.co.jp/products/search/206930.html"
+  },
+  {
+   "name": "3種のきのこカレーパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "3種のきのこグラタンデニッシュ",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "3種のきのこデミハンバーグ",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ひとくちつつみソーセージピザ6個入",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "もちショコラ",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "コッペパン 安納芋&ホイップ",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ダイドーブレンドコーヒーあんぱん",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ダイドーブレンドコーヒーデニッシュ",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ハローキティとクロミのリンゴ&ミルクデニッシュ",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ヒトカゲのたまごパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ピカチュウのコーンマヨパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ピカチュウのパンプキンメロンパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "プリキュアチョコチップメロンパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "プリキュアプリン風味クリームパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ポケモンいちごメロンパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ポケモンチーズカレーパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ポムポムプリンのかぼちゃプリン風クリームパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "大きなデニッシュ 和栗",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "安納芋とろけるクリームパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "感動あんぱん 栗入りつぶあん",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "紅茶チョコラ",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
   }
  ]
 }
