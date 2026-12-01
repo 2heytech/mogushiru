@@ -29,7 +29,8 @@ const args = process.argv.slice(2)
 const storeArgs = args.filter((a): a is StoreId => a in STORES)
 const cache = args.find((a) => !(a in STORES))
 const targets: StoreId[] = storeArgs.length ? storeArgs : ['seven', 'famima', 'lawson', 'topvalu']
-const fetchedAt = new Date().toISOString().slice(0, 10)
+// 取得日は日本の日付にする（毎月1日の朝9時前に動かすと、UTC では前の月の末日になるため）
+const fetchedAt = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10)
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 async function get(url: string): Promise<string | null> {

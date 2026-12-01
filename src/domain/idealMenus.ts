@@ -304,7 +304,7 @@ const FIRST_IDEAL_MENUS: IdealMenu[] = [
     point: 'お昼はおにぎり2個とサラダに、みかんを足す。朝は卵と牛乳、晩はチキンソテーでたんぱく質をとる',
     slots: {
       breakfast: ['roll-bread', 'boiled-egg', 'milk', 'banana'],
-      lunch: ['product:famima-0410151', 'product:famima-0411516', 'product:famima-1212310', 'mikan'],
+      lunch: ['product:famima-0410151', 'product:famima-0411516', 'product:famima-1212549', 'mikan'],
       dinner: ['rice', 'grill-chicken-saute', 'yasai-tomato', 'nimame'],
       other: ['sweets-yogurt-sweet', 'fruit-kiwi'],
     },
