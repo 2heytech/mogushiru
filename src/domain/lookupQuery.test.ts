@@ -97,7 +97,9 @@ describe('名前の中の、さがしている言葉と同じところ', () => {
 
   it('重なり・となり合わせはまとめる。名前にない言葉（読みがなで一致）は何も返さない', () => {
     expect(highlightRanges('さば缶詰', ['さば', '缶'])).toEqual([[0, 3]])
-    expect(highlightRanges('親子丼', lookupWords('おやこ'))).toEqual([])
+    expect(highlightRanges('茶碗蒸し', lookupWords('ちゃわんむし'))).toEqual([])
+    // ひらがなにそろえる言葉（親子 → おやこ）なら、その字を太くする
+    expect(highlightRanges('親子丼', lookupWords('おやこ'))).toEqual([[0, 2]])
     expect(highlightRanges('カレー', [])).toEqual([])
   })
 })

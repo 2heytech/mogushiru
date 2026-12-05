@@ -649,6 +649,10 @@ export default function App() {
               if (ids) setCompareIds(ids)
               setCompareOpen(true)
             }}
+            onRanking={(key) => {
+              setRankingStart(key)
+              go('ranking')
+            }}
           />
         </main>
       ) : catalog && view === 'ranking' ? (

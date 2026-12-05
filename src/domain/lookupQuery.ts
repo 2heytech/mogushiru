@@ -1,4 +1,5 @@
-import { normalizeForSearch, normalizeReading, normalizeWithMap, splitRanker } from './search'
+import { looseKey } from './fuzzy'
+import { looseRanker, normalizeForSearch, normalizeReading, normalizeWithMap, splitRanker, typoRanker } from './search'
 
 // 「食品を調べる」の名前でさがすときの、言葉の読み方と一致の度合い。
 // 料理を選ぶ画面の検索（search.ts の rankAcross）より広くさがす：
@@ -39,6 +40,58 @@ const SYNONYMS: Record<string, string[]> = {
   豚汁: ['とん汁'],
   唐揚げ: ['から揚げ'],
   からあげ: ['から揚げ'],
+  // 店の呼び名（市販品のブランド名に読みかえる）
+  ファミマ: ['ファミリーマート'],
+  セブンイレブン: ['セブン-イレブン'],
+  セブイレ: ['セブン-イレブン'],
+  // 英語で入れたとき（ローマ字で読める言葉は fuzzy.ts の romajiToKana で読む）
+  curry: ['カレー'],
+  chicken: ['チキン', '鶏肉'],
+  egg: ['卵'],
+  eggs: ['卵'],
+  rice: ['ごはん'],
+  milk: ['牛乳'],
+  beef: ['牛肉'],
+  pork: ['豚肉'],
+  salmon: ['鮭'],
+  tuna: ['ツナ'],
+  cheese: ['チーズ'],
+  bread: ['パン'],
+  coffee: ['コーヒー'],
+  tea: ['お茶', '紅茶'],
+  beer: ['ビール'],
+  wine: ['ワイン'],
+  protein: ['プロテイン'],
+  yogurt: ['ヨーグルト'],
+  yoghurt: ['ヨーグルト'],
+  apple: ['りんご'],
+  potato: ['じゃがいも'],
+  pizza: ['ピザ'],
+  sandwich: ['サンドイッチ'],
+  hamburger: ['ハンバーガー'],
+  burger: ['バーガー'],
+  oatmeal: ['オートミール'],
+  avocado: ['アボカド'],
+  broccoli: ['ブロッコリー'],
+  spinach: ['ほうれん草'],
+  chocolate: ['チョコレート'],
+  icecream: ['アイス'],
+  juice: ['ジュース'],
+  orange: ['オレンジ'],
+  strawberry: ['いちご'],
+  cabbage: ['キャベツ'],
+  onion: ['玉ねぎ'],
+  carrot: ['にんじん'],
+  soup: ['スープ'],
+  steak: ['ステーキ'],
+  sausage: ['ソーセージ'],
+  bacon: ['ベーコン'],
+  ham: ['ハム'],
+  shrimp: ['えび'],
+  noodle: ['めん'],
+  noodles: ['めん'],
+  kimchi: ['キムチ'],
+  kimuchi: ['キムチ'],
 }
 
 const SYNONYM_MAP = new Map(Object.entries(SYNONYMS).map(([word, others]) => [normalizeForSearch(word), others]))
@@ -54,6 +107,8 @@ export type LookupQuery = {
   tokens: Rank[][]
   // 短い言葉をカタカナ・漢字で入れたとき、その字のまま（null なら確かめない）。下の「弱い一致」を見分けるのに使う
   strict: string | null
+  // 打ちまちがいを許してさがすとき（near・typo）。メーカー・店の名前とはくらべない（「はんばーく」で、メーカーの「はくばく」の商品を出さない）
+  typo?: boolean
 }
 
 // 一致の度合い（小さいほど良い）：
@@ -98,20 +153,64 @@ const STRICT_LENGTH = 2
 // 字の種類（ひらがな・カタカナ）は変えずに、全角半角・大文字小文字・空白だけをそろえる
 const sameScript = (s: string) => s.normalize('NFKC').toLowerCase().replace(/\s+/g, '')
 
-function tokenRankers(word: string): Rank[] {
-  return [word, ...synonymsOf(word)].map((w) => splitRanker(w))
+// くらべ方：exact はふつう（書いたまま・漢字をひらがなにそろえる）、loose はゆるい読み（小さい字・のばす音・記号）、
+// near は打ちまちがいを1〜2字まで許して語ぜんたいとくらべる、typo は語の途中もくらべる（search.ts の looseRanker・typoRanker）。
+// loose・near・typo は、ふつうで見つからないときにだけ使う
+export type LookupMode = 'exact' | 'loose' | 'near' | 'typo'
+const RANKER: Record<LookupMode, (word: string) => Rank> = { exact: splitRanker, loose: looseRanker, near: (w) => typoRanker(w, true), typo: (w) => typoRanker(w) }
+
+// 英語の言葉で、別の呼び名（カレー など）があるもの。ローマ字としては読まない（「rice」を「りせ」と読まない）
+export const isEnglishWord = (word: string): boolean => /^[a-z]+$/i.test(word.trim()) && synonymsOf(word).length > 0
+
+// ゆるい読みにすると変わる書き方（のばし棒・小さい字・記号など）が入っているか
+export const hasLooseSpelling = (query: string): boolean =>
+  queryWords(query).some((w) => {
+    const n = normalizeReading(w)
+    return looseKey(n) !== n
+  })
+
+function tokenRankers(word: string, mode: LookupMode = 'exact'): Rank[] {
+  return [word, ...synonymsOf(word)].map((w) => RANKER[mode](w))
 }
 
 // 何も入っていなければ null
-export function parseLookupQuery(query: string): LookupQuery | null {
+export function parseLookupQuery(query: string, mode: LookupMode = 'exact'): LookupQuery | null {
   const words = queryWords(query)
   if (words.length === 0) return null
-  const only = words.length === 1 ? sameScript(words[0]) : null
+  // 英語の言葉（tuna）は、読みかえた言葉（ツナ）で確かめる
+  const english = words.length === 1 && isEnglishWord(words[0]) ? synonymsOf(words[0]) : []
+  const only = words.length === 1 && mode === 'exact' ? sameScript(english.length === 1 ? english[0] : words[0]) : null
   return {
-    tokens: words.map(tokenRankers),
+    tokens: words.map((w) => tokenRankers(w, mode)),
     strict: only !== null && [...only].length <= STRICT_LENGTH && KATAKANA_OR_KANJI.test(only) ? only : null,
+    ...(mode === 'near' || mode === 'typo' ? { typo: true } : {}),
   }
 }
+
+// 「とりのむね肉」「鮭のおにぎり」の「の」を外した言葉（1語で、「の」が言葉の途中にあるときだけ。なければ null）
+export function withoutNo(query: string): string | null {
+  const words = queryWords(query)
+  if (words.length !== 1) return null
+  const chars = [...words[0]]
+  if (chars.length < 3) return null
+  const rest = chars.filter((c, i) => !(c === 'の' && i > 0 && i < chars.length - 1)).join('')
+  return rest !== words[0] ? rest : null
+}
+
+// 店の呼び名（セブン・ファミマ など）。2つ以上の言葉のうち、店の名前は「しぼりこみ」の言葉として読む（lookupCards.ts の searchLookup）
+const STORE_WORDS: Record<string, string> = Object.fromEntries(
+  (
+    [
+      [['セブン', 'セブンイレブン', 'セブン-イレブン', 'セブイレ', '7-11', 'セブンプレミアム'], 'セブン-イレブン'],
+      [['ファミマ', 'ファミリーマート'], 'ファミリーマート'],
+      [['ローソン'], 'ローソン'],
+      [['トップバリュ', 'イオン'], 'トップバリュ'],
+    ] as const
+  ).flatMap(([words, label]) => words.map((w) => [normalizeForSearch(w), label])),
+)
+
+// 店の名前の言葉なら、その店の呼び名（セブン → セブン-イレブン）。ちがえば null
+export const storeOf = (word: string): string | null => STORE_WORDS[normalizeForSearch(word)] ?? null
 
 // 2つの言葉の両方に一致するものをさがす（1つの言葉で見つからないときに、言葉を2つに分けてさがす用）
 export function andQuery(a: string, b: string): LookupQuery {
@@ -163,9 +262,12 @@ export function matchLookup(q: LookupQuery, visible: string[], readings: string[
 }
 
 // 1つの言葉で何も見つからないときに試す、言葉の分け方（「さば缶」→「さば」と「缶」）。
-// 後ろを短く切るものから。どちらも2文字以上になる分け方を先にためす
+// 後ろを短く切るものから。どちらも2文字以上（か漢字1字）になる分け方を先にためす
 const SPLIT_MIN_LENGTH = 3
 const SPLIT_MAX_TRIES = 6
+
+// 分けたあとの言葉として使えるか：2字以上か、漢字1字（「鮭」「缶」「肉」）。のばし棒・小さい字・「ん」から始まるものは言葉にならない（「ちょこれ」「ーど」）
+export const wordLike = (s: string): boolean => !/^[ーっゃゅょぁぃぅぇぉんッャュョァィゥェォン]/u.test(s) && ([...s].length >= 2 || /^\p{Script=Han}$/u.test(s))
 
 export function splitCandidates(query: string): [string, string][] {
   const words = queryWords(query)
@@ -174,8 +276,7 @@ export function splitCandidates(query: string): [string, string][] {
   if (chars.length < SPLIT_MIN_LENGTH) return []
   const splits: [string, string][] = []
   for (let i = chars.length - 1; i >= 1; i--) splits.push([chars.slice(0, i).join(''), chars.slice(i).join('')])
-  const long = (s: string) => [...s].length >= 2
-  return [...splits.filter(([a, b]) => long(a) && long(b)), ...splits.filter(([a, b]) => !(long(a) && long(b)))].slice(0, SPLIT_MAX_TRIES)
+  return [...splits.filter(([a, b]) => wordLike(a) && wordLike(b)), ...splits.filter(([a, b]) => !(wordLike(a) && wordLike(b)))].slice(0, SPLIT_MAX_TRIES)
 }
 
 // ---- 候補の名前の中の、検索語と同じところ（太く見せる） ----
