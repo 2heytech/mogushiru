@@ -23145,23 +23145,6 @@
    "note": "値は公式商品ページが読み込む公式商品データAPI(dataapi.sbfoods.co.jp)より"
   },
   {
-   "jan": "4901002148072",
-   "name": "名匠本わさび(長野県産) 33g",
-   "maker": "ヱスビー食品",
-   "category": "seasoning",
-   "url": "https://www.sbfoods.co.jp/products/detail/17996.html",
-   "basis": "10gあたり",
-   "servingAmount": 10,
-   "servingUnit": "g",
-   "energyKcal": 29,
-   "protein": 0.1,
-   "fat": 0.7,
-   "carb": 5.5,
-   "salt": 0.6,
-   "fetchedAt": "2026-10-14",
-   "note": "値は公式商品ページが読み込む公式商品データAPI(dataapi.sbfoods.co.jp)より"
-  },
-  {
    "jan": "4901002190989",
    "name": "味付あらびき塩こしょう 160g",
    "maker": "ヱスビー食品",
@@ -27123,22 +27106,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-ajinomoto-a230400701",
-   "name": "「Cook Do® きょうの大皿®」 （和風合わせ調味料）白菜とひき肉の帆立だし塩あんかけ用 １００ｇ",
-   "maker": "味の素",
-   "category": "seasoning",
-   "url": "https://www.ajinomoto.co.jp/products/detail/?ProductName=cookdo_oosara_25",
-   "basis": "1人分(29g)あたり",
-   "servingAmount": 29,
-   "servingUnit": "g",
-   "energyKcal": 17,
-   "protein": 0.8,
-   "fat": 0.5,
-   "carb": 2.4,
-   "salt": 1.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-ajinomoto-a250900203",
    "name": "「Cook Do® きょうの大皿®」 （和風合わせ調味料）肉みそなす用 ９０ｇ",
    "maker": "味の素",
@@ -30068,22 +30035,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-ajinomoto-a240301703",
-   "name": "「生オリーブオイルソース」 瀬戸内レモン175g",
-   "maker": "味の素",
-   "category": "seasoning",
-   "url": "https://www.ajinomoto.co.jp/products/detail/?ProductName=oliveoil_1",
-   "basis": "1回平均使用量大さじ1杯(15g)あたり",
-   "servingAmount": 15,
-   "servingUnit": "g",
-   "energyKcal": 87,
-   "protein": 0.08,
-   "fat": 9.2,
-   "carb": 1.0,
-   "salt": 0.49,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-ajinomoto-a240300505",
    "name": "「鍋キューブ®」 うま辛キムチ 7個入 59g",
    "maker": "味の素",
@@ -30161,22 +30112,6 @@
    "fat": 0.7,
    "carb": 2.9,
    "salt": 3.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-ajinomoto-a240300402",
-   "name": "「鍋キューブ®」 鶏だしコク醤油 7個入 62g",
-   "maker": "味の素",
-   "category": "seasoning",
-   "url": "https://www.ajinomoto.co.jp/products/detail/?ProductName=nabe_15",
-   "basis": "固形キューブ1個(8.9g)あたり",
-   "servingAmount": 8.9,
-   "servingUnit": "g",
-   "energyKcal": 26,
-   "protein": 1.5,
-   "fat": 1.0,
-   "carb": 2.9,
-   "salt": 3.3,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -36919,6 +36854,26 @@
    "name": "日清オイリオ 一部の食用油（旧表示で食塩相当量の記載がない商品）",
    "maker": "日清オイリオ",
    "reason": "公式ページの栄養成分表示に食塩相当量・ナトリウムの記載がなく必須項目が欠けるため除外"
+  },
+  {
+   "name": "名匠本わさび(長野県産) 33g",
+   "maker": "ヱスビー食品",
+   "reason": "公式の商品ページがなくなった（トップページに転送、2026-12-01確認）ため外した https://www.sbfoods.co.jp/products/detail/17996.html"
+  },
+  {
+   "name": "「Cook Do® きょうの大皿®」 （和風合わせ調味料）白菜とひき肉の帆立だし塩あんかけ用 １００ｇ",
+   "maker": "味の素",
+   "reason": "公式の商品ページがなくなった（https://www.ajinomoto.co.jp/products/error/400.html に転送、2026-12-01確認）ため外した https://www.ajinomoto.co.jp/products/detail/?ProductName=cookdo_oosara_25"
+  },
+  {
+   "name": "「生オリーブオイルソース」 瀬戸内レモン175g",
+   "maker": "味の素",
+   "reason": "公式の商品ページがなくなった（https://www.ajinomoto.co.jp/products/error/400.html に転送、2026-12-01確認）ため外した https://www.ajinomoto.co.jp/products/detail/?ProductName=oliveoil_1"
+  },
+  {
+   "name": "「鍋キューブ®」 鶏だしコク醤油 7個入 62g",
+   "maker": "味の素",
+   "reason": "公式の商品ページがなくなった（https://www.ajinomoto.co.jp/products/error/400.html に転送、2026-12-01確認）ため外した https://www.ajinomoto.co.jp/products/detail/?ProductName=nabe_15"
   }
  ]
 }
