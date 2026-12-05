@@ -37,7 +37,8 @@ export const VIEW_META: Record<View, { title: string; description: string; headi
   // Google は最初の「｜」より後ろを落とすことがあるので、要点は最初の区切りに入れる。名前の読み（もぐしる）は、説明文と検索エンジン向けのデータ（alternateName）で伝える
   foods: {
     title: `食品の栄養素を検索｜カロリー・たんぱく質・ビタミンがすぐわかる｜${SITE_NAME}`,
-    heading: '食品の名前を入れるだけで、栄養素がすぐわかる',
+    // 見出しは画面には出さない（読み上げと検索エンジン用。staticSearch.ts の SEARCH_TITLE_CLASS）。タイトルの最初の区切りとそろえる
+    heading: '食品の栄養素を検索',
     description: `${SITE_NAME}（${SITE_NAME_KANA}）は、食品の名前を入れるだけで、カロリーとたんぱく質・脂質・炭水化物、ビタミン・ミネラルなど26の成分がすぐわかる、無料の栄養素検索サイトです。食材・料理と、コンビニ・外食チェーン・メーカーの商品を、ひらがな・カタカナ・漢字でさがせます。登録不要。`,
   },
   // 栄養バランス（/balance/）：検索でさがされる言葉（栄養計算・栄養バランス）を先に書く

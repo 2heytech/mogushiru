@@ -270,12 +270,23 @@ export function FoodDetailDialog({
           </div>
 
           {onCompare && item.kind === 'food' && (
-            <section aria-label="近い食材とくらべる" className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-2xl bg-white p-3 shadow-sm">
-              <div className="min-w-0 flex-1 basis-60">
-                <h3 className="text-sm font-bold">近い食材とくらべる</h3>
-                <p className="mt-0.5 text-xs text-ink-soft">
-                  {partners.length > 0 ? `${partners.map((f) => f.displayName).join('・')} と、成分を並べて見られます。ほかの食材にも入れかえられます。` : 'ほかの食材を選んで、成分を並べて見られます。'}
-                </p>
+            <section aria-labelledby="food-compare-title" className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-2xl bg-white p-3 shadow-sm">
+              <div className="min-w-0 flex-1 basis-60 space-y-1.5">
+                <h3 id="food-compare-title" className="text-sm font-bold">
+                  <span aria-hidden>⚖️ </span>ほかの食材とくらべる
+                </h3>
+                {/* 並べる相手（近い食材）を名前の札で見せる。くらべる窓で、ほかの食材に入れかえられる */}
+                {partners.length > 0 ? (
+                  <ul aria-label="並べる食材" className="flex flex-wrap gap-1">
+                    {partners.map((f) => (
+                      <li key={f.id} className="max-w-full truncate rounded-full bg-cream px-2.5 py-0.5 text-xs">
+                        {f.displayName}
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p className="text-xs text-ink-soft">ほかの食材を選んで、成分を並べて見られます。</p>
+                )}
               </div>
               <button
                 type="button"

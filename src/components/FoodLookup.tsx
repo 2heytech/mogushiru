@@ -1,4 +1,5 @@
 import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { COMPARE_MAX, nearFoods, startPartners } from '../domain/foodCompare'
 import { highlightRanges, lookupWords } from '../domain/lookupQuery'
 import { itemTotals, type Catalog } from '../domain/nutrition'
 import { nutrientFromQuery } from '../domain/nutrientWords'
@@ -29,14 +30,16 @@ import {
 } from './lookupCards'
 import { useLoadFailed } from './loadProblemContext'
 import type { Card } from './pickerCards'
-import { SEARCH_BOX_CLASS, SEARCH_HERO_CLASS, SEARCH_ICON_CLASS, SEARCH_INPUT_CLASS, SEARCH_LEAD, SEARCH_LEAD_CLASS, SEARCH_TITLE_CLASS } from './staticSearch'
+import { SEARCH_BOX_CLASS, SEARCH_HERO_CLASS, SEARCH_ICON_CLASS, SEARCH_INPUT_CLASS, SEARCH_TITLE_CLASS } from './staticSearch'
 import { useMediaQuery } from './useMediaQuery'
 
 // 「食品を調べる」の画面（名前でさがす）。成分の多い順に見る「成分ランキング」は、上のメニューの別の画面（RankingView.tsx）。
-// さがす前：最近見た食品・定番の食品（押すとすぐ栄養素の一覧）と、種類からさがす入口（食材の野菜・肉、料理の主菜・汁物、市販品の店など）。
-// 名前を入れると、食材・料理・市販品の候補がカロリーとたんぱく質・脂質・炭水化物つきで出る。種類・その中の分け方でしぼり、並べかえられる。
-// さがす欄の下の切り替え（すべて・食材・料理・市販品）で、さがす種類を先に決められる（食材だけをさがす、など。選んだ種類は、変えるまでそのまま）。
-// 候補を押すと、その食品の栄養素の一覧（FoodDetailDialog）がひらく。食材を並べてくらべる窓（FoodCompare）の入口もここ
+// さがす前：欄と、さがし方の例（押すとその言葉でさがす）・最近見た食品・定番の食品（押すとすぐ栄養素の一覧）・種類から選ぶ入口（とじてある）。
+// 説明の文は置かない（2026-12。どうさがせるかは例で見せる）。
+// 名前を入れると、食材・料理・市販品の候補がカロリーとたんぱく質・脂質・炭水化物つきで出る。さがしたあとに出る切り替え（すべて・食材・料理・市販品）と、
+// 種類の中の分け方でしぼり、並べかえられる（選んだ種類は、変えるまでそのまま）。
+// 候補を押すと、その食品の栄養素の一覧（FoodDetailDialog）がひらく。食材を並べてくらべる窓（FoodCompare）は、さがしたあとの「くらべる」（食材を選ぶ）と、
+// 栄養素の一覧の「ほかの食材とくらべる」からひらく（はじめの画面には入口を置かない）
 
 // 「すべて」で種類ごとに出す数（せまい画面／広い画面）と、1つの種類だけを見るときに1回で出す数
 const PREVIEW_NARROW = 3
@@ -76,17 +79,29 @@ function Highlighted({ name, words }: { name: string; words: string[] }) {
   return parts
 }
 
-function LookupRow({ card, catalog, words, onOpen }: { card: Card; catalog: Catalog; words: string[]; onOpen: (item: LookupItem) => void }) {
+// pick：くらべる食材を選んでいるとき。押すと、栄養素の一覧をひらくかわりに、選ぶ・外す
+type RowPick = { on: boolean; full: boolean; toggle: () => void }
+
+function LookupRow({ card, catalog, words, onOpen, pick }: { card: Card; catalog: Catalog; words: string[]; onOpen: (item: LookupItem) => void; pick?: RowPick }) {
   const totals = itemTotals({ uid: '', ...card.item }, catalog)
   const v = totals.values
   return (
     <li>
       <button
         type="button"
-        aria-haspopup="dialog"
-        onClick={() => onOpen(card.item)}
-        className="flex min-h-16 w-full items-center gap-2.5 rounded-2xl bg-white py-2 pr-2.5 pl-2.5 text-left shadow-sm transition hover:bg-coral/5"
+        {...(pick ? { 'aria-pressed': pick.on, disabled: pick.full && !pick.on } : { 'aria-haspopup': 'dialog' as const })}
+        onClick={() => (pick ? pick.toggle() : onOpen(card.item))}
+        className={`flex min-h-16 w-full items-center gap-2.5 rounded-2xl bg-white py-2 pr-2.5 pl-2.5 text-left shadow-sm transition hover:bg-coral/5 disabled:opacity-50 ${pick?.on ? 'ring-2 ring-coral' : ''}`}
       >
+        {pick && (
+          <span aria-hidden className={`grid h-6 w-6 shrink-0 place-items-center rounded-lg border-2 ${pick.on ? 'border-coral-dark bg-coral text-ink-strong' : 'border-ink/30 bg-white'}`}>
+            {pick.on && (
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="m5 12.5 4.5 4.5L19 7.5" />
+              </svg>
+            )}
+          </span>
+        )}
         {card.image ? (
           <img src={card.image} alt="" className="h-10 w-10 shrink-0 object-contain" loading="lazy" />
         ) : (
@@ -122,9 +137,11 @@ function LookupRow({ card, catalog, words, onOpen }: { card: Card; catalog: Cata
             </span>
           </span>
         </span>
-        <span aria-hidden className="shrink-0 font-bold text-coral-ink">
-          ›
-        </span>
+        {!pick && (
+          <span aria-hidden className="shrink-0 font-bold text-coral-ink">
+            ›
+          </span>
+        )}
       </button>
     </li>
   )
@@ -198,12 +215,63 @@ const PLACEHOLDER: Record<LookupKind | 'all', string> = {
   product: '商品名でさがす（例：おにぎり）',
 }
 
-// さがす前に出す「種類からさがす」。押すと、その種類の一覧になる（そのあと名前を入れると、その中でさがす）。
-// kinds：さがす種類を決めているときは、その種類だけ
-function Categories({ showAlcohol, kinds = LOOKUP_KINDS, onPick }: { showAlcohol: boolean; kinds?: LookupKind[]; onPick: (kind: LookupKind, facet: LookupFacet) => void }) {
+// さがす前に、欄の下に出す例。押すと、その言葉でさがす。説明の文のかわりに、何を・どう入れればよいかを見せる（2026-12）。
+// 食材・料理・コンビニ・外食チェーンの商品、ひらがなの書き方、成分の言葉（成分ランキングへの近道が出る）
+const EXAMPLES: { label: string; query: string; image?: string }[] = [
+  { label: '食材', query: '納豆', image: '/illustrations/food-group/04.svg' },
+  { label: '料理', query: '肉じゃが', image: '/illustrations/nikujaga.svg' },
+  { label: 'コンビニ', query: 'ファミチキ', image: '/illustrations/product/side.svg' },
+  { label: '外食チェーン', query: '牛丼 並盛', image: '/illustrations/product/bento.svg' },
+  { label: 'ひらがなでも', query: 'ほうれんそう', image: '/illustrations/food-group/06.svg' },
+  { label: '栄養素から', query: '鉄分' },
+]
+
+function Examples({ onPick }: { onPick: (query: string) => void }) {
   return (
-    <section aria-label="種類からさがす" className="space-y-3 rounded-[var(--radius-card)] bg-white/60 p-3 sm:p-4">
-      <h2 className={SECTION_TITLE}>種類からさがす</h2>
+    <ul aria-label="さがし方の例" className="grid grid-cols-3 gap-1.5 sm:grid-cols-6 lg:max-w-3xl">
+      {EXAMPLES.map((e) => (
+        <li key={e.query}>
+          <button
+            type="button"
+            aria-label={`${e.label}の例：「${e.query}」でさがす`}
+            onClick={() => onPick(e.query)}
+            className="flex min-h-24 w-full flex-col items-center justify-center gap-1 rounded-2xl bg-white px-1 py-2 shadow-sm transition hover:bg-coral/10"
+          >
+            <span className="text-2xs leading-tight font-bold text-ink-soft">{e.label}</span>
+            {e.image ? (
+              <img src={e.image} alt="" className="h-9 w-9 object-contain" loading="lazy" />
+            ) : (
+              <span aria-hidden className="grid h-9 w-9 place-items-center rounded-full bg-ok/20">
+                <UiIcon name="ranking" className="h-6 w-6" />
+              </span>
+            )}
+            <span className="text-sm leading-tight font-bold text-ink-strong">{e.query}</span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+// 「種類からさがす」。押すと、その種類の一覧になる（そのあと名前を入れると、その中でさがす）。
+// kinds：さがす種類を決めているときは、その種類だけ。collapsed：さがす前の画面では、とじておく（「種類から選ぶ」を押すとひらく）
+function Categories({
+  showAlcohol,
+  kinds = LOOKUP_KINDS,
+  collapsed = false,
+  open = false,
+  onToggle,
+  onPick,
+}: {
+  showAlcohol: boolean
+  kinds?: LookupKind[]
+  collapsed?: boolean
+  open?: boolean
+  onToggle?: (open: boolean) => void
+  onPick: (kind: LookupKind, facet: LookupFacet) => void
+}) {
+  const body = (
+    <>
       {kinds.map((kind) => {
         const facets = lookupFacets(kind, { showAlcohol, home: true })
         return (
@@ -240,6 +308,24 @@ function Categories({ showAlcohol, kinds = LOOKUP_KINDS, onPick }: { showAlcohol
           </div>
         )
       })}
+    </>
+  )
+  if (collapsed)
+    return (
+      <details open={open} onToggle={(e) => onToggle?.(e.currentTarget.open)} className="group rounded-[var(--radius-card)] bg-white/60 px-3 sm:px-4">
+        <summary className="flex min-h-12 cursor-pointer list-none items-center gap-1.5 text-sm font-bold [&::-webkit-details-marker]:hidden">
+          種類から選ぶ
+          <span aria-hidden className="text-xs transition group-open:rotate-180">
+            ▼
+          </span>
+        </summary>
+        <div className="space-y-3 pb-3 sm:pb-4">{body}</div>
+      </details>
+    )
+  return (
+    <section aria-label="種類からさがす" className="space-y-3 rounded-[var(--radius-card)] bg-white/60 p-3 sm:p-4">
+      <h2 className={SECTION_TITLE}>種類からさがす</h2>
+      {body}
     </section>
   )
 }
@@ -333,6 +419,21 @@ export function FoodLookup({
   // 候補の名前の中で色をつける言葉（2つに分けてさがしたときは、その2つ）
   const words = useMemo(() => (result.split ? result.split.flatMap(lookupWords) : lookupWords(deferred)), [result.split, deferred])
   const recentCards = useMemo(() => recent.flatMap((r) => lookupCard(r, catalog) ?? []), [recent, catalog])
+  // 「種類から選ぶ」をひらいているか（種類の一覧からもどったときも、ひらいたままにする）
+  const [categoriesOpen, setCategoriesOpen] = useState(false)
+
+  // 並べてくらべる食材を選んでいるあいだの、選んだ食材（食品番号。選んでいないときは null）。
+  // さがした結果の「食材」の見出しの「くらべる」で選びはじめる。さがす言葉を変えても、選んだものはそのまま（鹿肉を選んで、牛肉をさがして選ぶ）
+  const [picked, setPicked] = useState<string[] | null>(null)
+  const togglePick = (id: string) => setPicked((p) => (p === null ? [id] : p.includes(id) ? p.filter((x) => x !== id) : p.length < COMPARE_MAX ? [...p, id] : p))
+  const pickedFoods = useMemo(() => (picked ?? []).flatMap((id) => catalog.foods.get(id) ?? []), [picked, catalog])
+  // 1つだけ選んだときは、その食材と近い食材を並べる（栄養素の一覧の「ほかの食材とくらべる」と同じ相手）
+  const startCompare = () => {
+    const [first] = pickedFoods
+    if (!first) return
+    onCompare(pickedFoods.length === 1 ? [first.id, ...startPartners(nearFoods(first, catalog.foods.values())).map((f) => f.id)] : pickedFoods.map((f) => f.id))
+    setPicked(null)
+  }
 
   // スマホでは、キーボードが出ても候補が見えるように、さがす欄を画面の上へ寄せる
   const boxRef = useRef<HTMLDivElement>(null)
@@ -377,7 +478,22 @@ export function FoodLookup({
     return lookupFacets(k, { showAlcohol, home: true }).map((f) => ({ id: f.id, label: f.label }))
   }
 
-  const rows = (hits: LookupHit[]) => hits.map((h) => <LookupRow key={h.card.key} card={h.card} catalog={catalog} words={words} onOpen={onOpen} />)
+  const rowPick = (item: LookupItem): RowPick | undefined => {
+    if (picked === null || item.kind !== 'food') return undefined
+    return { on: picked.includes(item.refId), full: picked.length >= COMPARE_MAX, toggle: () => togglePick(item.refId) }
+  }
+  const rows = (hits: LookupHit[]) => hits.map((h) => <LookupRow key={h.card.key} card={h.card} catalog={catalog} words={words} onOpen={onOpen} pick={rowPick(h.card.item)} />)
+  // 食材の見出しの横の「くらべる」：押すと、候補の食材を選べるようになる（もう一度押すとやめる）
+  const compareToggle = (
+    <button
+      type="button"
+      aria-pressed={picked !== null}
+      onClick={() => setPicked(picked === null ? [] : null)}
+      className={`flex min-h-11 shrink-0 items-center gap-1 rounded-full px-3.5 text-xs font-bold shadow-sm transition lg:min-h-9 ${picked !== null ? 'bg-coral text-ink-strong' : 'bg-white text-coral-ink hover:bg-coral/10'}`}
+    >
+      <span aria-hidden>⚖️</span>くらべる
+    </button>
+  )
 
   // 1つの種類の一覧（さがした候補か、種類の一覧）：分け方のしぼりこみ・並べかえ・30件ずつ
   const kindList = active !== 'all' && list && (
@@ -389,18 +505,21 @@ export function FoodLookup({
           {scopeLabel && `：${scopeLabel}`}
           <span className="ml-1.5 text-xs font-normal text-ink-soft tabular-nums">{list.length.toLocaleString()}件</span>
         </h2>
-        {list.length > 1 && (
-          <label>
-            <span className="sr-only">並べかえ</span>
-            <select value={sort} onChange={(e) => set({ sort: e.target.value as LookupSort })} className="min-h-11 rounded-full bg-white px-3 text-sm text-ink shadow-sm lg:min-h-9">
-              {(Object.keys(LOOKUP_SORT_LABEL) as LookupSort[]).map((s) => (
-                <option key={s} value={s}>
-                  {LOOKUP_SORT_LABEL[s]}
-                </option>
-              ))}
-            </select>
-          </label>
-        )}
+        <div className="flex items-center gap-2">
+          {active === 'food' && list.length > 0 && compareToggle}
+          {list.length > 1 && (
+            <label>
+              <span className="sr-only">並べかえ</span>
+              <select value={sort} onChange={(e) => set({ sort: e.target.value as LookupSort })} className="min-h-11 rounded-full bg-white px-3 text-sm text-ink shadow-sm lg:min-h-9">
+                {(Object.keys(LOOKUP_SORT_LABEL) as LookupSort[]).map((s) => (
+                  <option key={s} value={s}>
+                    {LOOKUP_SORT_LABEL[s]}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+        </div>
       </div>
       {list.length === 0 ? (
         <div className="rounded-2xl bg-white/70 px-4 py-5 text-center text-sm text-ink-soft">
@@ -427,13 +546,12 @@ export function FoodLookup({
   )
 
   return (
-    <section aria-labelledby="lookup-title" className="space-y-3">
+    <section aria-labelledby="lookup-title" className={`space-y-3 ${picked !== null ? 'pb-24' : ''}`}>
       {/* はじめのページの主役：見出しと大きな検索の欄。アプリが動きだすまでの欄（StaticLayout.tsx の AppFallback）と同じ形にする（staticSearch.ts） */}
       <div className={SEARCH_HERO_CLASS}>
         <h1 id="lookup-title" className={SEARCH_TITLE_CLASS}>
           {VIEW_META.foods.heading}
         </h1>
-        <p className={SEARCH_LEAD_CLASS}>{SEARCH_LEAD}</p>
         <div ref={boxRef} className={`${SEARCH_BOX_CLASS} scroll-mt-2`}>
           <svg viewBox="0 0 24 24" aria-hidden className={SEARCH_ICON_CLASS} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
             <circle cx="11" cy="11" r="6.5" />
@@ -464,8 +582,8 @@ export function FoodLookup({
         </div>
       </div>
 
-      {/* さがす種類（さがす前から選べる。料理を選ぶ画面の種類の切り替えと同じ形で、スマホは1行に収める）。種類の一覧を見ているあいだは出さない */}
-      {!browsing && (
+      {/* さがす種類の切り替え（料理を選ぶ画面の種類の切り替えと同じ形で、スマホは1行に収める）。さがしたあとに出す（さがす前は、種類を決めているときだけ）。種類の一覧を見ているあいだは出さない */}
+      {!browsing && (searching || kind !== 'all') && (
         <div className="flex gap-0.5 rounded-full bg-white p-1 shadow-sm lg:w-fit" role="group" aria-label="さがす種類">
           {kindTabs.map((c) => (
             <button
@@ -483,36 +601,9 @@ export function FoodLookup({
       )}
 
       {!searching && !browsing && (
-        // さがす前：押すとすぐ見られる食品と、種類からさがす入口
+        // さがす前：さがし方の例（押すとその言葉でさがす）・最近見た食品・定番の食品・種類から選ぶ入口（とじておく）。説明の文は置かない
         <div className="space-y-4">
-          <p className="text-sm text-ink-soft">
-            {kind === 'food'
-              ? '食材（肉・魚・野菜など、成分表の食品）だけをさがします。漢字・ひらがな・カタカナのどれでもさがせます（鹿肉・しか・シカ）。'
-              : kind === 'dish'
-                ? '料理だけをさがします。名前を入れると、1人前のカロリーと栄養素がすぐ見られます。'
-                : kind === 'product'
-                  ? 'コンビニ・外食チェーン・メーカーの商品だけをさがします。「カレー レトルト」のように、空白で区切ってもさがせます。'
-                  : '食材だけをさがしたいときは、上の「食材」を選んでください（鹿肉・しか・シカのどれでもさがせます）。'}
-          </p>
-          {(kind === 'all' || kind === 'food') && (
-            <button
-              type="button"
-              aria-haspopup="dialog"
-              onClick={() => onCompare()}
-              className="flex min-h-14 w-full items-center gap-3 rounded-2xl bg-white px-3.5 py-2 text-left shadow-sm transition hover:bg-coral/5 lg:max-w-xl"
-            >
-              <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-ok/20 text-lg">
-                ⚖️
-              </span>
-              <span className="min-w-0 flex-1">
-                <span className="block text-sm font-bold">食材をくらべる</span>
-                <span className="block text-xs text-ink-soft">鹿肉と牛肉・豚肉など、近い食材の成分を並べて見られます</span>
-              </span>
-              <span aria-hidden className="shrink-0 font-bold text-coral-ink">
-                ›
-              </span>
-            </button>
-          )}
+          <Examples onPick={(q) => set({ query: q, kind: 'all', facet: null })} />
           {recentCards.length > 0 && (
             <section aria-label="最近見た食品" className="space-y-1.5">
               <div className="flex items-center justify-between gap-2">
@@ -526,13 +617,11 @@ export function FoodLookup({
           )}
           {index.staples.length > 0 && (
             <section aria-label="定番の食品" className="space-y-1.5">
-              <h2 className={SECTION_TITLE}>
-                定番の食品<span className="ml-1.5 text-xs font-normal text-ink-soft">押すと栄養素が見られます</span>
-              </h2>
+              <h2 className={SECTION_TITLE}>定番の食品</h2>
               <QuickChips cards={index.staples} onOpen={onOpen} />
             </section>
           )}
-          <Categories showAlcohol={showAlcohol} kinds={kind === 'all' ? LOOKUP_KINDS : [kind]} onPick={(k, f) => browse(k, f.id)} />
+          <Categories showAlcohol={showAlcohol} kinds={kind === 'all' ? LOOKUP_KINDS : [kind]} collapsed open={categoriesOpen} onToggle={setCategoriesOpen} onPick={(k, f) => browse(k, f.id)} />
         </div>
       )}
 
@@ -630,10 +719,13 @@ export function FoodLookup({
                 <div className="space-y-3 lg:grid lg:auto-cols-fr lg:grid-flow-col lg:items-start lg:gap-4 lg:space-y-0">
                   {sections.map((s) => (
                     <div key={s.kind} className="min-w-0 space-y-1.5">
-                      <h2 className={SECTION_TITLE}>
-                        {LOOKUP_KIND_LABEL[s.kind]}
-                        <span className="ml-1.5 text-xs font-normal text-ink-soft tabular-nums">{s.hits.length.toLocaleString()}件</span>
-                      </h2>
+                      <div className="flex min-h-11 items-center justify-between gap-2 lg:min-h-9">
+                        <h2 className={SECTION_TITLE}>
+                          {LOOKUP_KIND_LABEL[s.kind]}
+                          <span className="ml-1.5 text-xs font-normal text-ink-soft tabular-nums">{s.hits.length.toLocaleString()}件</span>
+                        </h2>
+                        {s.kind === 'food' && compareToggle}
+                      </div>
                       <ul className="grid grid-cols-1 gap-1.5">{rows(s.hits.slice(0, preview))}</ul>
                       {s.hits.length > preview && (
                         <button type="button" onClick={() => pickKind(s.kind)} className="min-h-11 w-full rounded-full text-sm font-bold text-coral-ink underline decoration-coral/60 underline-offset-2 hover:bg-white lg:min-h-9">
@@ -647,6 +739,45 @@ export function FoodLookup({
               {loadingNote}
             </>
           )}
+        </div>
+      )}
+
+      {picked !== null && (
+        // くらべる食材を選んでいるあいだ、画面の下に：選んだ食材と「並べてくらべる」
+        <div
+          role="toolbar"
+          aria-label="くらべる食材"
+          className="fixed inset-x-0 bottom-0 z-10 border-t border-ink/10 bg-white/95 px-4 pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-[0_-4px_12px_rgba(91,70,54,0.1)] backdrop-blur"
+        >
+          <div className="mx-auto flex max-w-6xl items-center gap-2">
+            <button
+              type="button"
+              aria-label="くらべるのをやめる"
+              onClick={() => setPicked(null)}
+              className="grid h-11 w-11 shrink-0 place-items-center rounded-full text-xl text-ink-soft hover:bg-ink/5"
+            >
+              ×
+            </button>
+            <p role="status" className="min-w-0 flex-1 text-sm leading-snug">
+              {pickedFoods.length === 0 ? (
+                <span className="text-ink-soft">くらべる食材を選んでください（{COMPARE_MAX}つまで）</span>
+              ) : (
+                <span className="line-clamp-2">
+                  <span className="font-bold tabular-nums">{pickedFoods.length}つ：</span>
+                  {pickedFoods.map((f) => f.displayName).join('・')}
+                </span>
+              )}
+            </p>
+            <button
+              type="button"
+              aria-haspopup="dialog"
+              disabled={pickedFoods.length === 0}
+              onClick={startCompare}
+              className="min-h-11 shrink-0 rounded-full bg-coral px-4 text-sm font-bold text-ink-strong shadow-sm transition hover:bg-coral-dark disabled:opacity-50 disabled:hover:bg-coral"
+            >
+              {pickedFoods.length === 1 ? '近い食材とくらべる' : '並べてくらべる'}
+            </button>
+          </div>
         </div>
       )}
     </section>

@@ -15,13 +15,11 @@ export function readStaticSearch(doc: PageLike | undefined = (globalThis as { do
   return { value: el.value, focused: doc?.activeElement === el }
 }
 
-// はじめのページ（食品の検索）の、見出しの下の説明と欄の見た目。字の大きさは、スマホで16px（これより小さいと、iPhone で欄を押したときに画面が拡大される）。アプリの欄（FoodLookup.tsx）と、アプリが動きだすまでの欄（AppFallback）で同じにして、
-// 入れかわるときに位置や大きさが変わらないようにする
-export const SEARCH_LEAD = '食材・料理と、コンビニ・外食チェーン・メーカーの商品の、カロリーと栄養素を調べられます。ひらがな・カタカナ・漢字のどれでもさがせます。'
-export const SEARCH_HERO_CLASS = 'space-y-2.5 rounded-[var(--radius-card)] bg-white/60 p-4 sm:p-5'
-// 見出しは「、」のあとで折り返す（「栄|養素」のように言葉の途中で切らない）。入りきらない幅では、どこでも折り返す
-export const SEARCH_TITLE_CLASS = 'text-xl leading-snug font-bold [overflow-wrap:anywhere] [word-break:keep-all] sm:text-2xl'
-export const SEARCH_LEAD_CLASS = 'text-sm leading-relaxed text-ink-soft'
+// はじめのページ（食品の検索）の欄の見た目。字の大きさは、スマホで16px（これより小さいと、iPhone で欄を押したときに画面が拡大される）。アプリの欄（FoodLookup.tsx）と、アプリが動きだすまでの欄（AppFallback）で同じにして、
+// 入れかわるときに位置や大きさが変わらないようにする。
+// 見出しと説明の文は画面に出さない（2026-12。どうさがせるかは、欄の下の例で見せる）。見出しは、読み上げと検索エンジンのために見えない形で置く
+export const SEARCH_HERO_CLASS = 'pt-5 pb-1 sm:pt-8'
+export const SEARCH_TITLE_CLASS = 'sr-only'
 export const SEARCH_BOX_CLASS = 'relative w-full lg:max-w-2xl'
 export const SEARCH_ICON_CLASS = 'pointer-events-none absolute top-1/2 left-4 h-6 w-6 -translate-y-1/2 text-coral-ink'
 export const SEARCH_INPUT_CLASS =
