@@ -141,6 +141,12 @@ describe('さがしやすくする工夫', () => {
     expect(result('ほげほげ', more())).toEqual({ sections: [], split: null })
   })
 
+  it('かな1字を残す分け方ではさがさない（「ぬるぽ」で「ぬ」と「るぽ」の入った商品を出さない）', () => {
+    const c = more()
+    c.products.set('topvalu-1', product('topvalu-1', 'テスト ナチュラルポークヌードル'))
+    expect(result('ぬるぽ', c)).toEqual({ sections: [], split: null })
+  })
+
   it('候補には、種類の中の分け方（食品群・料理の種類・店）が付く', () => {
     const facets = (query: string, kind: string) => search(query, more()).find((s) => s.kind === kind)?.hits.map((h) => h.facet)
     expect(facets('ツナ', 'food')).toEqual(['10'])
