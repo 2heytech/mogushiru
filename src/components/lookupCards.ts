@@ -359,9 +359,10 @@ function firstFound(index: LookupIndex, queries: (string | null | undefined)[], 
 }
 
 // 1つの言葉で何も見つからないときに、言葉を2つに分けてさがす。どちらも2字以上（か漢字1字）の分け方の中で、いちばん多く見つかるもの
-// （「おにぎり鮭」は「おにぎ」「り鮭」より「おにぎり」「鮭」）。short のときは、かな1字を残す分け方（「とうもろこ」「し」など）
-function bestSplit(index: LookupIndex, query: string, short = false): { found: Ranked[]; split: [string, string] } | null {
-  const pass = splitCandidates(query).filter(([a, b]) => (wordLike(a) && wordLike(b)) !== short)
+// （「おにぎり鮭」は「おにぎ」「り鮭」より「おにぎり」「鮭」）。かな1字を残す分け方（「ぬ」「るぽ」）はしない：
+// かな1字はどの名前にもたいてい入っているので、関係のないもの（「ぬるぽ」でナチュラルポークヌードル）を出してしまう
+function bestSplit(index: LookupIndex, query: string): { found: Ranked[]; split: [string, string] } | null {
+  const pass = splitCandidates(query).filter(([a, b]) => wordLike(a) && wordLike(b))
   let best: { found: Ranked[]; split: [string, string] } | null = null
   for (const [a, b] of pass) {
     const found = run(index, andQuery(a, b))
@@ -404,8 +405,8 @@ export function searchLookup(index: LookupIndex, query: string): LookupResult {
   if (found.length === 0) found = firstFound(index, [query, plain, noNo], ['loose'])
   let split: LookupResult['split'] = null
   let near = false
-  // 打ちまちがい（語ぜんたいがほぼ同じもの）→ 2つに分ける → 打ちまちがい（語の途中）→ かな1字を残して2つに分ける
-  for (const step of ['near', 'split', 'typo', 'short'] as const) {
+  // 打ちまちがい（語ぜんたいがほぼ同じもの）→ 2つに分ける → 打ちまちがい（語の途中）
+  for (const step of ['near', 'split', 'typo'] as const) {
     if (found.length > 0) break
     if (step === 'near' || step === 'typo') {
       found = firstFound(index, [kana, plain ?? query], [step])
@@ -413,7 +414,7 @@ export function searchLookup(index: LookupIndex, query: string): LookupResult {
       // 語ぜんたいで見つからなかった種類は、語の途中もくらべて足す（「ちょこれーど」で、食材のミルクチョコレート）
       if (step === 'near' && near && found.length < LOOKUP_KINDS.length) found = merge(found, missing(firstFound(index, [kana, plain ?? query], ['typo'])))
     } else {
-      const best = bestSplit(index, plain ?? query, step === 'short')
+      const best = bestSplit(index, plain ?? query)
       if (best) ({ found, split } = best)
     }
   }
