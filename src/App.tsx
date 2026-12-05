@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { trackPageView } from './analytics'
 import { Customizer } from './components/Customizer'
 import { prioritySlots, withSlot } from './domain/customize'
@@ -40,12 +40,10 @@ import {
   menuScreenState,
   nutrientFromSlug,
   READING_LINKS,
-  VIEW_FEATURE,
   VIEW_META,
   VIEW_PATH,
   viewFromLocation,
   withoutAppLinkParam,
-  type Feature,
   type MenuScreen,
   type View,
 } from './routes'
@@ -55,6 +53,7 @@ import { IdealMealDialog, MenuActions, SaveMenuDialog, SavedMenusDialog, SlotCho
 import { MenuBuilderDialog } from './components/MenuBuilder'
 import { DayInfo } from './components/SummaryPanel'
 import { STORES_DATA_NAME, useCatalog, withMyData } from './data/catalog'
+import { readStaticSearch } from './components/staticSearch'
 import { usePrices } from './data/prices'
 import { knownItemsOnly, menuTotals, type Catalog } from './domain/nutrition'
 import { resultPreview, SAMPLE_MENU_ID } from './domain/resultPreview'
@@ -67,6 +66,7 @@ import { drinkSpec } from './domain/drinks'
 import { MY_PRODUCT_PREFIX, useAppStore } from './store/useAppStore'
 import { DEFAULT_PROFILE_LABEL } from './components/labels'
 import { LogoMogu } from './components/Mascot'
+import { FeatureTabs, FeatureTabsCompact } from './components/FeatureTabs'
 import { UiIcon } from './components/UiIcon'
 
 const sameIngredients = (a: Ingredient[], b: Ingredient[]) =>
@@ -78,50 +78,6 @@ const NAV_BUTTON =
 
 // 最初の画面の「結果の例」に使う献立の名前（データを読み終える前から、枠の高さをそろえるのに使う）
 const SAMPLE_MENU_NAME = IDEAL_MENUS.find((m) => m.id === SAMPLE_MENU_ID)?.name
-
-// lg（ヘッダーに1段で並べる幅）は、「栄養の目安を設定」のボタンと並ぶので少し小さく
-const ICON_CLASS = 'h-6 w-6 shrink-0 sm:h-9 sm:w-9 lg:h-7 lg:w-7 xl:h-9 xl:w-9'
-
-// 上のメニュー（3つ）。title の | は狭い画面で折り返してよい位置。いつも上に並べて、いまどれを見ているかと、ほかに何があるかが分かるようにする。
-// 名前は、幅320pxのスマホでも3つ並んで収まる短さにする（「1日の栄養バランスを確認」→「栄養バランス」など）。
-// 「料理をアレンジ」は、ここには出さない：栄養バランスの中の画面にして、1日の食事・最初の画面から入る（その画面を見ているあいだは、
-// 「栄養バランス」を選んだ形にする。routes.ts の VIEW_FEATURE）
-const FEATURES: { view: Feature; icon: ReactNode; title: string; lead: string }[] = [
-  { view: 'menu', icon: <UiIcon name="menu" className={ICON_CLASS} />, title: '栄養|バランス', lead: '朝・昼・晩の料理を選んで確かめる' },
-  { view: 'foods', icon: <UiIcon name="search" className={ICON_CLASS} />, title: '食品を|調べる', lead: '名前でさがして栄養素を見る' },
-  { view: 'ranking', icon: <UiIcon name="ranking" className={ICON_CLASS} />, title: '成分|ランキング', lead: '成分の多い食品を順に見る' },
-]
-
-// いま見ている画面のメニューか。そのメニューの画面そのもの（押しても移らない）なら 'page'、中の別の画面（料理をアレンジ）なら 'true'
-const featureCurrent = (feature: Feature, view: View): 'page' | 'true' | undefined => (VIEW_FEATURE[view] !== feature ? undefined : view === feature ? 'page' : 'true')
-
-// 広い画面（lg）ではロゴと「栄養の目安を設定」の間に1段で並べる小さな形
-function FeatureTabsCompact({ view, onChange }: { view: View; onChange: (v: View) => void }) {
-  return (
-    <nav aria-label="機能の切り替え" className="flex gap-1.5 xl:gap-2">
-      {FEATURES.map((f) => {
-        const current = featureCurrent(f.view, view)
-        const active = Boolean(current)
-        return (
-          <a
-            key={f.view}
-            href={VIEW_PATH[f.view]}
-            aria-current={current}
-            onClick={(e) => inAppLink(e, () => onChange(f.view))}
-            title={f.lead}
-            // いまいるメニューは、サンゴ色でぬる（ほかのタブと同じ見せ方。白いままだと、となりと見分けにくい）
-            className={`flex min-h-12 items-center gap-1.5 rounded-full border-2 pr-3 pl-2 text-sm font-bold whitespace-nowrap transition xl:pr-4 ${
-              active ? 'border-coral bg-coral text-ink-strong shadow-sm' : 'border-transparent bg-white/60 text-ink hover:bg-white'
-            }`}
-          >
-            {f.icon}
-            {f.title.replaceAll('|', '')}
-          </a>
-        )
-      })}
-    </nav>
-  )
-}
 
 // 読みもののページ（献立の例・料理のカロリー・栄養）への入口。広い画面では、上のメニューのとなりに小さく並べる。
 // 食品成分ランキングへは「成分ランキング」の画面の中から。スマホでは、1日の食事の「メニュー」・最初の画面・フッターから入る
@@ -144,44 +100,6 @@ function ReadingNav() {
   )
 }
 
-function FeatureTabs({ view, onChange }: { view: View; onChange: (v: View) => void }) {
-  return (
-    <nav aria-label="機能の切り替え" className="mb-3 grid grid-cols-3 gap-1.5 sm:mb-4 sm:gap-2 lg:hidden">
-      {FEATURES.map((f) => {
-        const current = featureCurrent(f.view, view)
-        const active = Boolean(current)
-        return (
-          <a
-            key={f.view}
-            href={VIEW_PATH[f.view]}
-            aria-current={current}
-            onClick={(e) => inAppLink(e, () => onChange(f.view))}
-            className={`block min-h-14 rounded-2xl border-2 px-0.5 py-1.5 text-center transition sm:min-h-16 sm:px-4 sm:py-2 sm:text-left ${
-              active ? 'border-coral bg-coral text-ink-strong shadow-sm' : 'border-transparent bg-white/60 text-ink-soft hover:bg-white'
-            }`}
-          >
-            {/* スマホは3つ並ぶので、アイコンの下に名前だけ。広い画面では横並びに説明も添える */}
-            <span
-              className={`flex flex-col items-center gap-0.5 text-2xs leading-[1.3] font-bold tracking-tight sm:flex-row sm:gap-1.5 sm:text-sm sm:tracking-normal lg:text-base lg:whitespace-nowrap ${active ? 'text-ink-strong' : 'text-ink'}`}
-            >
-              {f.icon}
-              <span className="[word-break:keep-all]">
-                {f.title.split('|').map((part, i) => (
-                  <Fragment key={part}>
-                    {i > 0 && <wbr />}
-                    {part}
-                  </Fragment>
-                ))}
-              </span>
-            </span>
-            <span className="mt-0.5 hidden text-xs leading-snug sm:block">{f.lead}</span>
-          </a>
-        )
-      })}
-    </nav>
-  )
-}
-
 const menuHasItems = () => SLOTS.some((s) => useAppStore.getState().menu[s].length > 0)
 
 // 履歴に印がないとき（ほかのサイトから来た・# を書きかえた）は、料理が入っていれば1日の食事、空なら最初の画面
@@ -191,7 +109,7 @@ const screenFromHistory = (): MenuScreen => menuScreenFromState(window.history.s
 // 「栄養バランス」の中の、最初の画面と1日の食事のどちらを出すか（screen）は、履歴の印で持つ（URL は同じ /。routes.ts）。
 // 古い # のリンク（/#ranking）で来たときは、その画面を開いてアドレス欄を新しい URL に直す
 function useView(): { view: View; screen: MenuScreen; go: (v: View, screen?: MenuScreen, how?: 'push' | 'replace') => void } {
-  const [view, setView] = useState<View>(() => viewFromLocation(window.location.pathname, window.location.hash))
+  const [view, setView] = useState<View>(() => viewFromLocation(window.location.pathname, window.location.hash, window.location.search))
   // ひらいたとき、1日の食事が空なら最初の画面から。料理が入っていれば1日の食事（読みこみ直したときは、その前に見ていたほう）
   const [screen, setScreen] = useState<MenuScreen>(() => (menuHasItems() ? screenFromHistory() : 'start'))
   const firstScreen = useRef(screen)
@@ -204,7 +122,7 @@ function useView(): { view: View; screen: MenuScreen; go: (v: View, screen?: Men
         window.location.replace(page)
         return
       }
-      const legacy = legacyRedirect(pathname, hash)
+      const legacy = legacyRedirect(pathname, hash, search)
       if (legacy) window.history.replaceState(window.history.state, '', legacy + search)
     }
     const sync = () => {
@@ -215,7 +133,7 @@ function useView(): { view: View; screen: MenuScreen; go: (v: View, screen?: Men
         return
       }
       fixLegacy()
-      setView(viewFromLocation(window.location.pathname, window.location.hash))
+      setView(viewFromLocation(window.location.pathname, window.location.hash, window.location.search))
       setScreen(screenFromHistory())
     }
     // ひらいたときの画面は、上の useState で URL から決めてある（古い # のリンクも）。ここではアドレス欄を直すだけ
@@ -264,8 +182,11 @@ function dropQueryParam(name: string) {
   if (rest !== null) window.history.replaceState(window.history.state, '', window.location.pathname + rest)
 }
 
+// 「食品を調べる」で、まだ何も読み終えていないあいだに使う空のカタログ（さがす欄と種類の入口だけを先に出す）
+const EMPTY_CATALOG: Catalog = { dishes: new Map(), foods: new Map(), products: new Map(), myDishes: new Map() }
+
 export default function App() {
-  const { state: catalogState, loadStores, retry: retryLoad, retrying } = useCatalog()
+  const { state: catalogState, early: earlyData, loadStores, retry: retryLoad, retrying } = useCatalog()
   const prices = usePrices()
   const { view, screen, go } = useView()
   // 「食品を調べる」「料理をアレンジ」で1日の食事に足したあとは、「栄養バランス」を1日の食事からひらく（最初の画面のままだと、足したものを見るのにもう1回押すことになる）
@@ -333,7 +254,9 @@ export default function App() {
   } = useAppStore()
   const [savedDialog, setSavedDialog] = useState<'save' | 'load' | null>(null)
   // 「食品を調べる」の名前でさがす画面の、さがしている言葉としぼりこみ（ランキングやほかのタブへ行ってもどっても、続きから見られるように）
-  const [lookup, setLookup] = useState<LookupState>(INITIAL_LOOKUP)
+  // 最初の HTML の検索の欄に、アプリが動きだす前から打っていた字は、そのまま引きつぐ
+  const [staticSearch] = useState(readStaticSearch)
+  const [lookup, setLookup] = useState<LookupState>(() => ({ ...INITIAL_LOOKUP, query: staticSearch.value }))
   // 栄養素の一覧をひらいている食品（名前でさがした候補か、ランキングの行を押したもの）
   const [foodDetail, setFoodDetail] = useState<LookupItem | null>(null)
   // 食品のページの「食べた量で計算する」から来たとき（/foods/#food=<食品番号>）は、その食品の栄養素の一覧をひらく（量は1回の量から）
@@ -373,8 +296,13 @@ export default function App() {
     () => (catalogState.status === 'ready' ? withMyData(catalogState.catalog, myDishes, myProducts) : null),
     [catalogState, myDishes, myProducts],
   )
+  // 「食品を調べる」と栄養素の一覧は、料理・市販品・食材の3つがそろう前から、読み終えた分（食材から先に読む）で出す
+  const earlyCatalog = useMemo(() => (earlyData ? withMyData(earlyData, myDishes, myProducts) : null), [earlyData, myDishes, myProducts])
+  const lookupCatalog = catalog ?? earlyCatalog
   // コンビニ・メーカーの商品はあとから読むので、読み終えるまでは「ない商品」と決めつけない
   const storesLoaded = catalogState.status === 'ready' && catalogState.storesLoaded
+  // 「食品を調べる」で、まだ読み込み中のデータ（そう出す）
+  const lookupLoading = !lookupCatalog ? '食品のデータ' : !catalog ? '料理・市販品' : !storesLoaded ? STORES_DATA_NAME : null
   // 読み込めなかったデータ（通信の失敗など）。あるあいだは、もう一度読み込む案内を出す
   const loadProblem = useMemo(
     () => ({ failed: catalogState.status === 'ready' ? catalogState.failed : [], retry: retryLoad, retrying }),
@@ -439,9 +367,9 @@ export default function App() {
   useEffect(() => dropQueryParam('add'), [])
   const adding = addStart && catalog ? addChoice(addTargetFromParam(addStart), catalog) : null
   // 栄養素の一覧をひらく食品：画面で押したものが先、なければ URL で指定されたもの
-  const startFood = foodStart && catalog ? addChoice({ kind: 'food', id: foodStart }, catalog)?.item : undefined
+  const startFood = foodStart && lookupCatalog ? addChoice({ kind: 'food', id: foodStart }, lookupCatalog)?.item : undefined
   const shownFood = foodDetail ?? startFood ?? null
-  const comparedFood = compareOpen && compareDetail && catalog ? addChoice({ kind: 'food', id: compareDetail }, catalog)?.item : undefined
+  const comparedFood = compareOpen && compareDetail && lookupCatalog ? addChoice({ kind: 'food', id: compareDetail }, lookupCatalog)?.item : undefined
 
   // 献立の例のページから「この献立をアプリで開く」で来たとき（/#menu=<id>）は、その献立の例をプロフィールに合わせて入れる
   const menuRequest = useRef(queryParam('menu'))
@@ -627,7 +555,7 @@ export default function App() {
 
   // 画面の中身を出せるか（最初の画面と「このサイトについて」は、データを待たない）。フッターは中身と一緒に出す
   // （読み込み中に先に出すと、中身が出たときに押し下げられて画面が動く）
-  const contentReady = (view === 'menu' && showStart) || Boolean(catalog && totals && (view !== 'menu' || !waitingForStores))
+  const contentReady = (view === 'menu' && showStart) || (view === 'foods' && lookupCatalog !== null) || Boolean(catalog && totals && (view !== 'menu' || !waitingForStores))
 
   return (
     <LoadProblemContext.Provider value={loadProblem}>
@@ -637,11 +565,16 @@ export default function App() {
         {/* ロゴは見出し（h1）にしない。h1 は、それぞれの画面の見出し（最初の画面のキャッチコピー・「1日の食事」・「食品を調べる」など）。
             検索エンジンは h1 をページの題として読むので、どの画面も「モグシル」だけにならないようにする */}
         <div className="shrink-0">
-          {/* ロゴを押すと、どの画面からでも最初の画面へ（入れた料理はそのまま） */}
+          {/* ロゴを押すと、どの画面からでも、はじめのページ（食品の検索）へ。さがす語は消す（選んだ種類はそのまま。入れた料理もそのまま） */}
           <a
-            href={VIEW_PATH.menu}
-            onClick={(e) => inAppLink(e, openStart)}
-            title="最初の画面へ"
+            href={VIEW_PATH.foods}
+            onClick={(e) =>
+              inAppLink(e, () => {
+                setLookup((l) => ({ ...INITIAL_LOOKUP, kind: l.kind }))
+                go('foods')
+              })
+            }
+            title="はじめのページへ"
             className="flex items-center gap-1 rounded-2xl focus-visible:ring-4 focus-visible:ring-coral/40 focus-visible:outline-none min-[360px]:gap-1.5"
           >
             <LogoMogu className="h-10 w-10 sm:h-12 sm:w-12" />
@@ -700,11 +633,12 @@ export default function App() {
             onOpenDay={openDay}
           />
         </main>
-      ) : catalog && view === 'foods' ? (
+      ) : view === 'foods' ? (
         <main tabIndex={-1} className="space-y-4 outline-none">
           <FoodLookup
-            catalog={catalog}
-            storesLoaded={storesLoaded}
+            catalog={lookupCatalog ?? EMPTY_CATALOG}
+            loading={lookupLoading}
+            autoFocus={staticSearch.focused}
             showAlcohol={profile.age >= 20}
             state={lookup}
             onState={setLookup}
@@ -714,6 +648,10 @@ export default function App() {
             onCompare={(ids) => {
               if (ids) setCompareIds(ids)
               setCompareOpen(true)
+            }}
+            onRanking={(key) => {
+              setRankingStart(key)
+              go('ranking')
             }}
           />
         </main>
@@ -984,12 +922,12 @@ export default function App() {
 
       <ConfirmHost />
 
-      {catalog && shownFood && lookupItemExists(shownFood, catalog) && (
+      {lookupCatalog && shownFood && lookupItemExists(shownFood, lookupCatalog) && (
         <FoodDetailDialog
           // 別の食品をひらいたら、量などを作り直す
           key={`${shownFood.kind}:${shownFood.refId}`}
           item={shownFood}
-          catalog={catalog}
+          catalog={lookupCatalog}
           targets={targets}
           profileSet={profileSet}
           // 栄養素を見た食品を、その量のまま1日の食事に足す
@@ -1008,10 +946,10 @@ export default function App() {
           }}
         />
       )}
-      {catalog && compareOpen && (
+      {lookupCatalog && compareOpen && (
         <FoodCompare
           ids={compareIds}
-          catalog={catalog}
+          catalog={lookupCatalog}
           onChange={setCompareIds}
           onOpenFood={setCompareDetail}
           onClose={() => {
@@ -1020,11 +958,11 @@ export default function App() {
           }}
         />
       )}
-      {catalog && comparedFood && (
+      {lookupCatalog && comparedFood && (
         <FoodDetailDialog
           key={`compare:${comparedFood.refId}`}
           item={comparedFood}
-          catalog={catalog}
+          catalog={lookupCatalog}
           targets={targets}
           profileSet={profileSet}
           above

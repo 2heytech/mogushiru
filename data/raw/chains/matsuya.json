@@ -1,0 +1,3029 @@
+{
+ "fetchedAt": "2026-12-05",
+ "items": [
+  {
+   "chain": "matsuya",
+   "name": "牛めし（小盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 495,
+    "protein": 14.5,
+    "fat": 21.5,
+    "carb": 60,
+    "salt": 2.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛めし（並盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 670,
+    "protein": 18.8,
+    "fat": 27.2,
+    "carb": 85.9,
+    "salt": 3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛めし（大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 911,
+    "protein": 24.4,
+    "fat": 33.8,
+    "carb": 124.6,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛めし（特盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1203,
+    "protein": 34.4,
+    "fat": 52.9,
+    "carb": 145.9,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛めし（あたま大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 743,
+    "protein": 21.9,
+    "fat": 33.5,
+    "carb": 87.5,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ネギたっぷり旨辛ネギたま牛めし（小盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 603,
+    "protein": 21.6,
+    "fat": 27.7,
+    "carb": 65.7,
+    "salt": 3.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ネギたっぷり旨辛ネギたま牛めし（並盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 804,
+    "protein": 26.4,
+    "fat": 34.5,
+    "carb": 94.9,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ネギたっぷり旨辛ネギたま牛めし（あたま大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 877,
+    "protein": 29.4,
+    "fat": 40.8,
+    "carb": 96.5,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "鬼おろしポン酢牛めし（小盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 521,
+    "protein": 15.7,
+    "fat": 21.7,
+    "carb": 65.2,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "鬼おろしポン酢牛めし（並盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 697,
+    "protein": 20,
+    "fat": 27.4,
+    "carb": 91.2,
+    "salt": 4.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "鬼おろしポン酢牛めし（大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 938,
+    "protein": 25.5,
+    "fat": 34,
+    "carb": 129.9,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "鬼おろしポン酢牛めし（特盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1230,
+    "protein": 35.6,
+    "fat": 53.1,
+    "carb": 151.1,
+    "salt": 5.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "鬼おろしポン酢牛めし（あたま大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 770,
+    "protein": 23,
+    "fat": 33.7,
+    "carb": 92.8,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムチ牛めし（小盛）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 544,
+    "protein": 16.3,
+    "fat": 22.3,
+    "carb": 68.9,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムチ牛めし（並盛）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 719,
+    "protein": 20.6,
+    "fat": 28.1,
+    "carb": 94.9,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムチ牛めし（大盛）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 960,
+    "protein": 26.1,
+    "fat": 34.7,
+    "carb": 133.6,
+    "salt": 5.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムチ牛めし（特盛）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1252,
+    "protein": 36.2,
+    "fat": 53.8,
+    "carb": 154.8,
+    "salt": 6.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムチ牛めし（あたま大盛）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 792,
+    "protein": 23.6,
+    "fat": 34.4,
+    "carb": 96.5,
+    "salt": 5.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チーズ牛めし（小盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 688,
+    "protein": 24.7,
+    "fat": 37.2,
+    "carb": 62.6,
+    "salt": 3.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チーズ牛めし（並盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 863,
+    "protein": 29,
+    "fat": 42.9,
+    "carb": 88.6,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チーズ牛めし（大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1104,
+    "protein": 34.5,
+    "fat": 49.6,
+    "carb": 127.3,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チーズ牛めし（特盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1397,
+    "protein": 44.6,
+    "fat": 68.7,
+    "carb": 148.5,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チーズ牛めし（あたま大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 936,
+    "protein": 32,
+    "fat": 49.3,
+    "carb": 90.2,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマチーズ牛めし(小盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 739,
+    "protein": 25.8,
+    "fat": 40,
+    "carb": 67.5,
+    "salt": 4.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマチーズ牛めし(並盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 914,
+    "protein": 30.1,
+    "fat": 45.7,
+    "carb": 93.4,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマチーズ牛めし(大盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1155,
+    "protein": 35.6,
+    "fat": 52.3,
+    "carb": 132.2,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマチーズ牛めし(特盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1447,
+    "protein": 45.7,
+    "fat": 71.4,
+    "carb": 153.4,
+    "salt": 6.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマチーズ牛めし(あたま大盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 987,
+    "protein": 33.1,
+    "fat": 52,
+    "carb": 95.1,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "創業ビーフカレー",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 769,
+    "protein": 17.9,
+    "fat": 28.8,
+    "carb": 102.8,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "創業ビーフカレー単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 386,
+    "protein": 10.9,
+    "fat": 26.9,
+    "carb": 22.2,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チーズ創業ビーフカレー",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 972,
+    "protein": 28.3,
+    "fat": 45.2,
+    "carb": 105.9,
+    "salt": 5.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "創業ビーフカレギュウ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 991,
+    "protein": 27.1,
+    "fat": 48.6,
+    "carb": 106.8,
+    "salt": 5.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ハンバーグ創業ビーフカレー",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1125,
+    "protein": 33.4,
+    "fat": 55.1,
+    "carb": 114.3,
+    "salt": 6.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムカル丼（小盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 667,
+    "protein": 17.9,
+    "fat": 31.2,
+    "carb": 71.8,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムカル丼（並盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 793,
+    "protein": 19.8,
+    "fat": 31.4,
+    "carb": 99.7,
+    "salt": 5.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムカル丼（大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1153,
+    "protein": 28.6,
+    "fat": 46.5,
+    "carb": 143.1,
+    "salt": 6.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムカル丼（特盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1423,
+    "protein": 35.8,
+    "fat": 61.3,
+    "carb": 167.5,
+    "salt": 8.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムカル丼MEGA盛り",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1687,
+    "protein": 45.8,
+    "fat": 90.3,
+    "carb": 154.9,
+    "salt": 9.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛ビビン丼（小盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 669,
+    "protein": 23,
+    "fat": 30.3,
+    "carb": 74.5,
+    "salt": 5.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛ビビン丼（並盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 840,
+    "protein": 27.2,
+    "fat": 36,
+    "carb": 99.7,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛ビビン丼（大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1077,
+    "protein": 32.6,
+    "fat": 42.6,
+    "carb": 137.7,
+    "salt": 5.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "松屋の牛焼肉丼(小盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 632,
+    "protein": 18.5,
+    "fat": 32.4,
+    "carb": 66.8,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "松屋の牛焼肉丼(並盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 756,
+    "protein": 20.6,
+    "fat": 32.9,
+    "carb": 93.3,
+    "salt": 4.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "松屋の牛焼肉丼(大盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1038,
+    "protein": 27.3,
+    "fat": 43.3,
+    "carb": 132.8,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛カットステーキ丼",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 718,
+    "protein": 31.7,
+    "fat": 25.1,
+    "carb": 88.9,
+    "salt": 4.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ダブル牛カットステーキ丼",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1056,
+    "protein": 56.5,
+    "fat": 48.3,
+    "carb": 98,
+    "salt": 7.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "トリプル牛カットステーキ丼",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1395,
+    "protein": 81.2,
+    "fat": 71.4,
+    "carb": 107.1,
+    "salt": 10.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロースネギ塩丼(小盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 560,
+    "protein": 21.3,
+    "fat": 24.4,
+    "carb": 61.4,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロースネギ塩丼(並盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 685,
+    "protein": 23.3,
+    "fat": 25.8,
+    "carb": 86.3,
+    "salt": 5.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロースネギ塩丼(大盛)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 951,
+    "protein": 31,
+    "fat": 33.9,
+    "carb": 124.8,
+    "salt": 7.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロースネギ塩丼MEGA盛り",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1293,
+    "protein": 50.8,
+    "fat": 61.8,
+    "carb": 127.9,
+    "salt": 9.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛焼肉定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 806,
+    "protein": 23.3,
+    "fat": 41.3,
+    "carb": 86.5,
+    "salt": 2.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛焼肉単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 403,
+    "protein": 15.2,
+    "fat": 39.2,
+    "carb": 1.6,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛焼肉ダブル単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 805,
+    "protein": 30.3,
+    "fat": 78.3,
+    "carb": 3.2,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛焼肉Ｗ定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1209,
+    "protein": 38.4,
+    "fat": 80.5,
+    "carb": 88.1,
+    "salt": 2.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛焼肉Ｗ単品",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 805,
+    "protein": 30.3,
+    "fat": 78.3,
+    "carb": 3.2,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "カルビ焼肉定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 918,
+    "protein": 25,
+    "fat": 46,
+    "carb": 92.2,
+    "salt": 3.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "カルビ焼肉単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 514,
+    "protein": 16.9,
+    "fat": 43.8,
+    "carb": 7.3,
+    "salt": 1.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "カルビ焼肉ダブル単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1027,
+    "protein": 33.7,
+    "fat": 87.5,
+    "carb": 14.6,
+    "salt": 3.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "カルビ焼肉Ｗ定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1432,
+    "protein": 41.9,
+    "fat": 89.8,
+    "carb": 99.5,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "カルビ焼肉Ｗ単品",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1028,
+    "protein": 33.7,
+    "fat": 87.6,
+    "carb": 14.6,
+    "salt": 3.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "炙り焼鮭定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 689,
+    "protein": 26.7,
+    "fat": 23.1,
+    "carb": 91.3,
+    "salt": 5.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマハンバーグ定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 955,
+    "protein": 32,
+    "fat": 40,
+    "carb": 108.6,
+    "salt": 5.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマハンバーグ定食ダブル",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1434,
+    "protein": 50.1,
+    "fat": 73,
+    "carb": 132,
+    "salt": 9.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマハンバーグ単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 551,
+    "protein": 23.9,
+    "fat": 37.9,
+    "carb": 23.7,
+    "salt": 4.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "うまトマハンバーグダブル単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1101,
+    "protein": 47.8,
+    "fat": 75.7,
+    "carb": 47.3,
+    "salt": 8.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ブラウンハンバーグ定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 920,
+    "protein": 26.5,
+    "fat": 38.3,
+    "carb": 111.9,
+    "salt": 5.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ブラウンハンバーグ定食ダブル",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1426,
+    "protein": 44.7,
+    "fat": 73.4,
+    "carb": 138.7,
+    "salt": 9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ブラウンハンバーグ単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 517,
+    "protein": 18.4,
+    "fat": 36.1,
+    "carb": 27,
+    "salt": 3.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ブラウンハンバーグダブル単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1022,
+    "protein": 36.6,
+    "fat": 71.2,
+    "carb": 53.8,
+    "salt": 7.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "オニオングラタンチーズハンバーグ定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1054,
+    "protein": 31.5,
+    "fat": 47.5,
+    "carb": 118.8,
+    "salt": 5.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "オニオングラタンチーズハンバーグ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1030,
+    "protein": 30.3,
+    "fat": 47.3,
+    "carb": 113.6,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "オニオングラタンチーズハンバーグ(単品)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 650,
+    "protein": 23.4,
+    "fat": 45.4,
+    "carb": 33.9,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "生姜焼き定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 952,
+    "protein": 30.8,
+    "fat": 43.8,
+    "carb": 106.4,
+    "salt": 6.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "生姜焼き定食ダブル",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1361,
+    "protein": 53.3,
+    "fat": 70.6,
+    "carb": 126.7,
+    "salt": 10.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "生姜焼き単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 548,
+    "protein": 22.6,
+    "fat": 41.6,
+    "carb": 21.5,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "生姜焼きダブル単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1096,
+    "protein": 45.3,
+    "fat": 83.3,
+    "carb": 42.9,
+    "salt": 9.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "マヨネーズ(単品)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 139,
+    "protein": 0.1,
+    "fat": 14.8,
+    "carb": 1.1,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロース焼肉定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 736,
+    "protein": 27.9,
+    "fat": 28.9,
+    "carb": 88.7,
+    "salt": 3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロース焼肉定食ダブル",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1069,
+    "protein": 47.8,
+    "fat": 55.6,
+    "carb": 92.5,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロース焼肉単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 332,
+    "protein": 19.8,
+    "fat": 26.7,
+    "carb": 3.8,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロース焼肉ダブル単品(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 665,
+    "protein": 39.7,
+    "fat": 53.4,
+    "carb": 7.6,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛豆腐キムチチゲセット",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 865,
+    "protein": 32.9,
+    "fat": 33.1,
+    "carb": 106.7,
+    "salt": 6.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛豆腐キムチチゲ牛カルビセット",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1379,
+    "protein": 49.7,
+    "fat": 76.9,
+    "carb": 114,
+    "salt": 8.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛豆腐キムチチゲ(単品)",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 450,
+    "protein": 21.9,
+    "fat": 27.6,
+    "carb": 30.5,
+    "salt": 6.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷり牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 778,
+    "protein": 23.4,
+    "fat": 33.8,
+    "carb": 95.3,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "特盛牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 989,
+    "protein": 32.1,
+    "fat": 52.8,
+    "carb": 98.8,
+    "salt": 4.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷりネギたま牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 912,
+    "protein": 31,
+    "fat": 41.1,
+    "carb": 104.3,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "特盛ネギたま牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1123,
+    "protein": 39.7,
+    "fat": 60.1,
+    "carb": 107.8,
+    "salt": 6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷり鬼おろしポン酢牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 807,
+    "protein": 24.6,
+    "fat": 34.2,
+    "carb": 100.6,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "特盛鬼おろしポン酢牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1018,
+    "protein": 33.4,
+    "fat": 53.2,
+    "carb": 104.1,
+    "salt": 6.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ごろごろチキンのチリソース定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1361,
+    "protein": 56.5,
+    "fat": 75.3,
+    "carb": 102.2,
+    "salt": 6.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ごろごろチキンのチリソース",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1337,
+    "protein": 55.3,
+    "fat": 75,
+    "carb": 97,
+    "salt": 6.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ごろごろチキンのチリソース(単品)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 957,
+    "protein": 48.4,
+    "fat": 73.1,
+    "carb": 17.2,
+    "salt": 5.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "定食ライス大盛変更（栄養成分増減分）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 168,
+    "protein": 2.5,
+    "fat": 0.3,
+    "carb": 37.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "定食ライス特盛変更（栄養成分増減分）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 244,
+    "protein": 3.6,
+    "fat": 0.4,
+    "carb": 53.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "定食からライスセット（栄養成分増減分）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": -24,
+    "protein": -1.2,
+    "fat": -0.2,
+    "carb": -5.2,
+    "salt": -0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ソーセージエッグ定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 564,
+    "protein": 17.5,
+    "fat": 14.1,
+    "carb": 86.6,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ソーセージエッグW定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 652,
+    "protein": 23.2,
+    "fat": 20.8,
+    "carb": 86.8,
+    "salt": 3.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚汁朝定食",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 607,
+    "protein": 15.2,
+    "fat": 15.6,
+    "carb": 97.6,
+    "salt": 4.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "炙り焼鮭朝定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 520,
+    "protein": 20,
+    "fat": 9.6,
+    "carb": 84.8,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "Ｗで選べるたまごかけごはん",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 451,
+    "protein": 12.7,
+    "fat": 6.8,
+    "carb": 79.9,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "得朝牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 559,
+    "protein": 14.4,
+    "fat": 15.5,
+    "carb": 88.6,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "朝エッグ皿",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 165,
+    "protein": 9.8,
+    "fat": 12.1,
+    "carb": 2.9,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "＜選べる小鉢＞ミニ牛皿",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 152,
+    "protein": 6.3,
+    "fat": 13.4,
+    "carb": 2.8,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "＜選べる小鉢＞納豆（ネギ付）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 81,
+    "protein": 6.5,
+    "fat": 3.9,
+    "carb": 6.7,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "＜選べる小鉢＞国産とろろ",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 43,
+    "protein": 1.1,
+    "fat": 0.1,
+    "carb": 9.4,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "＜選べる小鉢＞冷やっこ",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 90,
+    "protein": 7.3,
+    "fat": 4.7,
+    "carb": 4.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "生玉子",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 71,
+    "protein": 5.8,
+    "fat": 4.8,
+    "carb": 0.1,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "半熟玉子",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 71,
+    "protein": 5.8,
+    "fat": 4.8,
+    "carb": 0.1,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "生野菜",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 24,
+    "protein": 1.2,
+    "fat": 0.2,
+    "carb": 5.2,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ポテサラ生野菜",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 116,
+    "protein": 2.3,
+    "fat": 5.9,
+    "carb": 14.4,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "お新香",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 34,
+    "protein": 1,
+    "fat": 0.1,
+    "carb": 7.3,
+    "salt": 1.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムチ",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 45,
+    "protein": 1.4,
+    "fat": 0.5,
+    "carb": 8.6,
+    "salt": 1.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "国産とろろ",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 43,
+    "protein": 1.1,
+    "fat": 0.1,
+    "carb": 9.4,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "冷やっこ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 90,
+    "protein": 7.3,
+    "fat": 4.7,
+    "carb": 4.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ポテサラ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 92,
+    "protein": 1,
+    "fat": 5.6,
+    "carb": 9.2,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "単品牛皿(DELI)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 284,
+    "protein": 11.8,
+    "fat": 25.3,
+    "carb": 5.1,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "単品ねぎ玉牛皿DELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 418,
+    "protein": 19.4,
+    "fat": 32.6,
+    "carb": 14.1,
+    "salt": 2.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "単品おろし牛皿DELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 311,
+    "protein": 13,
+    "fat": 25.5,
+    "carb": 10.4,
+    "salt": 2.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "単品キムチ牛皿DELI",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 333,
+    "protein": 13.5,
+    "fat": 26.1,
+    "carb": 14.1,
+    "salt": 2.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "単品チーズ牛皿DELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 477,
+    "protein": 21.9,
+    "fat": 41,
+    "carb": 7.8,
+    "salt": 2.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "単品うまトマチーズ牛皿DELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 528,
+    "protein": 23,
+    "fat": 43.8,
+    "carb": 12.7,
+    "salt": 3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛ビビンDELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 460,
+    "protein": 20.3,
+    "fat": 34.1,
+    "carb": 19.9,
+    "salt": 3.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムカルDELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 413,
+    "protein": 12.9,
+    "fat": 29.5,
+    "carb": 19.9,
+    "salt": 3.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "松屋の牛焼肉DELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 377,
+    "protein": 13.7,
+    "fat": 31,
+    "carb": 13.5,
+    "salt": 2.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚ロースネギ塩DELI",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 307,
+    "protein": 16.5,
+    "fat": 24,
+    "carb": 6.5,
+    "salt": 4.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛皿（大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 357,
+    "protein": 14.8,
+    "fat": 31.6,
+    "carb": 6.7,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "炙り焼鮭",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 122,
+    "protein": 12.3,
+    "fat": 7.7,
+    "carb": 1,
+    "salt": 1.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚汁",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 243,
+    "protein": 9.2,
+    "fat": 14.9,
+    "carb": 17.6,
+    "salt": 3.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "青ネギ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 11,
+    "protein": 0.7,
+    "fat": 0.1,
+    "carb": 2.3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "鬼おろし",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 8,
+    "protein": 0.2,
+    "fat": 0.1,
+    "carb": 2.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "納豆（ネギ付）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 81,
+    "protein": 6.5,
+    "fat": 3.9,
+    "carb": 6.7,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "焼きのり",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 2,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 0.3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "目玉焼き単品",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 88,
+    "protein": 5.8,
+    "fat": 6.7,
+    "carb": 0.1,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ソーセージ単品",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 68,
+    "protein": 3.5,
+    "fat": 5.3,
+    "carb": 0.8,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷりネギたま",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 134,
+    "protein": 7.6,
+    "fat": 7.3,
+    "carb": 8.9,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ソーセージ＆目玉焼き",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 156,
+    "protein": 9.3,
+    "fat": 12,
+    "carb": 0.9,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ソーセージ＆半熟玉子",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 139,
+    "protein": 9.3,
+    "fat": 10.1,
+    "carb": 0.9,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ミニ牛皿",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 152,
+    "protein": 6.3,
+    "fat": 13.4,
+    "carb": 2.8,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷりチーズ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 193,
+    "protein": 10.1,
+    "fat": 15.7,
+    "carb": 2.6,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ネギおろし",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 10,
+    "protein": 0.4,
+    "fat": 0.1,
+    "carb": 2.4,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "炙りチーズポテト",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 129,
+    "protein": 3.4,
+    "fat": 8.5,
+    "carb": 9.5,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ゼリー3個",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 59,
+    "protein": 0,
+    "fat": 0,
+    "carb": 14.7,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ライス（小盛）（みそ汁含まず）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 235,
+    "protein": 3.5,
+    "fat": 0.4,
+    "carb": 51.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ライス（並盛）（みそ汁含まず）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 344,
+    "protein": 5.1,
+    "fat": 0.6,
+    "carb": 76.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ライス（大盛）（みそ汁含まず）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 512,
+    "protein": 7.6,
+    "fat": 0.9,
+    "carb": 113.2,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ライス（特盛）（みそ汁含まず）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 588,
+    "protein": 8.8,
+    "fat": 1.1,
+    "carb": 129.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ミニチゲ(単品)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 306,
+    "protein": 14.2,
+    "fat": 18.2,
+    "carb": 22.6,
+    "salt": 5.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豆腐入り味噌汁",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 80,
+    "protein": 5.7,
+    "fat": 3.8,
+    "carb": 5.5,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "みそ汁",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 35,
+    "protein": 1.8,
+    "fat": 1.3,
+    "carb": 3.7,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "生野菜玉子セット（生玉子or半熟玉子）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 95,
+    "protein": 7,
+    "fat": 5.1,
+    "carb": 5.3,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚汁玉子セット（生玉子or半熟玉子）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 314,
+    "protein": 15,
+    "fat": 19.8,
+    "carb": 17.7,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "お新香玉子セット（生玉子or半熟玉子）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 105,
+    "protein": 6.7,
+    "fat": 4.9,
+    "carb": 7.5,
+    "salt": 2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "キムチ玉子セット（生玉子or半熟玉子）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 115,
+    "protein": 7.2,
+    "fat": 5.3,
+    "carb": 8.7,
+    "salt": 1.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "国産とろろ生野菜セット",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 67,
+    "protein": 2.3,
+    "fat": 0.3,
+    "carb": 14.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "国産とろろ玉子セット（生玉子or半熟玉子）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 113,
+    "protein": 6.8,
+    "fat": 4.9,
+    "carb": 9.5,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ミニ牛皿玉子セット（生玉子or半熟玉子）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 223,
+    "protein": 12.1,
+    "fat": 18.3,
+    "carb": 3,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "おこさま牛めしわくわくセット",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 605,
+    "protein": 14.2,
+    "fat": 22.4,
+    "carb": 85.9,
+    "salt": 2.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "おこさまカレーわくわくセット",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 547,
+    "protein": 10.3,
+    "fat": 14.7,
+    "carb": 90.5,
+    "salt": 2.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "お～いお茶PREMIUM STRONG",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 0,
+    "protein": 0,
+    "fat": 0,
+    "carb": 1.4,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "リラックスジャスミンティー",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 0,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "アサヒスーパードライ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 210,
+    "protein": 2,
+    "fat": 0,
+    "carb": 15,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "未来のレモンサワーオリジナル",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 183,
+    "protein": 0,
+    "fat": 0,
+    "carb": 19.3,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "未来のレモンサワープレーン",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 121,
+    "protein": 0,
+    "fat": 0,
+    "carb": 4.5,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "コカ・コーラ",
+   "category": "drink",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 158,
+    "protein": 0,
+    "fat": 0,
+    "carb": 39.6,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "醤油（5ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 4,
+    "protein": 0.4,
+    "fat": 0,
+    "carb": 0.5,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "紅生姜（5ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.2,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "七味唐辛子（0.2ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "フレンチドレッシング（30ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 163,
+    "protein": 0.1,
+    "fat": 16.3,
+    "carb": 3.4,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ごまドレッシング（25ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 69,
+    "protein": 0.8,
+    "fat": 5.1,
+    "carb": 5.2,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "焼肉のタレ（ポン酢）（20ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 16,
+    "protein": 0.8,
+    "fat": 0,
+    "carb": 2.8,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "焼肉のタレ（新バーベキュー）（20ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 27,
+    "protein": 1,
+    "fat": 0.6,
+    "carb": 4.1,
+    "salt": 1.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "焼肉のタレ甘口（カルビソース）（20ｇ）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 34,
+    "protein": 0.6,
+    "fat": 0,
+    "carb": 7.6,
+    "salt": 1.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "創業ビーフロースかつカレー",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1211,
+    "protein": 36.8,
+    "fat": 59.2,
+    "carb": 126.7,
+    "salt": 5.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "バニラシェイクバニラS",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 219,
+    "protein": 2.2,
+    "fat": 6.8,
+    "carb": 37.2,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "バニラシェイクバニラM",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 310,
+    "protein": 3.1,
+    "fat": 9.6,
+    "carb": 52.6,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "バニラシェイクバニラ＆ストロベリーS",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 253,
+    "protein": 2.3,
+    "fat": 6.8,
+    "carb": 45.6,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "バニラシェイクバニラ＆ストロベリーM",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 343,
+    "protein": 3.2,
+    "fat": 9.6,
+    "carb": 60.9,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "バニラシェイクバニラ＆チョコ・ココアクッキーS",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 411,
+    "protein": 4.5,
+    "fat": 13.1,
+    "carb": 69.3,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "担々うどん(温)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 629,
+    "protein": 18.8,
+    "fat": 29.3,
+    "carb": 70.1,
+    "salt": 5.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "担々うどん(冷)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 581,
+    "protein": 17.4,
+    "fat": 25.2,
+    "carb": 68.4,
+    "salt": 5.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チャーシューエッグ丼",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 845,
+    "protein": 26,
+    "fat": 41.3,
+    "carb": 84,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "チャーシューエッグ丼ダブル",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1181,
+    "protein": 35.1,
+    "fat": 57,
+    "carb": 119.8,
+    "salt": 5.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "いぶりがっこ牛めし（小盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 586,
+    "protein": 21.2,
+    "fat": 26.7,
+    "carb": 63.7,
+    "salt": 3.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "いぶりがっこ牛めし（並盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 761,
+    "protein": 25.5,
+    "fat": 32.4,
+    "carb": 89.6,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "いぶりがっこ牛めし（大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1002,
+    "protein": 31,
+    "fat": 39,
+    "carb": 128.3,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "いぶりがっこ牛めし（特盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1294,
+    "protein": 41.1,
+    "fat": 58.1,
+    "carb": 149.6,
+    "salt": 5.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "いぶりがっこ牛めし（あたま大盛）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 834,
+    "protein": 28.5,
+    "fat": 38.7,
+    "carb": 91.2,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "スペシャル和朝食Ａ 焼鮭（ドリンク含まず）",
+   "category": "drink",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 862,
+    "protein": 37.4,
+    "fat": 31.1,
+    "carb": 103.6,
+    "salt": 6.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "和朝食Ａ 焼鮭",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 591,
+    "protein": 25.7,
+    "fat": 14.5,
+    "carb": 84.9,
+    "salt": 4.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "和朝食B ソーセージエッグ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 706,
+    "protein": 27.2,
+    "fat": 23.4,
+    "carb": 90.5,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "洋朝食C スクランブルエッグ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 546,
+    "protein": 23.5,
+    "fat": 25.2,
+    "carb": 52.1,
+    "salt": 2.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "洋朝食D ソーセージエッグ",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 527,
+    "protein": 23.4,
+    "fat": 23.3,
+    "carb": 51.9,
+    "salt": 2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "バター（1個）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 37,
+    "protein": 0,
+    "fat": 4.1,
+    "carb": 0,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ジャム（1個）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 36,
+    "protein": 0,
+    "fat": 0,
+    "carb": 9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ケチャップ（1袋）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 10,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 2.3,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "【朝】ソーセージエッグ定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 639,
+    "protein": 18,
+    "fat": 19.7,
+    "carb": 92.2,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "【朝】ソーセージエッグW定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 728,
+    "protein": 23.8,
+    "fat": 26.4,
+    "carb": 92.4,
+    "salt": 2.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "【朝】得朝牛皿定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 635,
+    "protein": 15,
+    "fat": 21.1,
+    "carb": 94.1,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "【朝】豚汁朝定食",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 682,
+    "protein": 15.6,
+    "fat": 21.4,
+    "carb": 102.9,
+    "salt": 3.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "【朝】焼鮭定食",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 596,
+    "protein": 20.5,
+    "fat": 15.3,
+    "carb": 90.3,
+    "salt": 3.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "【朝】たまごかけ朝定食（生玉子or半熟玉子）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 451,
+    "protein": 12.7,
+    "fat": 6.8,
+    "carb": 79.9,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛豆腐キムチチゲセット(沖縄)",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 859,
+    "protein": 31.7,
+    "fat": 32.8,
+    "carb": 106.7,
+    "salt": 7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "牛豆腐キムチチゲ(単品)(沖縄)",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 443,
+    "protein": 20.7,
+    "fat": 27.4,
+    "carb": 30.5,
+    "salt": 6.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "ミニチゲ(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 302,
+    "protein": 13.6,
+    "fat": 18,
+    "carb": 22.6,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷり牛皿定食(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 797,
+    "protein": 23.3,
+    "fat": 35.4,
+    "carb": 96.4,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "特盛牛皿定食(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1008,
+    "protein": 32.1,
+    "fat": 54.4,
+    "carb": 100,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷりネギたま牛皿定食(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 931,
+    "protein": 30.9,
+    "fat": 42.7,
+    "carb": 105.4,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "特盛ネギたま牛皿定食(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1142,
+    "protein": 39.7,
+    "fat": 61.7,
+    "carb": 108.9,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "たっぷり鬼おろしポン酢牛皿定食(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 826,
+    "protein": 24.6,
+    "fat": 35.8,
+    "carb": 101.8,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "特盛鬼おろしポン酢牛皿定食(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 1037,
+    "protein": 33.3,
+    "fat": 54.8,
+    "carb": 105.3,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豆腐入り味噌汁(沖縄）",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 77,
+    "protein": 5.1,
+    "fat": 3.7,
+    "carb": 5.5,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚汁(沖縄）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 243,
+    "protein": 9.1,
+    "fat": 15.1,
+    "carb": 17.3,
+    "salt": 3.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "豚汁生野菜セット（沖縄）",
+   "category": "side",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 267,
+    "protein": 10.3,
+    "fat": 15.3,
+    "carb": 22.4,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "matsuya",
+   "name": "炙り焼鮭定食(沖縄)",
+   "category": "bento",
+   "url": "https://www.matsuyafoods.co.jp/matsuya/pdf/261201_nutritional_matsuya.pdf",
+   "label": {
+    "energyKcal": 880,
+    "protein": 32.3,
+    "fat": 40.6,
+    "carb": 95.5,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  }
+ ]
+}

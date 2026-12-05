@@ -2,6 +2,7 @@
 // data/raw/stores/*.json（scripts/fetch-stores.ts で取得）と data/makers/*.json（メーカー公式サイトで確かめた表示）から、
 // 配信用の public/data/store-products.json を作る
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { CHAINS, toChainProduct, type ChainId, type ChainItem } from './lib/chains'
 import { isImplausible, readMakerLabels, toMakerProduct } from './lib/makers'
 import { STORES, isAmbiguousItem, toStoreProduct, type StoreId, type StoreItem } from './lib/stores'
 
@@ -23,6 +24,18 @@ for (const store of Object.keys(STORES) as StoreId[]) {
   console.log(`${STORES[store].name}: ${items.length}品（${raw.fetchedAt} 取得）`)
 }
 
+// 外食チェーンのメニュー（data/raw/chains/*.json。scripts/fetch-chains.ts で取得）。値は1食あたり
+const chainProducts = []
+for (const chain of Object.keys(CHAINS) as ChainId[]) {
+  const path = `data/raw/chains/${chain}.json`
+  if (!existsSync(path)) continue
+  const raw = JSON.parse(readFileSync(path, 'utf8')) as { fetchedAt: string; items: ChainItem[] }
+  chainProducts.push(...raw.items.map(toChainProduct))
+  stores.push({ id: `chain-${chain}`, name: CHAINS[chain].name, url: CHAINS[chain].list, fetchedAt: raw.fetchedAt, count: raw.items.length })
+  console.log(`${CHAINS[chain].name}: ${raw.items.length}品（${raw.fetchedAt} 取得）`)
+}
+products.push(...chainProducts)
+
 const makers = readMakerLabels()
 const converted = makers.map(toMakerProduct).filter((p) => p !== null)
 const makerProducts = converted.filter((p) => !isImplausible(p))
@@ -32,7 +45,7 @@ const best = new Set((JSON.parse(readFileSync('data/makers/labels.json', 'utf8')
 products.unshift(...makerProducts.filter((p) => best.has(p.jan)))
 products.push(...makerProducts.filter((p) => !best.has(p.jan)))
 // 「おすすめ」で食事に選ぶことの多いものが先に来るよう、カテゴリ順に並べる
-// （同じカテゴリの中は売れ筋のメーカー品・セブン・ファミマ・ローソン・トップバリュ・ほかのメーカー品の順）
+// （同じカテゴリの中は売れ筋のメーカー品・セブン・ファミマ・ローソン・トップバリュ・外食チェーン・ほかのメーカー品の順）
 const CATEGORY_ORDER = ['onigiri', 'bento', 'sandwich', 'noodle', 'bread', 'side', 'dairy', 'snack', 'dessert', 'drink', 'alcohol']
 const rank = (c: string) => (CATEGORY_ORDER.includes(c) ? CATEGORY_ORDER.indexOf(c) : CATEGORY_ORDER.length)
 products.sort((a, b) => rank(a.category) - rank(b.category))
@@ -43,9 +56,9 @@ writeFileSync(
   'public/data/store-products.json',
   JSON.stringify({
     source: {
-      name: 'コンビニ各社・食品メーカー各社の公式サイトの商品情報',
+      name: 'コンビニ各社・食品メーカー各社・外食チェーン各社の公式サイトの商品情報',
       processing:
-        '商品ページの栄養成分表示から、商品名と栄養成分の数値だけを取り出して作成。商品ごとに出典URLと取得日を記録。表示にアルコール量のないお酒は、商品名の度数か表示のエネルギーから推定',
+        '商品ページ・栄養成分の一覧の表示から、商品名と栄養成分の数値だけを取り出して作成。商品ごとに出典URLと取得日を記録。表示にアルコール量のないお酒は、商品名の度数か表示のエネルギーから推定',
     },
     stores,
     // 書かれていない栄養素（null）はファイルを小さくするため省く。アプリで読むときに null を補う

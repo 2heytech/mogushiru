@@ -236,8 +236,8 @@ export function foodOgCard(d: FoodPageData): { card: OgCard; alt: string } {
   }
 }
 
-// パンくずでの、アプリの「食品を調べる」の呼び名（上のメニューと同じ）
-export const FOODS_CRUMB = '食品を調べる'
+// パンくず。「食品を調べる」は、はじめのページ（/）なので、サイトの名前のすぐ下に食品のページ
+export const foodPageCrumbs = (name: string) => [{ name: SITE_NAME, path: '/' }, { name }]
 
 // アプリへのボタン
 const CALC_LABEL = '食べた量で計算する'
@@ -342,7 +342,7 @@ export function FoodPage({ data: d, others }: { data: FoodPageData; others: Food
   const same = d.serving.grams === 100
   const serving = servingText(d.serving)
   return (
-    <StaticLayout section="foods" cta={{ href: foodAddPath(food.id), label: ADD_LABEL }} crumbs={[{ name: SITE_NAME, path: '/' }, { name: FOODS_CRUMB, path: VIEW_PATH.foods }, { name: food.displayName }]}>
+    <StaticLayout section="foods" cta={{ href: foodAddPath(food.id), label: ADD_LABEL }} crumbs={foodPageCrumbs(food.displayName)}>
       <article className="space-y-4">
         <header className={`${CARD} flex flex-col gap-4 sm:flex-row sm:items-center`}>
           <img src={foodImage(food)} alt="" width={144} height={144} className="h-28 w-28 shrink-0 self-center sm:h-36 sm:w-36" />

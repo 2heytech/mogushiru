@@ -1,7 +1,9 @@
 import type { ReactNode } from 'react'
+import { FeatureTabs, FeatureTabsCompact } from '../components/FeatureTabs'
 import { LogoMogu } from '../components/Mascot'
 import { SiteFooter } from '../components/SiteFooter'
-import { READING_LINKS, VIEW_PATH } from '../routes'
+import { SEARCH_BOX_CLASS, SEARCH_HERO_CLASS, SEARCH_ICON_CLASS, SEARCH_INPUT_CLASS, SEARCH_LEAD, SEARCH_LEAD_CLASS, SEARCH_TITLE_CLASS, STATIC_SEARCH_ID } from '../components/staticSearch'
+import { READING_LINKS, VIEW_PATH, type View } from '../routes'
 
 // ビルドのときに書き出す読みもののページ（食品成分ランキング・献立の例・料理のカロリー・栄養）の枠。
 // アプリのプログラムは読まない軽いページなので、検索から来た人にもすぐ出る。アプリへは、上のメニューとボタンで入る
@@ -119,16 +121,53 @@ export function StaticLayout({ crumbs, section, cta = DEFAULT_CTA, children }: {
 
 // アプリの画面（/ /ranking/ など）の HTML に最初から入れておく字。アプリが動きだすと置きかわる。
 // 検索エンジンや、プログラムを動かさないで読むサービスにも、何のページか分かるようにする
-export function AppFallback({ heading, description, links }: { heading: string; description: string; links?: { name: string; path: string }[] }) {
+// アプリが動きだすまでの画面に置く検索の欄（食品をさがす画面）。アプリの欄と同じ形にして、動きだす前から打てるようにする。
+// 打った字は、アプリが動きだしたら引きつぐ（src/components/staticSearch.ts）
+export type FallbackSearch = { placeholder: string; label: string }
+
+export function AppFallback({ view, heading, description, links, search }: { view: View; heading: string; description: string; links?: { name: string; path: string }[]; search?: FallbackSearch }) {
   return (
     <div className="mx-auto max-w-6xl px-4 pb-16">
-      <header className="flex items-center gap-1.5 py-2.5 sm:py-4">
-        <LogoMogu className="h-10 w-10 sm:h-12 sm:w-12" />
-        <span className="font-logo text-2xl leading-none tracking-wide text-ink sm:text-[28px]">モグシル</span>
+      {/* ロゴと上のメニューは、アプリ（App.tsx）と同じ形・同じ高さ。アプリが動きだしても、下の欄の位置が変わらないようにする */}
+      <header className="flex items-center gap-2 py-2.5 sm:gap-4 sm:py-4 lg:gap-3 xl:gap-4">
+        {/* min-h-11：アプリのヘッダーの「栄養の目安を設定」のボタンと同じ高さ */}
+        <a href={VIEW_PATH.foods} className="flex min-h-11 shrink-0 items-center gap-1 min-[360px]:gap-1.5">
+          <LogoMogu className="h-10 w-10 sm:h-12 sm:w-12" />
+          <span className="font-logo text-2xl leading-none tracking-wide text-ink sm:text-[28px]">モグシル</span>
+        </a>
+        <div className="hidden lg:block">
+          <FeatureTabsCompact view={view} />
+        </div>
       </header>
-      <main className="py-6">
-        <h1 className="text-xl font-bold">{heading}</h1>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft">{description}</p>
+      <FeatureTabs view={view} />
+      <main className={search ? '' : 'py-6'}>
+        {search ? (
+          // 食品をさがす画面：アプリの見出し・欄と同じ形（staticSearch.ts）。説明文（description）は head の説明に入っている
+          <div className={SEARCH_HERO_CLASS}>
+            <h1 className={SEARCH_TITLE_CLASS}>{heading}</h1>
+            <p className={SEARCH_LEAD_CLASS}>{SEARCH_LEAD}</p>
+            <div className={SEARCH_BOX_CLASS}>
+              <svg viewBox="0 0 24 24" aria-hidden className={SEARCH_ICON_CLASS} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
+                <circle cx="11" cy="11" r="6.5" />
+                <path d="M16 16l4.5 4.5" />
+              </svg>
+              <input
+                id={STATIC_SEARCH_ID}
+                type="search"
+                placeholder={search.placeholder}
+                aria-label={search.label}
+                enterKeyHint="search"
+                autoComplete="off"
+                className={SEARCH_INPUT_CLASS}
+              />
+            </div>
+          </div>
+        ) : (
+          <>
+            <h1 className="text-xl font-bold">{heading}</h1>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft">{description}</p>
+          </>
+        )}
         {/* アプリが動きだすまでの画面。下のリンクは画面の外に置き、読み込みのあいだにちらつかないようにする */}
         <div className="flex min-h-[70vh] flex-col items-center justify-center gap-4 text-center">
           <p className="text-ink-soft">読み込み中…</p>

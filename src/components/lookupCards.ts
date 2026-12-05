@@ -1,5 +1,23 @@
 import { COMPARE_MAX, nearFoods } from '../domain/foodCompare'
-import { andQuery, eachWord, hasLiteral, matchLookup, parseLookupQuery, RANK_HIDDEN_ONLY, RANK_PREFIX, splitCandidates, withoutNoiseSuffix, type LookupQuery } from '../domain/lookupQuery'
+import { romajiToKana } from '../domain/fuzzy'
+import {
+  andQuery,
+  eachWord,
+  hasLiteral,
+  hasLooseSpelling,
+  isEnglishWord,
+  matchLookup,
+  parseLookupQuery,
+  RANK_HIDDEN_ONLY,
+  RANK_PREFIX,
+  splitCandidates,
+  storeOf,
+  withoutNo,
+  withoutNoiseSuffix,
+  wordLike,
+  type LookupMode,
+  type LookupQuery,
+} from '../domain/lookupQuery'
 import type { Catalog } from '../domain/nutrition'
 import { mealFirstRank } from '../domain/popular'
 import { representativeProducts } from '../domain/productGroups'
@@ -24,8 +42,10 @@ export const LOOKUP_KIND_LABEL: Record<LookupKind, string> = { food: '食材', d
 export type LookupHit = { card: Card; facet: string }
 export type LookupSection = { kind: LookupKind; hits: LookupHit[] }
 // split：入れた言葉そのままでは見つからず、2つの言葉に分けてさがしたとき、その2つ。
-// either：2つ以上の言葉のすべてに一致するものがなく、どれかに一致するものを出したとき、その言葉（「鹿肉 牛肉」→ 鹿肉と牛肉）
-export type LookupResult = { sections: LookupSection[]; split: [string, string] | null; either?: string[] }
+// either：2つ以上の言葉のすべてに一致するものがなく、どれかに一致するものを出したとき、その言葉（「鹿肉 牛肉」→ 鹿肉と牛肉）。
+// near：見つからなかったので、打ちまちがいを許して近い名前のものを出したとき。
+// missingStore：店の名前といっしょに入れた言葉（「セブン サラダチキン」）が、その店の商品になかったので、ほかのものを出したとき、その店の呼び名
+export type LookupResult = { sections: LookupSection[]; split: [string, string] | null; either?: string[]; near?: boolean; missingStore?: { store: string; words: string[] } }
 
 // 栄養素を見る食品と量（1日の食事の項目と同じ形。量は MenuItem.portion と同じ決まり）
 export type LookupItem = Omit<MenuItem, 'uid'>
@@ -46,8 +66,8 @@ const FACET_OTHER = 'other'
 // 食材：食品群。よく調べるものから（成分表の番号順ではなく）
 const FOOD_FACETS = ['01', '11', '10', '12', '13', '04', '06', '07', '02', '08', '09', '05', '15', '16', '17', '14', '03', '18']
 const DISH_FACETS: DishCategory[] = ['staple', 'main', 'side', 'soup', 'noodle', 'bowl', 'bread', 'snack', 'drink', 'alcohol']
-// 市販品：コンビニ → スーパー → メーカー
-const PRODUCT_FACETS = ['seven', 'famima', 'lawson', 'topvalu', 'maker']
+// 市販品：コンビニ → 外食チェーン → スーパー → メーカー
+const PRODUCT_FACETS = ['seven', 'famima', 'lawson', 'chain', 'topvalu', 'maker']
 const STORE_LABEL: Record<string, string> = Object.fromEntries(PRODUCT_STORES.map((s) => [s.id, s.label]))
 
 export type LookupFacet = { id: string; label: string; image?: string }
@@ -96,8 +116,8 @@ const withParts = (name: string): string[] => {
 
 function group<T>(
   items: T[],
-  // visible：画面に出る名前。readings：読みがな・別名・成分表の名前
-  fields: (x: T) => { visible: (string | undefined)[]; readings?: (string | undefined)[] },
+  // visible：画面に出る名前。labels：画面に出るメーカー・店の名前（打ちまちがいを許してさがすときは、くらべない）。readings：読みがな・別名・成分表の名前
+  fields: (x: T) => { visible: (string | undefined)[]; labels?: (string | undefined)[]; readings?: (string | undefined)[] },
   facet: (x: T) => string,
   card: (x: T) => Card,
   // 一致したものの中で、同じものを1つにまとめる（市販品）
@@ -106,7 +126,8 @@ function group<T>(
   const text = (list: (string | undefined)[] = []) => list.filter((s): s is string => Boolean(s))
   const entries = items.map((x) => {
     const f = fields(x)
-    return { x, visible: text(f.visible).flatMap(withParts), readings: text(f.readings), facet: facet(x) }
+    const names = text(f.visible).flatMap(withParts)
+    return { x, names, visible: [...names, ...text(f.labels).flatMap(withParts)], readings: text(f.readings), facet: facet(x) }
   })
   const kept = <E extends { x: T }>(list: E[]): E[] => {
     if (!dedupe) return list
@@ -117,7 +138,7 @@ function group<T>(
     find: (q) =>
       kept(
         entries.flatMap((e) => {
-          const m = matchLookup(q, e.visible, e.readings)
+          const m = matchLookup(q, q.typo ? e.names : e.visible, e.readings)
           return m ? [{ x: e.x, facet: e.facet, ...m, literal: hasLiteral(q, e.visible) }] : []
         }),
       ).map(({ x, ...rest }) => ({ card: card(x), ...rest })),
@@ -216,7 +237,7 @@ export function lookupIndex({ catalog, showAlcohol }: { catalog: Catalog; showAl
   const productGroup = (items: Product[]) =>
     group(
       items,
-      (p) => ({ visible: [p.name, p.brand] }),
+      (p) => ({ visible: [p.name], labels: [p.brand] }),
       (p) => (mine(p) ? FACET_MY : (productStore(p) ?? FACET_OTHER)),
       productCard,
       representativeProducts,
@@ -307,55 +328,133 @@ export function comparePicks(groups: LookupGroup[], words: string[], catalog: Pi
 
 const NO_RESULT: LookupResult = { sections: [], split: null }
 
+// これより少なければ「見つかったものが少ない」
+const FEW_HITS = 3
+
+const hitCount = (found: Ranked[]) => found.reduce((sum, s) => sum + s.hits.length, 0)
+
+// 2つのさがし方の結果をまとめる（種類ごとに、first のあとに second。同じものは1回だけ）
+function merge(first: Ranked[], second: Ranked[]): Ranked[] {
+  return LOOKUP_KINDS.flatMap((kind) => {
+    const a = first.find((s) => s.kind === kind)
+    const b = second.find((s) => s.kind === kind)
+    if (!a && !b) return []
+    const seen = new Set<string>()
+    const hits = [...(a?.hits ?? []), ...(b?.hits ?? [])].filter((h) => !seen.has(h.card.key) && Boolean(seen.add(h.card.key)))
+    return [{ kind, hits, best: Math.min(a?.best ?? Infinity, b?.best ?? Infinity) }]
+  })
+}
+
+// 言葉をいくつかのくらべ方で順にためし、はじめに見つかった結果（なければ空）
+function firstFound(index: LookupIndex, queries: (string | null | undefined)[], modes: LookupMode[]): Ranked[] {
+  for (const mode of modes) {
+    for (const query of queries) {
+      const q = query && parseLookupQuery(query, mode)
+      if (!q) continue
+      const found = run(index, q)
+      if (found.length > 0) return found
+    }
+  }
+  return []
+}
+
+// 1つの言葉で何も見つからないときに、言葉を2つに分けてさがす。どちらも2字以上（か漢字1字）の分け方の中で、いちばん多く見つかるもの
+// （「おにぎり鮭」は「おにぎ」「り鮭」より「おにぎり」「鮭」）。short のときは、かな1字を残す分け方（「とうもろこ」「し」など）
+function bestSplit(index: LookupIndex, query: string, short = false): { found: Ranked[]; split: [string, string] } | null {
+  const pass = splitCandidates(query).filter(([a, b]) => (wordLike(a) && wordLike(b)) !== short)
+  let best: { found: Ranked[]; split: [string, string] } | null = null
+  for (const [a, b] of pass) {
+    const found = run(index, andQuery(a, b))
+    if (found.length > 0 && (!best || hitCount(found) > hitCount(best.found))) best = { found, split: [a, b] }
+  }
+  return best
+}
+
 // 名前でさがす。一致したものがある種類だけを返す。
 // 種類の中の並びは、かたまりの順 → 一致の度合い（語と完全一致 → 語の先頭 → 名前の途中 → ひらがなにそろえた名前の途中）→ 元の並び。
 // 画面に出ない読みがな・別名の途中にだけ入っているものは、そのあとにまとめる。
 // 料理を選ぶ画面の検索（search.ts の rankAcross）は、短い言葉で先頭が一致するものがあれば途中の一致を出さないが、
 // ここでは出す（「肉」で鶏むね肉、「いも」でじゃがいも、「パン」で食パンが見つかるように）。
 // そのかわり、ふだんの呼び名のある食材を、成分表の細かい分け方の食材（「いのしし 肉 脂身つき 生」など）より先に並べる。
-// 何も見つからないときは、後ろに付いた「の栄養」「カロリー」を外してさがす（「鹿肉の栄養」→「鹿肉」）。
-// それでもなければ、言葉を2つに分けて、両方に一致するものをさがす（「さば缶」→「さば」と「缶」）
+// ローマ字で入れたとき（natto・gyudon）は、ひらがなにした言葉でもさがして先に出す。
+// 何も見つからないときは、次の順にためす（あいまい検索。2026-12）：
+// 1. 後ろに付いた「の栄養」「カロリー」を外す（「鹿肉の栄養」→「鹿肉」）
+// 2. 言葉の途中の「の」を外す（「とりのむね肉」→「とりむね肉」）
+// 3. ゆるい読み：小さい字・のばす音・記号のちがいを気にしない（「ほーれんそー」「しようゆ」「ぎゅーにゅー」）
+// 4. 打ちまちがいを1〜2字まで許して、語ぜんたいとくらべる（「ぶろっくりー」「あぼがど」）
+// 5. 言葉を2つに分けて、両方に一致するもの（「さば缶」→「さば」と「缶」）
+// 6. 打ちまちがいを許して、語の途中もくらべる
+// 7. 2つ以上の言葉のすべてに一致するものがなければ、店の名前（セブン など）は外してさがし、それでもなければ、どれかに一致するもの
 export function searchLookup(index: LookupIndex, query: string): LookupResult {
   const q = parseLookupQuery(query)
   if (!q) return NO_RESULT
   let found = run(index, q)
+  // ローマ字（natto）は、ひらがなにして、ゆるい読みでさがす（ローマ字では、のばす音を書かないことが多い：tofu・ramen）
+  const kana = isEnglishWord(query) ? null : romajiToKana(query)
+  if (kana) found = merge(firstFound(index, [kana], ['loose']), found)
+  // 一部の種類にしか見つからないとき：
+  // のばし棒・小さい字で書いたもの（「ぎょーざ」は市販品の「ギョーザ」だけ）や、見つかったものが少ないとき（「ラメン」）は、ゆるい読みで見つかるほかの種類を足す。
+  // 見つかったものが少なければ、言葉を2つに分けて見つかる食材・料理を足す（「おにぎり鮭」は市販品の「おにぎりサケ」だけなので、料理の「鮭おにぎり」）
+  const missing = (more: Ranked[] | undefined) => more?.filter((s) => !found.some((f) => f.kind === s.kind)) ?? []
+  if (found.length > 0 && found.length < LOOKUP_KINDS.length && (hasLooseSpelling(query) || hitCount(found) <= FEW_HITS)) found = merge(found, missing(run(index, parseLookupQuery(query, 'loose')!)))
+  if (found.length > 0 && hitCount(found) <= FEW_HITS) found = merge(found, missing(bestSplit(index, query)?.found.filter((s) => s.kind !== 'product')))
+  const plain = withoutNoiseSuffix(query)
+  const noNo = withoutNo(plain ?? query)
+  if (found.length === 0) found = firstFound(index, [plain, noNo], ['exact'])
+  if (found.length === 0) found = firstFound(index, [query, plain, noNo], ['loose'])
   let split: LookupResult['split'] = null
-  if (found.length === 0) {
-    const plain = withoutNoiseSuffix(query)
-    const again = plain && parseLookupQuery(plain)
-    if (again) found = run(index, again)
-  }
-  if (found.length === 0) {
-    for (const [a, b] of splitCandidates(query)) {
-      const again = run(index, andQuery(a, b))
-      if (again.length === 0) continue
-      found = again
-      split = [a, b]
-      break
+  let near = false
+  // 打ちまちがい（語ぜんたいがほぼ同じもの）→ 2つに分ける → 打ちまちがい（語の途中）→ かな1字を残して2つに分ける
+  for (const step of ['near', 'split', 'typo', 'short'] as const) {
+    if (found.length > 0) break
+    if (step === 'near' || step === 'typo') {
+      found = firstFound(index, [kana, plain ?? query], [step])
+      near = found.length > 0
+      // 語ぜんたいで見つからなかった種類は、語の途中もくらべて足す（「ちょこれーど」で、食材のミルクチョコレート）
+      if (step === 'near' && near && found.length < LOOKUP_KINDS.length) found = merge(found, missing(firstFound(index, [kana, plain ?? query], ['typo'])))
+    } else {
+      const best = bestSplit(index, plain ?? query, step === 'short')
+      if (best) ({ found, split } = best)
     }
   }
-  // 2つ以上の言葉のすべてに一致するものがなければ、どれかに一致するものを、入れた言葉の順に出す（「鹿肉 牛肉」→ 鹿肉、牛肉）
   let either: string[] | undefined
+  let missingStore: LookupResult['missingStore']
   if (found.length === 0) {
     const words = eachWord(query)
-    const parts = words.map((w) => ({ w, sections: run(index, parseLookupQuery(w)!) }))
-    // どの言葉も、それだけなら見つかるときだけ（「カレー ほげ」のように、見つからない言葉がまじっているときは出さない）
-    if (parts.length > 0 && parts.every((p) => p.sections.length > 0)) {
-      either = parts.map((p) => p.w)
-      found = LOOKUP_KINDS.flatMap((kind) => {
-        const seen = new Set<string>()
-        const hits = parts.flatMap((p) => p.sections.find((s) => s.kind === kind)?.hits ?? []).filter((h) => !seen.has(h.card.key) && Boolean(seen.add(h.card.key)))
-        const best = Math.min(...parts.map((p) => p.sections.find((s) => s.kind === kind)?.best ?? Infinity))
-        return hits.length > 0 ? [{ kind, hits, best }] : []
-      })
+    // 店の名前といっしょに入れたとき（「セブン サラダチキン」）：その店の商品になければ、店の名前を外してさがす
+    // （そのまま「どれか」に一致するものを出すと、その店の商品が全部ならぶ）
+    const store = words.map(storeOf).find((s): s is string => s !== null)
+    const others = words.filter((w) => storeOf(w) === null)
+    if (store && others.length > 0) {
+      found = firstFound(index, [others.join(' ')], ['exact', 'loose'])
+      if (found.length > 0) missingStore = { store, words: others }
+    }
+    // 2つ以上の言葉のすべてに一致するものがなければ、どれかに一致するものを、入れた言葉の順に出す（「鹿肉 牛肉」→ 鹿肉、牛肉）
+    const eitherWords = store ? others : words
+    if (found.length === 0 && eitherWords.length > 1) {
+      const parts = eitherWords.map((w) => ({ w, sections: run(index, parseLookupQuery(w)!) }))
+      // どの言葉も、それだけなら見つかるときだけ（「カレー ほげ」のように、見つからない言葉がまじっているときは出さない）
+      if (parts.every((p) => p.sections.length > 0)) {
+        either = parts.map((p) => p.w)
+        found = parts.map((p) => p.sections).reduce(merge)
+      }
     }
   }
+  // 店の名前だけを入れたとき（「モス」「ミスド」）は、その店の商品を出す。食材・料理は、名前の先頭から一致するものだけ残す
+  // （「モス」で、料理の「ハモすき」を商品より先に出さない）
+  if (storeOf(query.trim()) && found.some((s) => s.kind === 'product')) found = found.filter((s) => s.kind === 'product' || s.best <= RANK_PREFIX)
   // 並びは 食材 → 料理 → 市販品。食材には途中の一致しかなく、料理には語の先頭からの一致があるときだけ、料理を先にする
   const food = found.find((s) => s.kind === 'food')
   const dish = found.find((s) => s.kind === 'dish')
   const dishFirst = Boolean(food && dish && dish.best <= RANK_PREFIX && food.best > RANK_PREFIX)
   const order: Record<LookupKind, number> = dishFirst ? { dish: 0, food: 1, product: 2 } : { food: 0, dish: 1, product: 2 }
-  return { sections: found.sort((a, b) => order[a.kind] - order[b.kind]).map(({ kind, hits }) => ({ kind, hits })), split, ...(either ? { either } : {}) }
+  return {
+    sections: found.sort((a, b) => order[a.kind] - order[b.kind]).map(({ kind, hits }) => ({ kind, hits })),
+    split,
+    ...(either ? { either } : {}),
+    ...(near ? { near } : {}),
+    ...(missingStore ? { missingStore } : {}),
+  }
 }
 
 // 種類からさがす：その分け方のものを全部（食材の「野菜」、料理の「汁物」、市販品の「セブン-イレブン」など）

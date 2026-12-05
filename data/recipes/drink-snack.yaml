@@ -34,7 +34,7 @@
 
 - id: sake
   name: 日本酒（1合）
-  kana: にほんしゅ さけ
+  kana: にほんしゅ おさけ
   category: alcohol
   suggestedSlots: [dinner, other]
   ingredients:

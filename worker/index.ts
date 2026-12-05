@@ -1,8 +1,10 @@
 // Cloudflare Workers で、静的なファイルを返す前に動かす小さなプログラム（wrangler.jsonc の main）。
-// 動くのは /ranking/ と /customize/ だけ（wrangler.jsonc の assets.run_worker_first）。ほかのページは、ここを通らずにそのまま配られる。
-// やること：以前の ? つきの URL（/ranking/?n=iron・/customize/?dish=nikujaga）を、同じ中身の読みもののページへ 301 で送る。
-// アプリを開くリンクを # に変える前の URL が検索エンジンに登録されて残っているので、読みもののページにまとめる（決まりは src/routes.ts）
-import { legacyQueryRedirect } from '../src/routes'
+// 動くのは /ranking/・/customize/・/foods/ だけ（wrangler.jsonc の assets.run_worker_first）。ほかのページは、ここを通らずにそのまま配られる。
+// やること：
+// - 以前の ? つきの URL（/ranking/?n=iron・/customize/?dish=nikujaga）を、同じ中身の読みもののページへ 301 で送る。
+//   アプリを開くリンクを # に変える前の URL が検索エンジンに登録されて残っているので、読みもののページにまとめる（決まりは src/routes.ts）
+// - 以前の「食品を調べる」（/foods/）を、はじめのページ（/）へ 301 で送る（2026-12 にはじめのページを食品の検索にした）
+import { legacyQueryRedirect, movedAppPath } from '../src/routes'
 
 // 静的なファイル（dist/）を返す口。wrangler.jsonc の assets.binding
 export type Env = { ASSETS: { fetch: (request: Request) => Promise<Response> } }
@@ -22,6 +24,8 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     if (request.method === 'GET' || request.method === 'HEAD') {
       const url = new URL(request.url)
+      const moved = movedAppPath(url.pathname)
+      if (moved) return redirect(new URL(moved + url.search, url.origin))
       const legacy = legacyQueryRedirect(url.pathname, url.search)
       if (legacy) {
         const to = new URL(legacy.path, url.origin)
