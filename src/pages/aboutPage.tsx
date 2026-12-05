@@ -160,6 +160,10 @@ const SOURCES: { name: ReactNode; note: ReactNode }[] = [
     note: '市販品の栄養成分表示の数値と商品名。商品ごとに出典のページと取得日を表示しています',
   },
   {
+    name: 'マクドナルド・モスバーガー・ミスタードーナツ・松屋・CoCo壱番屋の公式サイト',
+    note: '外食チェーンのメニューの栄養成分の数値とメニュー名（各社が公開している栄養成分の一覧から）。メニューごとに出典と取得日を表示しています',
+  },
+  {
     name: (
       <>
         書体 <Ext href="https://fonts.google.com/specimen/Zen+Maru+Gothic">Zen Maru Gothic</Ext>・
@@ -196,7 +200,7 @@ export function AboutPage({ ads = ADS, products = PRODUCTS, analytics = ANALYTIC
         <Section id="about-what" title={titleOf('about-what')}>
           <p>
             {SITE_NAME}（読み：{SITE_NAME_KANA}）は、食品の名前を入れるだけで、カロリーと栄養素がすぐわかる無料のサイトです。登録はいりません。
-            食材・料理・コンビニやメーカーの市販品を、ひらがな・カタカナ・漢字のどれでもさがせます。
+            食材・料理と、コンビニ・外食チェーン・メーカーの商品を、ひらがな・カタカナ・漢字のどれでもさがせます。
           </p>
           <p>
             「栄養バランス」では、食べたものを朝・昼・晩に入れると、カロリー、たんぱく質・脂質・炭水化物のバランス、ビタミン・ミネラルの過不足を、年齢や性別に合わせた1日の目安とくらべて見られます。
@@ -210,7 +214,7 @@ export function AboutPage({ ads = ADS, products = PRODUCTS, analytics = ANALYTIC
             が運営しています。{OPERATOR_NAME}は、スマートフォンアプリとWebサイトをつくる個人の開発スタジオです。
           </p>
           <p>
-            {SITE_NAME}は2026年11月に公開しました。掲載している食品会社やコンビニとは関係のない、個人のサイトです。
+            {SITE_NAME}は2026年11月に公開しました。掲載している食品会社・コンビニ・外食チェーンとは関係のない、個人のサイトです。
           </p>
           <p>
             ご連絡は、このページの「

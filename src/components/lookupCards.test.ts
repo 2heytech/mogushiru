@@ -160,9 +160,9 @@ describe('さがしやすくする工夫', () => {
   it('20歳未満には、種類の一覧に「お酒」を出さない', () => {
     expect(lookupFacets('dish', { showAlcohol: true, home: true }).map((f) => f.id)).toContain('alcohol')
     expect(lookupFacets('dish', { showAlcohol: false, home: true }).map((f) => f.id)).not.toContain('alcohol')
-    // 食材は食品群18、市販品は店・メーカー
+    // 食材は食品群18、市販品は店・外食チェーン・メーカー
     expect(lookupFacets('food', { showAlcohol: true, home: true })).toHaveLength(18)
-    expect(lookupFacets('product', { showAlcohol: true, home: true }).map((f) => f.label)).toEqual(['セブン-イレブン', 'ファミリーマート', 'ローソン', 'トップバリュ', 'メーカー品'])
+    expect(lookupFacets('product', { showAlcohol: true, home: true }).map((f) => f.label)).toEqual(['セブン-イレブン', 'ファミリーマート', 'ローソン', '外食チェーン', 'トップバリュ', 'メーカー品'])
   })
 
   it('並べかえ：カロリーが低い順・たんぱく質が多い順。値のないものは後ろ', () => {

@@ -1,0 +1,2581 @@
+{
+ "fetchedAt": "2026-12-05",
+ "items": [
+  {
+   "chain": "cocoichi",
+   "name": "かぼちゃと冬野菜カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 761,
+    "protein": 12.4,
+    "fat": 18.5,
+    "carb": 140.9,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）かぼちゃと冬野菜",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 60,
+    "protein": 1.4,
+    "fat": 0.2,
+    "carb": 13.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "手仕込デミオムチキンカツカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1354,
+    "protein": 35,
+    "fat": 66.7,
+    "carb": 158.9,
+    "salt": 5.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "かぼちゃと冬野菜スープカレー",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 886,
+    "protein": 15.3,
+    "fat": 23.2,
+    "carb": 158.3,
+    "salt": 3.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ローストチキンスープカレー",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 850,
+    "protein": 28.5,
+    "fat": 37.6,
+    "carb": 99.8,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ベーススープカレー",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 539,
+    "protein": 8.5,
+    "fat": 15,
+    "carb": 95.8,
+    "salt": 2.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ローストチキン4個",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 311,
+    "protein": 19.9,
+    "fat": 22.6,
+    "carb": 4,
+    "salt": 1.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "もちっと揚げあんぱん",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 341,
+    "protein": 5.2,
+    "fat": 13.1,
+    "carb": 50.7,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "手仕込チキンカツカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1255,
+    "protein": 32.5,
+    "fat": 60.2,
+    "carb": 150.5,
+    "salt": 4.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）手仕込チキンカツ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 553,
+    "protein": 21.5,
+    "fat": 41.9,
+    "carb": 23.6,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "カキフライカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1073,
+    "protein": 21.1,
+    "fat": 41.8,
+    "carb": 158,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）カキフライ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 372,
+    "protein": 10.1,
+    "fat": 23.5,
+    "carb": 31.1,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）2個カキフライ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 186,
+    "protein": 5,
+    "fat": 11.8,
+    "carb": 15.5,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ポークカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 701,
+    "protein": 11,
+    "fat": 18.3,
+    "carb": 126.9,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "甘口ポークカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 681,
+    "protein": 10.8,
+    "fat": 17,
+    "carb": 124.7,
+    "salt": 2.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビーフカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 823,
+    "protein": 17.3,
+    "fat": 29.6,
+    "carb": 125.8,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ココイチベジカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 688,
+    "protein": 10.1,
+    "fat": 15.6,
+    "carb": 130.7,
+    "salt": 3.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "チキンにこみカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 769,
+    "protein": 24.4,
+    "fat": 19.7,
+    "carb": 128.7,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "フライドチキン(5個)カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1026,
+    "protein": 28.6,
+    "fat": 41.4,
+    "carb": 145.2,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ハンバーグ(2個)カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 925,
+    "protein": 24.2,
+    "fat": 32.9,
+    "carb": 137,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "豚しゃぶカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1052,
+    "protein": 23.6,
+    "fat": 51.5,
+    "carb": 128.8,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "メンチカツカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1047,
+    "protein": 20.5,
+    "fat": 40.7,
+    "carb": 152.8,
+    "salt": 4.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ソーセージ(4本)カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 980,
+    "protein": 21.2,
+    "fat": 41.5,
+    "carb": 132,
+    "salt": 5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "チキンカツカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1115,
+    "protein": 32.3,
+    "fat": 43.7,
+    "carb": 151.6,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "パリパリチキンカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 995,
+    "protein": 29.2,
+    "fat": 36.4,
+    "carb": 139.1,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ロースカツカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1116,
+    "protein": 27.1,
+    "fat": 48.7,
+    "carb": 149.3,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "手仕込とんかつカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1272,
+    "protein": 34.2,
+    "fat": 63.4,
+    "carb": 146.4,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "牛すじ煮込みカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 846,
+    "protein": 25,
+    "fat": 25.3,
+    "carb": 136.9,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "なす(6個)カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 872,
+    "protein": 11.9,
+    "fat": 34.9,
+    "carb": 131.6,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ほうれん草カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 712,
+    "protein": 12.5,
+    "fat": 18.5,
+    "carb": 128.6,
+    "salt": 3.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "やさいカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 783,
+    "protein": 12.8,
+    "fat": 20.1,
+    "carb": 142.4,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "スクランブルエッグカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 846,
+    "protein": 15.4,
+    "fat": 30.2,
+    "carb": 132,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "納豆カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 787,
+    "protein": 18,
+    "fat": 22.4,
+    "carb": 132.3,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "きのこカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 711,
+    "protein": 12.5,
+    "fat": 18.4,
+    "carb": 129.8,
+    "salt": 3.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "クリームコロッケ(カニ入り)(2個)カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1085,
+    "protein": 16.6,
+    "fat": 45.5,
+    "carb": 156.1,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "チーズカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 896,
+    "protein": 23.9,
+    "fat": 34.1,
+    "carb": 128.3,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "フィッシュフライ(2本)カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 942,
+    "protein": 22.1,
+    "fat": 32.3,
+    "carb": 143.9,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "たっぷりあさりカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 769,
+    "protein": 23.2,
+    "fat": 19.6,
+    "carb": 130.1,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "イカカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 839,
+    "protein": 24.1,
+    "fat": 25.2,
+    "carb": 134.2,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "エビにこみカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 745,
+    "protein": 21.4,
+    "fat": 18.7,
+    "carb": 127.1,
+    "salt": 4.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "エビあさりカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 757,
+    "protein": 22.3,
+    "fat": 19.2,
+    "carb": 128.6,
+    "salt": 4.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "海の幸カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 826,
+    "protein": 28.8,
+    "fat": 22.7,
+    "carb": 132.2,
+    "salt": 4.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "プチエビフライカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 789,
+    "protein": 15.5,
+    "fat": 23.1,
+    "carb": 133.3,
+    "salt": 3.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "たっぷりチーズのビーフ焼きカレー（ライス150g）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 770,
+    "protein": 29.4,
+    "fat": 41.4,
+    "carb": 71.9,
+    "salt": 3.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "たっぷりチーズのビーフ焼きカレー（ライス250g）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1070,
+    "protein": 39.5,
+    "fat": 52.4,
+    "carb": 113.5,
+    "salt": 5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "えびとあさりのシーフード焼きカレー（ライス150g）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 603,
+    "protein": 26.9,
+    "fat": 24.5,
+    "carb": 71.5,
+    "salt": 3.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "えびとあさりのシーフード焼きカレー（ライス250g）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 819,
+    "protein": 30.8,
+    "fat": 28.4,
+    "carb": 114.1,
+    "salt": 4.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "カレーうどん",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 702,
+    "protein": 18.3,
+    "fat": 30.8,
+    "carb": 85.5,
+    "salt": 7.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "カレーうどん（マイルド）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 688,
+    "protein": 18.1,
+    "fat": 29.8,
+    "carb": 84,
+    "salt": 6.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "カレーらーめん",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 656,
+    "protein": 20.4,
+    "fat": 23.3,
+    "carb": 88,
+    "salt": 9.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "チャーシューカレーらーめん",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 811,
+    "protein": 26.2,
+    "fat": 37.3,
+    "carb": 89.7,
+    "salt": 10.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ライス小（100ｇ）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 156,
+    "protein": 2.5,
+    "fat": 0.3,
+    "carb": 37.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "特定原材料を使用していないカレー（ライス200g）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 492,
+    "protein": 7.6,
+    "fat": 7.8,
+    "carb": 100.6,
+    "salt": 1.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "特定原材料を使用していないカレー（ライス100g）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 246,
+    "protein": 3.8,
+    "fat": 3.9,
+    "carb": 50.3,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）甘口ポークソース・ライス200ｇ",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 483,
+    "protein": 7.6,
+    "fat": 13.4,
+    "carb": 84.9,
+    "salt": 2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ポークソース・ライス200g",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 499,
+    "protein": 7.8,
+    "fat": 14.5,
+    "carb": 86.7,
+    "salt": 2.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ソーセージ(2本)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 140,
+    "protein": 5.1,
+    "fat": 11.6,
+    "carb": 2.5,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）フライドチキン(2個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 131,
+    "protein": 7.1,
+    "fat": 9.2,
+    "carb": 7.3,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）クリームコロッケ(カニ入り)(1個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 192,
+    "protein": 2.8,
+    "fat": 13.6,
+    "carb": 14.6,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）チーズ(ハーフ)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 98,
+    "protein": 6.4,
+    "fat": 7.9,
+    "carb": 0.7,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ほうれん草(ハーフ)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 6,
+    "protein": 0.7,
+    "fat": 0.1,
+    "carb": 0.9,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハンバーグ(1個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 112,
+    "protein": 6.6,
+    "fat": 7.3,
+    "carb": 5,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）イカ(ハーフ)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 69,
+    "protein": 6.5,
+    "fat": 3.5,
+    "carb": 3.6,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）スクランブルエッグ(ハーフ)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 73,
+    "protein": 2.2,
+    "fat": 6,
+    "carb": 2.6,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "お子さまカレー ソーセージ",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 431,
+    "protein": 13.4,
+    "fat": 17,
+    "carb": 57.5,
+    "salt": 2.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "お子さまカレー プチエビフライ",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 420,
+    "protein": 13.8,
+    "fat": 14.4,
+    "carb": 60.5,
+    "salt": 2.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "お子さまオムカレー ソーセージ",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 503,
+    "protein": 15.6,
+    "fat": 23.1,
+    "carb": 60.1,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "お子さまオムカレー プチエビフライ",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 492,
+    "protein": 16,
+    "fat": 20.5,
+    "carb": 63.1,
+    "salt": 2.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ミニお子さまカレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 236,
+    "protein": 3.6,
+    "fat": 6.2,
+    "carb": 42.6,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ミニお子さまナンカレー",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 152,
+    "protein": 4.2,
+    "fat": 4.5,
+    "carb": 24.4,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "1歳からのやさしい野菜カレー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 112,
+    "protein": 2,
+    "fat": 1.1,
+    "carb": 24.4,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "単品ミニナン",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 112,
+    "protein": 3.6,
+    "fat": 1.6,
+    "carb": 21.6,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ヤサイサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 17,
+    "protein": 0.9,
+    "fat": 0.2,
+    "carb": 3.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "シーザーサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 104,
+    "protein": 2.2,
+    "fat": 7.2,
+    "carb": 8.3,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "タマゴサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 111,
+    "protein": 9.9,
+    "fat": 7,
+    "carb": 6.4,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "コーンサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 42,
+    "protein": 1.7,
+    "fat": 0.7,
+    "carb": 9.1,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ツナサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 115,
+    "protein": 10.2,
+    "fat": 6.7,
+    "carb": 5,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ポテトサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 86,
+    "protein": 1.9,
+    "fat": 3.3,
+    "carb": 13.1,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "イカサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 86,
+    "protein": 7.4,
+    "fat": 3.7,
+    "carb": 7.4,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "フライドチキン(3個)サラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 220,
+    "protein": 11.2,
+    "fat": 14.1,
+    "carb": 14.8,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ソーセージ(2本)サラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 157,
+    "protein": 6,
+    "fat": 11.8,
+    "carb": 6.3,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "プチエビフライサラダ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 106,
+    "protein": 5.4,
+    "fat": 5,
+    "carb": 10.2,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）チキンにこみ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 68,
+    "protein": 13.4,
+    "fat": 1.4,
+    "carb": 1.8,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）フライドチキン(5個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 325,
+    "protein": 17.6,
+    "fat": 23.1,
+    "carb": 18.3,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）フライドチキン(3個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 195,
+    "protein": 10.6,
+    "fat": 13.9,
+    "carb": 11,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハンバーグ(2個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 224,
+    "protein": 13.2,
+    "fat": 14.6,
+    "carb": 10.1,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）豚しゃぶ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 351,
+    "protein": 12.6,
+    "fat": 33.2,
+    "carb": 1.9,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフ豚しゃぶ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 179,
+    "protein": 6.4,
+    "fat": 16.6,
+    "carb": 1.7,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）メンチカツ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 346,
+    "protein": 9.5,
+    "fat": 22.4,
+    "carb": 25.9,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ソーセージ(4本)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 279,
+    "protein": 10.2,
+    "fat": 23.2,
+    "carb": 5.1,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）チキンカツ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 414,
+    "protein": 21.3,
+    "fat": 25.4,
+    "carb": 24.7,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）パリパリチキン",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 294,
+    "protein": 18.2,
+    "fat": 18.1,
+    "carb": 12.2,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ロースカツ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 415,
+    "protein": 16.1,
+    "fat": 30.4,
+    "carb": 22.4,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）手仕込とんかつ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 571,
+    "protein": 23.2,
+    "fat": 45.1,
+    "carb": 19.5,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）牛すじ煮込み",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 145,
+    "protein": 14,
+    "fat": 7,
+    "carb": 10,
+    "salt": 2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）なす(6個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 171,
+    "protein": 0.9,
+    "fat": 16.6,
+    "carb": 4.7,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）なす(3個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 85,
+    "protein": 0.4,
+    "fat": 8.3,
+    "carb": 2.3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ほうれん草",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 11,
+    "protein": 1.5,
+    "fat": 0.2,
+    "carb": 1.7,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフほうれん草",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 6,
+    "protein": 0.7,
+    "fat": 0.1,
+    "carb": 0.9,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）やさい",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 82,
+    "protein": 1.8,
+    "fat": 1.8,
+    "carb": 15.5,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフやさい",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 42,
+    "protein": 0.9,
+    "fat": 0.9,
+    "carb": 7.7,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）スクランブルエッグ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 145,
+    "protein": 4.4,
+    "fat": 11.9,
+    "carb": 5.1,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフスクランブルエッグ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 73,
+    "protein": 2.2,
+    "fat": 6,
+    "carb": 2.6,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）納豆",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 86,
+    "protein": 7,
+    "fat": 4.1,
+    "carb": 5.4,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）きのこ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 10,
+    "protein": 1.5,
+    "fat": 0.1,
+    "carb": 2.9,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフきのこ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 5,
+    "protein": 0.8,
+    "fat": 0,
+    "carb": 1.5,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）クリームコロッケ(カニ入り）(2個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 384,
+    "protein": 5.6,
+    "fat": 27.2,
+    "carb": 29.2,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）クリームコロッケ(カニ入り）(1個)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 192,
+    "protein": 2.8,
+    "fat": 13.6,
+    "carb": 14.6,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）チーズ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 195,
+    "protein": 12.9,
+    "fat": 15.8,
+    "carb": 1.4,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフチーズ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 98,
+    "protein": 6.4,
+    "fat": 7.9,
+    "carb": 0.7,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）フィッシュフライ(2本)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 241,
+    "protein": 11.1,
+    "fat": 14,
+    "carb": 17,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）フィッシュフライ(1本)",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 120,
+    "protein": 5.6,
+    "fat": 7,
+    "carb": 8.5,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）プチエビフライ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 88,
+    "protein": 4.5,
+    "fat": 4.8,
+    "carb": 6.4,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）たっぷりあさり",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 68,
+    "protein": 12.2,
+    "fat": 1.3,
+    "carb": 3.2,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフあさり",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 34,
+    "protein": 6.1,
+    "fat": 0.7,
+    "carb": 1.6,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）イカ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 138,
+    "protein": 13.1,
+    "fat": 6.9,
+    "carb": 7.3,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフイカ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 69,
+    "protein": 6.5,
+    "fat": 3.5,
+    "carb": 3.6,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）エビにこみ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 44,
+    "protein": 10.4,
+    "fat": 0.4,
+    "carb": 0.2,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ハーフエビにこみ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 22,
+    "protein": 5.2,
+    "fat": 0.2,
+    "carb": 0.1,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）エビあさり",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 56,
+    "protein": 11.3,
+    "fat": 0.9,
+    "carb": 1.7,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）海の幸",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 125,
+    "protein": 17.8,
+    "fat": 4.4,
+    "carb": 5.3,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）クリーミータルタルソース",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 110,
+    "protein": 1.5,
+    "fat": 10.7,
+    "carb": 2,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）半熟タマゴ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 67,
+    "protein": 5.4,
+    "fat": 5,
+    "carb": 0.2,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ゆでタマゴ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 94,
+    "protein": 9,
+    "fat": 6.8,
+    "carb": 2.6,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）コーン",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 25,
+    "protein": 0.8,
+    "fat": 0.5,
+    "carb": 5.3,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）単品ポテト",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 69,
+    "protein": 1,
+    "fat": 3.1,
+    "carb": 9.3,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）ツナ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 98,
+    "protein": 9.3,
+    "fat": 6.5,
+    "carb": 1.2,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）半熟タマゴタルタルソース",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 177,
+    "protein": 6.9,
+    "fat": 15.7,
+    "carb": 2.2,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）旨辛にんにく",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 115,
+    "protein": 2.4,
+    "fat": 7.6,
+    "carb": 9.4,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "（トッピング）とろ～りたまフライ",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 190,
+    "protein": 4.4,
+    "fat": 11.6,
+    "carb": 16.9,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "アイスミルク",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 102,
+    "protein": 5.1,
+    "fat": 5.9,
+    "carb": 7.1,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "オレンジドリンク",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 72,
+    "protein": 0.9,
+    "fat": 0,
+    "carb": 17.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "コカ・コーラ",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 69,
+    "protein": 0,
+    "fat": 0,
+    "carb": 17.3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "アイスカフェ・オ・レ",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 37,
+    "protein": 1.8,
+    "fat": 2,
+    "carb": 2.9,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "アイスコーヒー",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 4,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 0.8,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ラッシー（プレーン）",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 111,
+    "protein": 4.4,
+    "fat": 5.1,
+    "carb": 11.8,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビッグドリンク(コカ・コーラ)",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 138,
+    "protein": 0,
+    "fat": 0,
+    "carb": 34.6,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビッグドリンク(アイスミルク)",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 204,
+    "protein": 10.2,
+    "fat": 11.8,
+    "carb": 14.2,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビッグドリンク(オレンジドリンク)",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 144,
+    "protein": 1.8,
+    "fat": 0,
+    "carb": 35.8,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビッグドリンク(アイスカフェ・オ・レ)",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 74,
+    "protein": 3.6,
+    "fat": 4,
+    "carb": 5.8,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビッグドリンク(アイスコーヒー)",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 8,
+    "protein": 0.4,
+    "fat": 0,
+    "carb": 1.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビッグドリンク(ラッシー(プレーン))",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 222,
+    "protein": 8.8,
+    "fat": 10.2,
+    "carb": 23.6,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "本格珈琲 Ｒサイズ（ホットコーヒー）",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 6,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 1.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "本格珈琲 Ｒサイズ（アイスコーヒー）",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 6,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 1.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "本格珈琲 Ｌサイズ（ホットコーヒー）",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 9,
+    "protein": 0.5,
+    "fat": 0,
+    "carb": 1.6,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "本格珈琲 Ｌサイズ（アイスコーヒー）",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 10,
+    "protein": 0.5,
+    "fat": 0,
+    "carb": 1.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ホットコーヒー",
+   "category": "drink",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 5,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 0.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "フレッシュ",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 12,
+    "protein": 0.2,
+    "fat": 1.1,
+    "carb": 0.2,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ガムシロップ",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 39,
+    "protein": 0,
+    "fat": 0,
+    "carb": 9.7,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "スティックシュガー",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 12,
+    "protein": 0,
+    "fat": 0,
+    "carb": 3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "濃厚バニラアイスクリーム",
+   "category": "dessert",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 182,
+    "protein": 3.3,
+    "fat": 12.5,
+    "carb": 14,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "マル得コンボA 単品",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 897,
+    "protein": 48.6,
+    "fat": 59.6,
+    "carb": 38.3,
+    "salt": 5.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "マル得コンボA カレーソース付",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1363,
+    "protein": 55.6,
+    "fat": 94.4,
+    "carb": 69.5,
+    "salt": 12.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "マル得コンボB 単品",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1542,
+    "protein": 51.2,
+    "fat": 111.1,
+    "carb": 87.1,
+    "salt": 5.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "マル得コンボB カレーソース付",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 2008,
+    "protein": 58.2,
+    "fat": 145.9,
+    "carb": 118.3,
+    "salt": 12.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "4種のチーズカレーパン",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 306,
+    "protein": 7.8,
+    "fat": 18.7,
+    "carb": 26.6,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ココイチバラエティボックスA",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1428,
+    "protein": 61.6,
+    "fat": 91.3,
+    "carb": 88.5,
+    "salt": 6.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ココイチバラエティボックスB",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 1548,
+    "protein": 57.8,
+    "fat": 99.1,
+    "carb": 110.9,
+    "salt": 5.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ココイチバラエティボックスC",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 748,
+    "protein": 33.2,
+    "fat": 50.6,
+    "carb": 40.4,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "CoCo de チキン",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 357,
+    "protein": 15.4,
+    "fat": 22.8,
+    "carb": 22.1,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "らっきょう",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 77,
+    "protein": 0.4,
+    "fat": 0.3,
+    "carb": 18.1,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ナン",
+   "category": "side",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 252,
+    "protein": 8.6,
+    "fat": 4,
+    "carb": 49.1,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ポークソース（一人前）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 233,
+    "protein": 3.5,
+    "fat": 17.4,
+    "carb": 15.6,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "甘口ポークソース（一人前）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 213,
+    "protein": 3.3,
+    "fat": 16.1,
+    "carb": 13.4,
+    "salt": 2.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ビーフソース（一人前）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 355,
+    "protein": 9.8,
+    "fat": 28.7,
+    "carb": 14.5,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ココイチベジソース(一人前)",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 220,
+    "protein": 2.6,
+    "fat": 14.7,
+    "carb": 19.4,
+    "salt": 3.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ソース増し・追加ソース（ポーク）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 93,
+    "protein": 1.4,
+    "fat": 7,
+    "carb": 6.2,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ソース増し・追加ソース（甘口ポーク）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 85,
+    "protein": 1.3,
+    "fat": 6.4,
+    "carb": 5.4,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ソース増し・追加ソース（ビーフ）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 90,
+    "protein": 1.1,
+    "fat": 6.7,
+    "carb": 6.4,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ソース増し・追加ソース（ココイチベジ）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 88,
+    "protein": 1.1,
+    "fat": 5.9,
+    "carb": 7.7,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "フライドポテト",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 279,
+    "protein": 3.5,
+    "fat": 15.6,
+    "carb": 34.1,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "フライドポテト（大盛）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 559,
+    "protein": 7,
+    "fat": 31.2,
+    "carb": 68.1,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ココロッケ",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 254,
+    "protein": 4.7,
+    "fat": 15.2,
+    "carb": 24.2,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ハリケーンポテト",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 95,
+    "protein": 1.6,
+    "fat": 3.6,
+    "carb": 14,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ライス（150ｇ）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 234,
+    "protein": 3.8,
+    "fat": 0.5,
+    "carb": 55.7,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ふくじん漬（15ｇ当り）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 3,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 0.6,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "芳醇ソース（10ｇ当り）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 13,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 2.9,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "カレーパウダー小袋",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 6,
+    "protein": 0.4,
+    "fat": 0.2,
+    "carb": 0.8,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ケチャップ小袋（1袋8ｇ当り）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 9,
+    "protein": 0.1,
+    "fat": 0,
+    "carb": 2.2,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "マヨネーズ小袋（1袋12ｇ当り）",
+   "category": "bento",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 82,
+    "protein": 0.3,
+    "fat": 9,
+    "carb": 0.1,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "オリジナルドレッシング（25ｍｌ当り）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 38,
+    "protein": 0.3,
+    "fat": 3.7,
+    "carb": 0.8,
+    "salt": 1.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "ごまドレッシング（25ｍｌ当り）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 68,
+    "protein": 0.9,
+    "fat": 6.7,
+    "carb": 0.8,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "とび辛スパイス（1ｇ当り）（卓上品）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 3,
+    "protein": 0.1,
+    "fat": 0.1,
+    "carb": 0.7,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "cocoichi",
+   "name": "とろ～り甘くなるソース（1ｇ当り）",
+   "category": "seasoning",
+   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
+   "label": {
+    "energyKcal": 3,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  }
+ ]
+}

@@ -16,6 +16,7 @@
     "data:prices": "tsx scripts/import-prices.ts",
     "data:stores:fetch": "tsx scripts/fetch-stores.ts",
     "data:stores": "tsx scripts/build-store-products.ts",
+    "data:chains:fetch": "tsx scripts/fetch-chains.ts",
     "data:makers:check": "tsx scripts/check-makers.ts",
     "sitemap:lastmod": "tsx --tsconfig tsconfig.prerender.json scripts/update-lastmod.ts"
   },
