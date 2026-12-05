@@ -1,8 +1,9 @@
 // 外食チェーンの公式サイトの栄養成分の一覧（ページの表・PDF）から、メニューの名前と栄養成分を読み取る（scripts/fetch-chains.ts）。
 // 保存するのは、メニューの名前・1食の量（書かれていれば）・栄養成分の数値・出典URL・取得日だけ（写真・説明文は使わない）
 import { NUTRIENT_KEYS, type NutrientKey, type Nutrients, type Product } from '../../src/domain/types'
+import { hasVerticalText, parseBbox, parseSizedTable, type GridColumns, type GridOptions, type GridRow } from './pdfGrid'
 
-export type ChainId = 'mcdonalds' | 'mos' | 'misterdonut' | 'matsuya' | 'cocoichi'
+export type ChainId = 'mcdonalds' | 'mos' | 'misterdonut' | 'matsuya' | 'cocoichi' | 'yoshinoya' | 'sukiya'
 
 // name：アプリに出す名前（ブランド名）。list：栄養成分の一覧のページ（PDF のときは、PDF を探すページ）
 export const CHAINS = {
@@ -11,6 +12,9 @@ export const CHAINS = {
   misterdonut: { name: 'ミスタードーナツ', site: 'https://www.misterdonut.jp/', list: 'https://www.misterdonut.jp/m_menu/eiyou/' },
   matsuya: { name: '松屋', site: 'https://www.matsuyafoods.co.jp/matsuya/', list: 'https://www.matsuyafoods.co.jp/matsuya/safety/allergen.html' },
   cocoichi: { name: 'CoCo壱番屋', site: 'https://www.ichibanya.co.jp/', list: 'https://www.ichibanya.co.jp/menu/' },
+  // 吉野家・すき家は、一覧の PDF のアドレスが決まっている
+  yoshinoya: { name: '吉野家', site: 'https://www.yoshinoya.com/', list: 'https://www.yoshinoya.com/pdf/allergy/' },
+  sukiya: { name: 'すき家', site: 'https://www.sukiya.jp/', list: 'https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf' },
 } as const satisfies Record<ChainId, { name: string; site: string; list: string }>
 
 // 1食あたりの表示（書かれていない成分は入れない）
@@ -223,6 +227,44 @@ export const parseCocoichi = (text: string, url: string, fetchedAt: string) =>
     // トッピングの見出しの下の「やさい」「納豆」などは、トッピングと分かるようにする
     /トッピング/.test(row.section) && !/トッピング/.test(row.name) ? `（トッピング）${row.name}` : row.name.replace(/^【トッピング】/, '（トッピング）'),
   )
+
+// ---- 吉野家・すき家：1つのメニュー名に、大きさ（並盛・大盛…）の行がいくつも付く表（scripts/lib/pdfGrid.ts で読む） ----
+// 列はどちらも、エネルギー・たんぱく質・脂質・炭水化物・食塩相当量（1食当たり）
+const GRID_BASIC: GridColumns = ['energyKcal', 'protein', 'fat', 'carb', 'salt']
+
+function gridToItems(chain: ChainId, rows: GridRow[], url: string, fetchedAt: string, category: (row: GridRow) => string): ChainItem[] {
+  const items: ChainItem[] = []
+  for (const row of rows) {
+    if (!hasLabel(row.values)) continue
+    const name = cleanName(row.name)
+    items.push({ chain, name, category: category({ ...row, menu: cleanName(row.menu) }), url, label: row.values, ...(row.grams ? { grams: row.grams } : {}), fetchedAt })
+  }
+  return items
+}
+
+// 丼・定食などの食事、つけあわせ、調味料、飲み物。決まらないものは、つけあわせ
+const GYUDON_SEASONING = /(ソース|ドレッシング|マヨネーズ)$|しょうゆ|からし|山椒|七味|紅生姜|ケチャップ|パック酢|パックラー油|ふりかけ|だれ$|オイル$|ガムシロップ|シュガー|フレッシュ/
+const GYUDON_MEAL = /丼|皿|重|定食|膳|朝食|カレー(?!ルー)|ハヤシ|鍋|チゲ|油そば|らーめん|ファミリーパック|Wセット|うな牛|お子様(?!ジュース)/
+const gyudonCategory = (row: GridRow): string => {
+  const name = row.menu
+  if (/ゼリー$|ゼリー（/.test(name)) return 'dessert'
+  // コーヒーフレッシュ・ガムシロップは、飲み物でなく調味料
+  if (GYUDON_SEASONING.test(name)) return 'seasoning'
+  if (DRINK.test(name) || /すきすきセット|ジュース|コーラ|カルピス|ファンタ|ミニッツメイド|ココア|シェイク|ラテ|茶$|煌/.test(name)) return 'drink'
+  return GYUDON_MEAL.test(name) ? 'bento' : 'side'
+}
+
+// 吉野家：日本語・英語・中国語・韓国語の表がある（日本語の表だけ読む。pdfGrid.ts）。地域限定メニューのページは入れない
+export const YOSHINOYA_GRID: GridOptions = { columns: GRID_BASIC, nameX: 0.074, sizeX: 0.218, dropSingle: true }
+export function parseYoshinoya(bbox: string, url: string, fetchedAt: string): ChainItem[] {
+  const pages = parseBbox(bbox).filter((p) => !hasVerticalText(p, '地域限定'))
+  return gridToItems('yoshinoya', parseSizedTable(pages, YOSHINOYA_GRID).rows, url, fetchedAt, gyudonCategory)
+}
+
+// すき家：左はしのカテゴリーの列は読まない
+export const SUKIYA_GRID: GridOptions = { columns: GRID_BASIC, nameX: 0.16, sizeX: 0.345 }
+export const parseSukiya = (bbox: string, url: string, fetchedAt: string): ChainItem[] =>
+  gridToItems('sukiya', parseSizedTable(parseBbox(bbox), SUKIYA_GRID).rows, url, fetchedAt, gyudonCategory)
 
 // 同じ名前のもの（地域・店ごとの表で重なるもの）は、はじめのものだけ
 export function uniqueItems(items: ChainItem[]): ChainItem[] {

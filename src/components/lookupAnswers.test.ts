@@ -254,7 +254,7 @@ describe('答え合わせ：出しかた', () => {
   })
 
   it('店の呼び名（ファミマ・セブン・ローソン・マック・ミスド・ココイチ など）で、その店の商品が出る', () => {
-    for (const store of ['ファミマ', 'セブン', 'セブンイレブン', 'ローソン', 'マック', 'まっく', 'マクド', 'モス', 'ミスド', '松屋', 'ココイチ']) {
+    for (const store of ['ファミマ', 'セブン', 'セブンイレブン', 'ローソン', 'マック', 'まっく', 'マクド', 'モス', 'ミスド', '松屋', 'ココイチ', '吉野家', '吉牛', 'すき家']) {
       expect(searchLookup(index, store).sections.find((s) => s.kind === 'product')?.hits.length ?? 0, store).toBeGreaterThan(0)
     }
     // 「まっく」を、あいまい検索で まくわうり にしない
@@ -271,6 +271,9 @@ describe('答え合わせ：出しかた', () => {
     expect(top('ぽんでりんぐ').some((n) => n.includes('ポン・デ・リング'))).toBe(true)
     expect(top('松屋 牛めし').some((n) => n.includes('牛めし'))).toBe(true)
     expect(top('ココイチ ロースカツ').some((n) => n.includes('ロースカツ'))).toBe(true)
+    // 吉野家・すき家は「牛丼（並盛）」のように大きさごと
+    expect(top('吉野家 牛丼')[0]).toMatch(/^牛丼（/)
+    expect(top('すき家 ねぎ玉牛丼').every((n) => n.startsWith('ねぎ玉牛丼（'))).toBe(true)
   })
 
   it('意味のない言葉では、何も出さない（あいまい検索で、関係のないものを出さない）', () => {

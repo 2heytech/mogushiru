@@ -1,0 +1,2471 @@
+{
+ "fetchedAt": "2026-12-05",
+ "items": [
+  {
+   "chain": "yoshinoya",
+   "name": "牛丼（小盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 474,
+    "protein": 15.4,
+    "fat": 19.6,
+    "carb": 60.9,
+    "salt": 1.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 633,
+    "protein": 19.6,
+    "fat": 23.6,
+    "carb": 88.2,
+    "salt": 2.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛丼（アタマの大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 725,
+    "protein": 23,
+    "fat": 28.8,
+    "carb": 96.6,
+    "salt": 2.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 823,
+    "protein": 24.8,
+    "fat": 29,
+    "carb": 119.5,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛丼（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1006,
+    "protein": 33.5,
+    "fat": 44.2,
+    "carb": 122.3,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛丼（超特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1159,
+    "protein": 40.8,
+    "fat": 56.9,
+    "carb": 124.6,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚丼（小盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 426,
+    "protein": 11,
+    "fat": 15.7,
+    "carb": 60,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 576,
+    "protein": 14.4,
+    "fat": 18.6,
+    "carb": 88.1,
+    "salt": 2.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚丼（アタマの大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 654,
+    "protein": 16.6,
+    "fat": 22.7,
+    "carb": 96.1,
+    "salt": 2.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 756,
+    "protein": 18.6,
+    "fat": 22.8,
+    "carb": 119.9,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚丼（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 933,
+    "protein": 25.4,
+    "fat": 36.8,
+    "carb": 124.2,
+    "salt": 4.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚丼（超特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1044,
+    "protein": 29.8,
+    "fat": 44.8,
+    "carb": 128.5,
+    "salt": 6.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ丼（小盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 530,
+    "protein": 17,
+    "fat": 21.6,
+    "carb": 68.4,
+    "salt": 2.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 696,
+    "protein": 21.3,
+    "fat": 26.2,
+    "carb": 96.4,
+    "salt": 2.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ丼（アタマの大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 831,
+    "protein": 26.5,
+    "fat": 34.5,
+    "carb": 106.1,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 924,
+    "protein": 28,
+    "fat": 34.7,
+    "carb": 128.4,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ丼（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1133,
+    "protein": 37.6,
+    "fat": 51.3,
+    "carb": 133,
+    "salt": 4.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ丼（超特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1275,
+    "protein": 44.2,
+    "fat": 63.7,
+    "carb": 133.9,
+    "salt": 5.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛焼肉丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 707,
+    "protein": 20.6,
+    "fat": 25.7,
+    "carb": 101,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛焼肉丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 957,
+    "protein": 27.7,
+    "fat": 34.2,
+    "carb": 138.4,
+    "salt": 3.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "スタミナ超特盛丼（マヨソースを含む）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 2031,
+    "protein": 64.8,
+    "fat": 111.3,
+    "carb": 196.7,
+    "salt": 9.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "焦がしネギ焼き鳥丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 720,
+    "protein": 24.1,
+    "fat": 28.5,
+    "carb": 95.1,
+    "salt": 2.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "焦がしネギ焼き鳥丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 970,
+    "protein": 35,
+    "fat": 37.2,
+    "carb": 128.1,
+    "salt": 3.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "絶品牛重",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 972,
+    "protein": 25.9,
+    "fat": 42.6,
+    "carb": 125.5,
+    "salt": 6.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鰻重（一枚盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 718,
+    "protein": 32.2,
+    "fat": 23.8,
+    "carb": 99,
+    "salt": 2.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鰻重（二枚盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1031,
+    "protein": 57.5,
+    "fat": 46.9,
+    "carb": 102.4,
+    "salt": 4.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛肉豆腐丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 666,
+    "protein": 25,
+    "fat": 20.3,
+    "carb": 98.4,
+    "salt": 3.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛肉豆腐丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 839,
+    "protein": 29.4,
+    "fat": 24.4,
+    "carb": 129.2,
+    "salt": 3.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 281,
+    "protein": 13.5,
+    "fat": 22.9,
+    "carb": 5.2,
+    "salt": 1.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 344,
+    "protein": 16.6,
+    "fat": 28,
+    "carb": 6.5,
+    "salt": 2.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 532,
+    "protein": 25.6,
+    "fat": 43.3,
+    "carb": 9.9,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿ファミリーパック（三人前）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 843,
+    "protein": 40.6,
+    "fat": 68.7,
+    "carb": 15.6,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿ファミリーパック（四人前）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1124,
+    "protein": 54.1,
+    "fat": 91.6,
+    "carb": 20.8,
+    "salt": 7.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚皿（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 233,
+    "protein": 8.9,
+    "fat": 18,
+    "carb": 6.5,
+    "salt": 2.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚皿（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 288,
+    "protein": 11.1,
+    "fat": 21.9,
+    "carb": 8.7,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚皿（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 465,
+    "protein": 17.9,
+    "fat": 35.9,
+    "carb": 13,
+    "salt": 4.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛鉄板カルビ皿",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 456,
+    "protein": 20.5,
+    "fat": 33.8,
+    "carb": 17.1,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛鉄板焼肉皿",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 489,
+    "protein": 20.2,
+    "fat": 33.3,
+    "carb": 27.1,
+    "salt": 3.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鰻皿（一枚盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 337,
+    "protein": 26,
+    "fat": 23.1,
+    "carb": 8.7,
+    "salt": 2.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鰻皿（二枚盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 651,
+    "protein": 51.3,
+    "fat": 46.2,
+    "carb": 12.1,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鰻皿（三枚盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 964,
+    "protein": 76.6,
+    "fat": 69.3,
+    "carb": 15.5,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛鮭定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 662,
+    "protein": 26.4,
+    "fat": 23.4,
+    "carb": 88,
+    "salt": 4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛鉄板カルビ定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 869,
+    "protein": 29.1,
+    "fat": 35,
+    "carb": 111.4,
+    "salt": 6.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛鉄板焼肉定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 928,
+    "protein": 33.1,
+    "fat": 39.7,
+    "carb": 111.4,
+    "salt": 5.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿定食（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 720,
+    "protein": 26.5,
+    "fat": 29.3,
+    "carb": 89.4,
+    "salt": 3.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿定食（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 783,
+    "protein": 29.5,
+    "fat": 34.4,
+    "carb": 90.7,
+    "salt": 3.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿定食（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 971,
+    "protein": 38.5,
+    "fat": 49.7,
+    "carb": 94.2,
+    "salt": 5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鰻重牛小鉢セット（一枚盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 896,
+    "protein": 40.9,
+    "fat": 36.3,
+    "carb": 106.9,
+    "salt": 6.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鰻重牛小鉢セット（二枚盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1210,
+    "protein": 66.2,
+    "fat": 59.4,
+    "carb": 110.3,
+    "salt": 7.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "厚切り豚角煮定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1150,
+    "protein": 32.7,
+    "fat": 65,
+    "carb": 111.5,
+    "salt": 5.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "厚切り豚角煮牛小鉢定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1291,
+    "protein": 39.5,
+    "fat": 76.4,
+    "carb": 114.3,
+    "salt": 6.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿・牛鉄板カルビ定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1101,
+    "protein": 40.8,
+    "fat": 57.9,
+    "carb": 106.4,
+    "salt": 6.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿・牛鉄板焼肉定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1134,
+    "protein": 40.5,
+    "fat": 57.4,
+    "carb": 116.4,
+    "salt": 6.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛皿・から揚げ定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1224,
+    "protein": 47.2,
+    "fat": 66.6,
+    "carb": 111.6,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "納豆定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 544,
+    "protein": 21.3,
+    "fat": 11.1,
+    "carb": 92,
+    "salt": 2.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "焼魚定食（鮭）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 478,
+    "protein": 17.8,
+    "fat": 8.2,
+    "carb": 84.8,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "特朝定食（鮭）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 653,
+    "protein": 31.7,
+    "fat": 18,
+    "carb": 92,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "玉子セット",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 96,
+    "protein": 7.4,
+    "fat": 5.7,
+    "carb": 2.7,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "半熟玉子セット",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 96,
+    "protein": 7.4,
+    "fat": 5.7,
+    "carb": 2.7,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "お新香セット",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 37,
+    "protein": 1.9,
+    "fat": 1,
+    "carb": 5.1,
+    "salt": 2.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ミニサラダセット",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 28,
+    "protein": 1.6,
+    "fat": 0.6,
+    "carb": 4.1,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "納豆セット",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 119,
+    "protein": 9,
+    "fat": 5.2,
+    "carb": 9.6,
+    "salt": 1.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "納豆牛小鉢定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 612,
+    "protein": 21.7,
+    "fat": 17.4,
+    "carb": 95.5,
+    "salt": 2.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "焼魚牛小鉢定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 622,
+    "protein": 24.4,
+    "fat": 19.6,
+    "carb": 88.5,
+    "salt": 3.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ハムエッグ納豆定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 581,
+    "protein": 24.1,
+    "fat": 13,
+    "carb": 94.2,
+    "salt": 2.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ハムエッグ牛小鉢定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 619,
+    "protein": 22.9,
+    "fat": 19.8,
+    "carb": 89.2,
+    "salt": 2.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "Wハムエッグ納豆定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 683,
+    "protein": 33.4,
+    "fat": 19.1,
+    "carb": 95.6,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "Wハムエッグ牛小鉢定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 721,
+    "protein": 32.1,
+    "fat": 25.9,
+    "carb": 90.6,
+    "salt": 3.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 922,
+    "protein": 32.4,
+    "fat": 43.1,
+    "carb": 104,
+    "salt": 2.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ丼（アタマの大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1144,
+    "protein": 41.7,
+    "fat": 57.3,
+    "carb": 118.3,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1237,
+    "protein": 43.2,
+    "fat": 57.5,
+    "carb": 140.6,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ丼（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1428,
+    "protein": 52,
+    "fat": 71.6,
+    "carb": 147.5,
+    "salt": 3.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタル南蛮から揚げ丼（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1209,
+    "protein": 34.8,
+    "fat": 68.7,
+    "carb": 115.7,
+    "salt": 4.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタル南蛮から揚げ丼（アタマの大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1430,
+    "protein": 44.1,
+    "fat": 82.9,
+    "carb": 130.1,
+    "salt": 5.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタル南蛮から揚げ丼（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1524,
+    "protein": 45.6,
+    "fat": 83.1,
+    "carb": 152.3,
+    "salt": 5.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタル南蛮から揚げ丼（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1714,
+    "protein": 54.4,
+    "fat": 97.2,
+    "carb": 159.3,
+    "salt": 6.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ定食（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1141,
+    "protein": 42.8,
+    "fat": 57.9,
+    "carb": 114.9,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ定食（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1331,
+    "protein": 51.7,
+    "fat": 72,
+    "carb": 121.9,
+    "salt": 5.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ定食（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1522,
+    "protein": 60.5,
+    "fat": 86.2,
+    "carb": 128.8,
+    "salt": 6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げお新香定食",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 967,
+    "protein": 34.7,
+    "fat": 44.2,
+    "carb": 110.5,
+    "salt": 4.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタル南蛮から揚げ定食（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1427,
+    "protein": 45.2,
+    "fat": 83.5,
+    "carb": 126.7,
+    "salt": 6.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタル南蛮から揚げ定食（大盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1618,
+    "protein": 54.1,
+    "fat": 97.6,
+    "carb": 133.6,
+    "salt": 7.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタル南蛮から揚げ定食（特盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1808,
+    "protein": 62.9,
+    "fat": 111.7,
+    "carb": 140.5,
+    "salt": 8.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ（1個）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 190,
+    "protein": 8.8,
+    "fat": 14.1,
+    "carb": 6.9,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "タルタルソース",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 247,
+    "protein": 1.8,
+    "fat": 25.6,
+    "carb": 2.6,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "黒カレー（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 480,
+    "protein": 8.2,
+    "fat": 6.4,
+    "carb": 100.5,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "黒カレー（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 605,
+    "protein": 10.2,
+    "fat": 6.7,
+    "carb": 130.2,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛黒カレー（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 622,
+    "protein": 15,
+    "fat": 17.9,
+    "carb": 103.3,
+    "salt": 4.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛黒カレー（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 746,
+    "protein": 17,
+    "fat": 18.1,
+    "carb": 133,
+    "salt": 4.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉だく牛黒カレー（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 761,
+    "protein": 21.7,
+    "fat": 29.3,
+    "carb": 105.7,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉だく牛黒カレー（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 886,
+    "protein": 23.7,
+    "fat": 29.6,
+    "carb": 135.4,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ黒カレー（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 750,
+    "protein": 20.5,
+    "fat": 27.1,
+    "carb": 108.8,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛カルビ黒カレー（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 875,
+    "protein": 22.5,
+    "fat": 27.3,
+    "carb": 138.5,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛×牛カルビ黒カレー（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 892,
+    "protein": 27.3,
+    "fat": 38.5,
+    "carb": 111.6,
+    "salt": 5.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛×牛カルビ黒カレー（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1016,
+    "protein": 29.3,
+    "fat": 38.8,
+    "carb": 141.3,
+    "salt": 5.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ黒カレー（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 874,
+    "protein": 25.4,
+    "fat": 35.3,
+    "carb": 114.5,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "から揚げ黒カレー（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 998,
+    "protein": 27.4,
+    "fat": 35.5,
+    "carb": 144.2,
+    "salt": 4.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛ハヤシライス（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 624,
+    "protein": 17.2,
+    "fat": 17.6,
+    "carb": 101.9,
+    "salt": 4.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛ハヤシライス（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 749,
+    "protein": 19.2,
+    "fat": 17.9,
+    "carb": 131.6,
+    "salt": 4.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉だく牛ハヤシライス（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 763,
+    "protein": 23.9,
+    "fat": 29.1,
+    "carb": 104.3,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉だく牛ハヤシライス（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 888,
+    "protein": 25.9,
+    "fat": 29.3,
+    "carb": 134,
+    "salt": 4.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛オムハヤシライス（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 743,
+    "protein": 20.8,
+    "fat": 27.3,
+    "carb": 106.4,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛オムハヤシライス（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 868,
+    "protein": 22.8,
+    "fat": 27.6,
+    "carb": 136,
+    "salt": 4.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉だく牛オムハヤシライス（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 883,
+    "protein": 27.5,
+    "fat": 38.8,
+    "carb": 108.8,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉だく牛オムハヤシライス（ご飯増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1008,
+    "protein": 29.5,
+    "fat": 39,
+    "carb": 138.5,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛すき鍋膳（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1001,
+    "protein": 35.2,
+    "fat": 38.2,
+    "carb": 131.7,
+    "salt": 6.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛すき鍋膳（肉2倍盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1356,
+    "protein": 51.6,
+    "fat": 69.1,
+    "carb": 133.8,
+    "salt": 7.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛すき鍋（単品）（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 654,
+    "protein": 29.6,
+    "fat": 37.5,
+    "carb": 49.4,
+    "salt": 6.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛すき鍋（単品）（肉2倍盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1009,
+    "protein": 46,
+    "fat": 68.3,
+    "carb": 51.6,
+    "salt": 7.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛鍋ファミリーパック（3人前）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1235,
+    "protein": 52.5,
+    "fat": 92.7,
+    "carb": 45.2,
+    "salt": 10.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛鍋ファミリーパック（4人前）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1647,
+    "protein": 70,
+    "fat": 123.6,
+    "carb": 60.3,
+    "salt": 13.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛スンドゥブチゲ御膳（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 902,
+    "protein": 43.2,
+    "fat": 32.4,
+    "carb": 111.3,
+    "salt": 6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛スンドゥブチゲ御膳（肉増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1257,
+    "protein": 59.6,
+    "fat": 63.3,
+    "carb": 113.5,
+    "salt": 7.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛スンドゥブチゲ(単品)（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 537,
+    "protein": 37.1,
+    "fat": 31.6,
+    "carb": 25.4,
+    "salt": 5.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "牛スンドゥブチゲ(単品)（肉増量）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 893,
+    "protein": 53.5,
+    "fat": 62.5,
+    "carb": 27.6,
+    "salt": 6.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "セット油そば（ミニ）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 276,
+    "protein": 7.1,
+    "fat": 12.5,
+    "carb": 32.3,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "セット油そば（並盛）",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 551,
+    "protein": 14.1,
+    "fat": 24.9,
+    "carb": 64.6,
+    "salt": 3.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "パック酢（1P）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "パックラー油（1P）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 12,
+    "protein": 0,
+    "fat": 1.4,
+    "carb": 0,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ミニ牛丼",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 352,
+    "protein": 9,
+    "fat": 14,
+    "carb": 49.5,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ミニカレー",
+   "category": "bento",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 271,
+    "protein": 5,
+    "fat": 2,
+    "carb": 59.9,
+    "salt": 1.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ウィンナー（2本）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 86,
+    "protein": 3.2,
+    "fat": 6.1,
+    "carb": 4.4,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "トマトケチャップ（１P）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 11,
+    "protein": 0.1,
+    "fat": 0.1,
+    "carb": 2.5,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ふりかけ（たまごふりかけ）（１袋）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 11,
+    "protein": 0.6,
+    "fat": 0.5,
+    "carb": 1,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "お子様ジュース（リンゴジュース）（1個）",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 58,
+    "protein": 0.1,
+    "fat": 0,
+    "carb": 14.4,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "プチゼリー（りんご・みかん・ぶどう）（1個）",
+   "category": "dessert",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 11,
+    "protein": 0,
+    "fat": 0,
+    "carb": 3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "生野菜サラダ",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 16,
+    "protein": 0.7,
+    "fat": 0.1,
+    "carb": 3.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ポテトサラダ",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 88,
+    "protein": 1.7,
+    "fat": 4.8,
+    "carb": 9.7,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ご飯（並盛）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 343,
+    "protein": 5.5,
+    "fat": 0.7,
+    "carb": 81.6,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ご飯（大盛）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 468,
+    "protein": 7.5,
+    "fat": 0.9,
+    "carb": 111.3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "みそ汁",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 20,
+    "protein": 1.3,
+    "fat": 0.6,
+    "carb": 2.5,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "しじみ汁",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 41,
+    "protein": 4.3,
+    "fat": 1.1,
+    "carb": 3.3,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "豚汁",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 143,
+    "protein": 5,
+    "fat": 7.7,
+    "carb": 13.8,
+    "salt": 3.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "玉子",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 76,
+    "protein": 6.2,
+    "fat": 5.2,
+    "carb": 0.2,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "半熟玉子",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 76,
+    "protein": 6.2,
+    "fat": 5.2,
+    "carb": 0.2,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ねぎ玉子",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 107,
+    "protein": 8.1,
+    "fat": 5.7,
+    "carb": 5.2,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ねぎラー油",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 110,
+    "protein": 1.5,
+    "fat": 8.5,
+    "carb": 7.2,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "チーズ",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 113,
+    "protein": 7.4,
+    "fat": 8.9,
+    "carb": 0.8,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鬼おろしポン酢（単品）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 33,
+    "protein": 0.9,
+    "fat": 0,
+    "carb": 7.9,
+    "salt": 1.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉味噌ねぎ",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 158,
+    "protein": 4.4,
+    "fat": 10.8,
+    "carb": 11.2,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "明太高菜マヨ（マヨソース含む）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 41,
+    "protein": 2,
+    "fat": 1.4,
+    "carb": 5,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "とろろ",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 86,
+    "protein": 3.6,
+    "fat": 0.4,
+    "carb": 18.1,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "のり",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 5,
+    "protein": 0.6,
+    "fat": 0.1,
+    "carb": 0.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "納豆（タレ・カラシ・ネギ含む）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 99,
+    "protein": 7.8,
+    "fat": 4.7,
+    "carb": 7.1,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "鮭（単品）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 109,
+    "protein": 10.5,
+    "fat": 6.9,
+    "carb": 0.1,
+    "salt": 1.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "肉だく（牛小鉢）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 142,
+    "protein": 6.8,
+    "fat": 11.5,
+    "carb": 2.8,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ねぎだく",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 48,
+    "protein": 1.7,
+    "fat": 0.7,
+    "carb": 8.6,
+    "salt": 1.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "お新香（1皿）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 17,
+    "protein": 0.7,
+    "fat": 0.5,
+    "carb": 2.5,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "キムチ（1皿）",
+   "category": "side",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 26,
+    "protein": 0.9,
+    "fat": 0.2,
+    "carb": 5.1,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "紅生姜（5ｇ）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.2,
+    "salt": 0.3
+   },
+   "grams": 5,
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "焙煎ごまドレッシング",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 49,
+    "protein": 0.3,
+    "fat": 4.5,
+    "carb": 1.7,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ノンオイル和風ドレッシング（1パック）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 6,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 1.2,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "マヨソース",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 21,
+    "protein": 0.1,
+    "fat": 1.9,
+    "carb": 0.6,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ウスターソース",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 11,
+    "protein": 0.1,
+    "fat": 0,
+    "carb": 2.7,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "しょうゆ",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 7,
+    "protein": 0.8,
+    "fat": 0,
+    "carb": 0.9,
+    "salt": 1.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "山椒（1パック）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.2,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "和からし（2ｇ）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 5,
+    "protein": 0.1,
+    "fat": 0.1,
+    "carb": 0.8,
+    "salt": 0.1
+   },
+   "grams": 2,
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "テイクアウト用 七味",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "テイクアウト用 紅生姜",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 1,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.2,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "コカ・コーラ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 45,
+    "protein": 0,
+    "fat": 0,
+    "carb": 11.3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "カルピス",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 44,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 10.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "カルピスソーダ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 39,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 9.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "煌（ファン）",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 0,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ファンタメロンソーダ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 50,
+    "protein": 0,
+    "fat": 0,
+    "carb": 12.6,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ミニッツメイドオレンジ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 46,
+    "protein": 0.1,
+    "fat": 0.1,
+    "carb": 11.2,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ホットブレンドコーヒー",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 4,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 0.7,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ホットカフェオレ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 44,
+    "protein": 1.3,
+    "fat": 1.4,
+    "carb": 6.5,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ホットカフェモカ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 54,
+    "protein": 0.8,
+    "fat": 1,
+    "carb": 10.5,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ホットココア",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 54,
+    "protein": 0.6,
+    "fat": 1.1,
+    "carb": 10.6,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "アイスコーヒー",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 8,
+    "protein": 0.4,
+    "fat": 0,
+    "carb": 1.4,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "アイスカフェオレ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 64,
+    "protein": 1.9,
+    "fat": 2,
+    "carb": 9.4,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "アイスカフェモカ",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 68,
+    "protein": 1,
+    "fat": 1.3,
+    "carb": 13.3,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "アイスココア",
+   "category": "drink",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 83,
+    "protein": 1,
+    "fat": 1.7,
+    "carb": 16.3,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "ガムシロップ",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 32,
+    "protein": 0,
+    "fat": 0,
+    "carb": 8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "スティックシュガー（1個包装）",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 12,
+    "protein": 0,
+    "fat": 0,
+    "carb": 3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "yoshinoya",
+   "name": "コーヒーフレッシュ",
+   "category": "seasoning",
+   "url": "https://www.yoshinoya.com/pdf/allergy/",
+   "label": {
+    "energyKcal": 10,
+    "protein": 0.2,
+    "fat": 1,
+    "carb": 0.2,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  }
+ ]
+}

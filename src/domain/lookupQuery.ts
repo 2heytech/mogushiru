@@ -51,6 +51,7 @@ const SYNONYMS: Record<string, string[]> = {
   ミスド: ['ミスタードーナツ'],
   ココイチ: ['CoCo壱番屋'],
   ココ壱: ['CoCo壱番屋'],
+  吉牛: ['吉野家'],
   // 英語で入れたとき（ローマ字で読める言葉は fuzzy.ts の romajiToKana で読む）
   curry: ['カレー'],
   chicken: ['チキン', '鶏肉'],
@@ -219,6 +220,8 @@ const STORE_WORDS: Record<string, string> = Object.fromEntries(
       [['ミスタードーナツ', 'ミスド'], 'ミスタードーナツ'],
       [['松屋'], '松屋'],
       [['CoCo壱番屋', 'ココイチ', 'ココ壱', '壱番屋'], 'CoCo壱番屋'],
+      [['吉野家', '吉牛', 'よしのや'], '吉野家'],
+      [['すき家', 'すきや'], 'すき家'],
     ] as const
   ).flatMap(([words, label]) => words.map((w) => [normalizeForSearch(w), label])),
 )
