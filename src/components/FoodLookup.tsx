@@ -1,7 +1,7 @@
 import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { highlightRanges, lookupWords } from '../domain/lookupQuery'
 import { itemTotals, type Catalog } from '../domain/nutrition'
-import { foodPagePath } from '../routes'
+import { foodPagePath, VIEW_META } from '../routes'
 import type { RecentLookup } from '../store/useAppStore'
 import { inAppLink } from './inAppLink'
 import {
@@ -25,6 +25,7 @@ import {
 } from './lookupCards'
 import { useLoadFailed } from './loadProblemContext'
 import type { Card } from './pickerCards'
+import { SEARCH_BOX_CLASS, SEARCH_HERO_CLASS, SEARCH_ICON_CLASS, SEARCH_INPUT_CLASS, SEARCH_LEAD, SEARCH_LEAD_CLASS, SEARCH_TITLE_CLASS } from './staticSearch'
 import { useMediaQuery } from './useMediaQuery'
 
 // 「食品を調べる」の画面（名前でさがす）。成分の多い順に見る「成分ランキング」は、上のメニューの別の画面（RankingView.tsx）。
@@ -190,7 +191,7 @@ const PLACEHOLDER: Record<LookupKind | 'all', string> = {
   all: '食品名でさがす（例：納豆）',
   food: '食材名でさがす（例：鹿肉）',
   dish: '料理名でさがす（例：肉じゃが）',
-  product: '商品名でさがす（例：サラダチキン）',
+  product: '商品名でさがす（例：おにぎり）',
 }
 
 // さがす前に出す「種類からさがす」。押すと、その種類の一覧になる（そのあと名前を入れると、その中でさがす）。
@@ -241,7 +242,8 @@ function Categories({ showAlcohol, kinds = LOOKUP_KINDS, onPick }: { showAlcohol
 
 export function FoodLookup({
   catalog,
-  storesLoaded,
+  loading,
+  autoFocus = false,
   showAlcohol,
   state,
   onState,
@@ -250,9 +252,12 @@ export function FoodLookup({
   onOpen,
   onCompare,
 }: {
+  // 読み終えたデータ（食材を読み終えたら、料理・市販品を待たずにわたされる。何も読んでいないあいだは空）
   catalog: Catalog
-  // コンビニ・メーカーの商品を読み終えたか（読み込み中はそう出す）
-  storesLoaded: boolean
+  // まだ読み込み中のデータの呼び名（「料理・市販品」「コンビニ・メーカーの商品」など。読み込み中はそう出す）。すべて読み終えたら null
+  loading: string | null
+  // さがす欄に、はじめから入力の場所を置く（最初の HTML の欄に打っていたとき。続きをそのまま打てるように）
+  autoFocus?: boolean
   showAlcohol: boolean
   // さがしている言葉・しぼりこみ・並べかえ（ほかの画面へ行ってもどっても続きから見られるよう、親が持つ）
   state: LookupState
@@ -319,6 +324,14 @@ export function FoodLookup({
 
   // スマホでは、キーボードが出ても候補が見えるように、さがす欄を画面の上へ寄せる
   const boxRef = useRef<HTMLDivElement>(null)
+  // 最初の HTML の欄に打っていたときは、アプリの欄に置きかわったあとも、打った字のうしろから続けて打てるようにする
+  const inputRef = useRef<HTMLInputElement>(null)
+  useEffect(() => {
+    const el = inputRef.current
+    if (!autoFocus || !el) return
+    el.focus()
+    el.setSelectionRange(el.value.length, el.value.length)
+  }, [autoFocus])
   const bringToTop = () => {
     if (!narrowScreen()) return
     // 動きを減らす設定のときは、すっと動かさずにその場で寄せる
@@ -339,9 +352,9 @@ export function FoodLookup({
   const countOf = (k: LookupKind) => sections.find((s) => s.kind === k)?.hits.length ?? 0
   const kindTabs = [{ kind: 'all' as const, label: 'すべて', count: total }, ...LOOKUP_KINDS.map((k) => ({ kind: k, label: LOOKUP_KIND_LABEL[k], count: countOf(k) }))]
   const scopeLabel = scoped ? lookupFacetLabel(kind, facet) : null
-  const loadingNote = !storesLoaded && (
+  const loadingNote = loading && (
     <p className="text-xs text-ink-soft" role="status">
-      コンビニ・メーカーの商品を読み込み中…
+      {loading}を読み込み中…
     </p>
   )
 
@@ -403,35 +416,40 @@ export function FoodLookup({
 
   return (
     <section aria-labelledby="lookup-title" className="space-y-3">
-      <h1 id="lookup-title" className="text-xl font-bold">
-        食品を調べる
-      </h1>
-      <div ref={boxRef} className="relative w-full scroll-mt-2 lg:max-w-xl">
-        <svg viewBox="0 0 24 24" aria-hidden className="pointer-events-none absolute top-1/2 left-3.5 h-5 w-5 -translate-y-1/2 text-ink-soft" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
-          <circle cx="11" cy="11" r="6.5" />
-          <path d="M16 16l4.5 4.5" />
-        </svg>
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => set({ query: e.target.value })}
-          onFocus={bringToTop}
-          onKeyDown={(e) => {
-            // かな漢字変換の確定の Enter は除く
-            if (e.key !== 'Enter' || e.nativeEvent.isComposing) return
-            // スマホでは、キーボードをとじて候補を見せる。広い画面では、いちばん上の候補をひらく
-            if (narrowScreen()) {
-              e.currentTarget.blur()
-              return
-            }
-            const first = (list ?? sections[0]?.hits)?.[0]
-            if (first && searching && query === deferred) onOpen(first.card.item)
-          }}
-          placeholder={scopeLabel ? `${scopeLabel}の中でさがす` : PLACEHOLDER[kind]}
-          aria-label={kind === 'all' ? '食品・料理・市販品の名前でさがして、栄養素を見る' : `${LOOKUP_KIND_LABEL[kind]}の名前でさがして、栄養素を見る`}
-          enterKeyHint="search"
-          className="min-h-12 w-full rounded-full border-2 border-white bg-white pr-4 pl-11 text-base shadow-sm outline-none focus:border-coral"
-        />
+      {/* はじめのページの主役：見出しと大きな検索の欄。アプリが動きだすまでの欄（StaticLayout.tsx の AppFallback）と同じ形にする（staticSearch.ts） */}
+      <div className={SEARCH_HERO_CLASS}>
+        <h1 id="lookup-title" className={SEARCH_TITLE_CLASS}>
+          {VIEW_META.foods.heading}
+        </h1>
+        <p className={SEARCH_LEAD_CLASS}>{SEARCH_LEAD}</p>
+        <div ref={boxRef} className={`${SEARCH_BOX_CLASS} scroll-mt-2`}>
+          <svg viewBox="0 0 24 24" aria-hidden className={SEARCH_ICON_CLASS} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
+            <circle cx="11" cy="11" r="6.5" />
+            <path d="M16 16l4.5 4.5" />
+          </svg>
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => set({ query: e.target.value })}
+            onFocus={bringToTop}
+            onKeyDown={(e) => {
+              // かな漢字変換の確定の Enter は除く
+              if (e.key !== 'Enter' || e.nativeEvent.isComposing) return
+              // スマホでは、キーボードをとじて候補を見せる。広い画面では、いちばん上の候補をひらく
+              if (narrowScreen()) {
+                e.currentTarget.blur()
+                return
+              }
+              const first = (list ?? sections[0]?.hits)?.[0]
+              if (first && searching && query === deferred) onOpen(first.card.item)
+            }}
+            placeholder={scopeLabel ? `${scopeLabel}の中でさがす` : PLACEHOLDER[kind]}
+            aria-label={kind === 'all' ? '食品・料理・市販品の名前でさがして、栄養素を見る' : `${LOOKUP_KIND_LABEL[kind]}の名前でさがして、栄養素を見る`}
+            enterKeyHint="search"
+            ref={inputRef}
+            className={SEARCH_INPUT_CLASS}
+          />
+        </div>
       </div>
 
       {/* さがす種類（さがす前から選べる。料理を選ぶ画面の種類の切り替えと同じ形で、スマホは1行に収める）。種類の一覧を見ているあいだは出さない */}
@@ -462,7 +480,7 @@ export function FoodLookup({
                 ? '料理だけをさがします。名前を入れると、1人前のカロリーと栄養素がすぐ見られます。'
                 : kind === 'product'
                   ? 'コンビニやメーカーの市販品だけをさがします。「カレー レトルト」のように、空白で区切ってもさがせます。'
-                  : '食材・料理・市販品の名前を入れると、カロリーと栄養素がすぐ見られます。漢字・ひらがな・カタカナのどれでもさがせます（鹿肉・しか・シカ）。食材だけをさがしたいときは、上の「食材」を選んでください。'}
+                  : '食材だけをさがしたいときは、上の「食材」を選んでください（鹿肉・しか・シカのどれでもさがせます）。'}
           </p>
           {(kind === 'all' || kind === 'food') && (
             <button
@@ -512,7 +530,7 @@ export function FoodLookup({
             <span aria-hidden>‹</span>種類の一覧にもどる
           </button>
           {kindList}
-          {active === 'product' && loadingNote}
+          {loadingNote}
         </div>
       )}
 
@@ -525,8 +543,8 @@ export function FoodLookup({
           {total === 0 ? (
             <>
               <div className="rounded-2xl bg-white/70 px-4 py-5 text-center text-sm text-ink-soft">
-                {loadFailed ? (
-                  <p>「{deferred.trim()}」は、読み込めたデータの中にはありませんでした。</p>
+                {loadFailed || loading ? (
+                  <p>「{deferred.trim()}」は、{loading ? 'いま読み込めている分' : '読み込めたデータ'}の中にはありませんでした。</p>
                 ) : (
                   <p>「{deferred.trim()}」は見つかりませんでした。ひらがなや別の呼び名、短い言葉でもためしてみてください。</p>
                 )}

@@ -13,7 +13,7 @@ const env: Env = {
 }
 const get = (url: string, method = 'GET') => worker.fetch(new Request(url, { method }), env)
 
-describe('以前の ? つきの URL を、読みもののページへ 301 で送る', () => {
+describe('以前の URL を、いまのページへ 301 で送る', () => {
   it('/ranking/?n=<成分> は、同じ名前の /nutrients/<成分>/ へ', async () => {
     const res = await get('https://mogushiru.app/ranking/?n=caffeine')
     expect(res.status).toBe(301)
@@ -39,12 +39,24 @@ describe('以前の ? つきの URL を、読みもののページへ 301 で送
     }
   })
 
+  it('以前の「食品を調べる」（/foods/）は、はじめのページ（/）へ。食品のページ（/foods/natto/）は送らない', async () => {
+    for (const url of ['https://mogushiru.app/foods/', 'https://mogushiru.app/foods']) {
+      const res = await get(url)
+      expect(res.status, url).toBe(301)
+      expect(res.headers.get('Location'), url).toBe('https://mogushiru.app/')
+    }
+    expect((await get('https://mogushiru.app/foods/?utm_source=x')).headers.get('Location')).toBe('https://mogushiru.app/?utm_source=x')
+    const page = await get('https://mogushiru.app/foods/natto/')
+    expect(page.status).toBe(200)
+    expect(await page.text()).toBe('asset:/foods/natto/')
+  })
+
   it('読むだけでないリクエスト（POST など）は送らない', async () => {
     expect((await get('https://mogushiru.app/ranking/?n=iron', 'POST')).status).toBe(200)
   })
 
   it('301 の答えにも、https で開かせる設定（HSTS）と nosniff を付ける（public/_headers は、ここで作る答えには付かない）', async () => {
-    for (const url of ['https://mogushiru.app/ranking/?n=iron', 'https://mogushiru.app/customize/?dish=nikujaga']) {
+    for (const url of ['https://mogushiru.app/ranking/?n=iron', 'https://mogushiru.app/customize/?dish=nikujaga', 'https://mogushiru.app/foods/']) {
       const res = await get(url)
       expect(res.status, url).toBe(301)
       expect(res.headers.get('Strict-Transport-Security'), url).toBe(REDIRECT_HEADERS['Strict-Transport-Security'])

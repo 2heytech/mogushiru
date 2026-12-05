@@ -25,6 +25,7 @@ import {
   MENU_PAGES,
   menuScreenFromState,
   menuScreenState,
+  movedAppPath,
   NUTRIENT_SLUG,
   nutrientFromSlug,
   nutrientPagePath,
@@ -37,8 +38,12 @@ import {
 
 describe('画面の URL', () => {
   it('パスから画面を決める（最後の / はあってもなくてもよい）', () => {
-    expect(viewFromLocation('/')).toBe('menu')
+    // はじめのページ（/）は「食品を調べる」。栄養バランスは /balance/（2026-12 の見直し）
+    expect(viewFromLocation('/')).toBe('foods')
+    expect(viewFromLocation('/balance/')).toBe('menu')
+    expect(viewFromLocation('/balance')).toBe('menu')
     expect(viewFromLocation('/ranking/')).toBe('ranking')
+    // 以前の「食品を調べる」の URL（サーバーが / へ送る。worker/index.ts）
     expect(viewFromLocation('/foods/')).toBe('foods')
     expect(viewFromLocation('/foods')).toBe('foods')
     expect(viewFromLocation('/ranking')).toBe('ranking')
@@ -46,17 +51,40 @@ describe('画面の URL', () => {
     // 「このサイトについて」は読みもののページ（アプリの画面ではない）
     expect(ABOUT_PATH).toBe('/about/')
     expect(Object.values(VIEW_PATH)).not.toContain(ABOUT_PATH)
-    expect(viewFromLocation('/nutrients/iron/')).toBe('menu')
+    expect(viewFromLocation('/nutrients/iron/')).toBe('foods')
   })
 
   it('上のメニューは3つ。「料理をアレンジ」は栄養バランスの中の画面で、URL は前のまま', () => {
-    expect([VIEW_FEATURE.menu, VIEW_FEATURE.foods, VIEW_FEATURE.ranking]).toEqual(['menu', 'foods', 'ranking'])
+    expect([VIEW_FEATURE.foods, VIEW_FEATURE.menu, VIEW_FEATURE.ranking]).toEqual(['foods', 'menu', 'ranking'])
     // 食品を調べる（名前でさがす）と成分ランキングは、別のメニュー
     expect(VIEW_FEATURE.ranking).not.toBe(VIEW_FEATURE.foods)
     expect(VIEW_FEATURE.customize).toBe('menu')
     expect(VIEW_PATH.customize).toBe('/customize/')
     expect(VIEW_PATH.ranking).toBe('/ranking/')
-    expect(VIEW_PATH.foods).toBe('/foods/')
+    expect(VIEW_PATH.foods).toBe('/')
+    expect(VIEW_PATH.menu).toBe('/balance/')
+  })
+
+  it('はじめのページが「栄養バランス」だったころのリンク（/#menu=…・/#add=…・/?menu=…）は「栄養バランス」をひらき、アドレス欄を /balance/ に直す', () => {
+    expect(viewFromLocation('/', '#menu=washoku')).toBe('menu')
+    expect(viewFromLocation('/', '#add=nikujaga')).toBe('menu')
+    expect(viewFromLocation('/', '', '?menu=washoku')).toBe('menu')
+    expect(legacyRedirect('/', '#menu=washoku')).toBe('/balance/')
+    expect(legacyRedirect('/', '', '?add=food.01001')).toBe('/balance/')
+    // 食品の窓・くらべる窓をひらく指定は、はじめのページ（食品を調べる）のまま
+    expect(viewFromLocation('/', '#food=04046')).toBe('foods')
+    expect(viewFromLocation('/', '#compare=04046,11089')).toBe('foods')
+    expect(legacyRedirect('/', '#food=04046')).toBeNull()
+    // /balance/ では直さない
+    expect(legacyRedirect('/balance/', '#menu=washoku')).toBeNull()
+  })
+
+  it('以前の「食品を調べる」（/foods/）は、はじめのページへ送る。食品のページ（/foods/natto/）は送らない', () => {
+    expect(movedAppPath('/foods/')).toBe('/')
+    expect(movedAppPath('/foods')).toBe('/')
+    expect(movedAppPath('/foods/natto/')).toBeNull()
+    expect(movedAppPath('/')).toBeNull()
+    expect(movedAppPath('/balance/')).toBeNull()
   })
 
   it('古い # のリンク（/#ranking など）も開け、アドレス欄を新しい URL に直す', () => {
@@ -116,10 +144,10 @@ describe('成分ごとのランキングの URL', () => {
 describe('読みもののページから、アプリを指定つきで開くリンク', () => {
   it('指定は # のうしろに書く（? で書くと、検索エンジンが別のページとして読みに来る）', () => {
     expect(rankingAppPath('iron')).toBe('/ranking/#n=iron')
-    expect(idealMenuAppPath('washoku-1')).toBe('/#menu=washoku-1')
+    expect(idealMenuAppPath('washoku-1')).toBe('/balance/#menu=washoku-1')
     expect(dishAppPath('nikujaga')).toBe('/customize/#dish=nikujaga')
     expect(dishAppPath('nikujaga', 'recipe')).toBe('/customize/#dish=nikujaga&tab=recipe')
-    expect(dishAddPath('nikujaga')).toBe('/#add=nikujaga')
+    expect(dishAddPath('nikujaga')).toBe('/balance/#add=nikujaga')
     for (const path of [rankingAppPath('iron'), idealMenuAppPath('washoku-1'), dishAppPath('nikujaga'), dishAppPath('nikujaga', 'recipe'), dishAddPath('nikujaga')]) expect(path).not.toContain('?')
   })
 
@@ -165,10 +193,12 @@ describe('読みもののページから、アプリを指定つきで開くリ�
 })
 
 describe('食材をくらべる窓の URL', () => {
-  it('/foods/#compare=<食品番号>,… で、その食材を並べた窓をひらく', () => {
+  it('/#compare=<食品番号>,… で、その食材を並べた窓をひらく', () => {
     const url = compareAppPath(['11275', '11076'])
-    expect(url).toBe('/foods/#compare=11275,11076')
+    expect(url).toBe('/#compare=11275,11076')
     const hash = url.slice(url.indexOf('#'))
+    expect(viewFromLocation('/', hash)).toBe('foods')
+    // 以前の /foods/#compare=… も（サーバーが / へ送り、# はブラウザが引きつぐ）
     expect(viewFromLocation('/foods/', hash)).toBe('foods')
     expect(hasAppLinkHash(hash)).toBe(true)
     expect(compareIdsFromParam(appLinkParam('compare', '', hash))).toEqual(['11275', '11076'])
@@ -203,12 +233,12 @@ describe('食品のページの URL', () => {
     expect(foodIdFromPath('/foods/nothing/')).toBeNull()
     expect(foodIdFromPath('/dishes/natto/')).toBeNull()
     expect(viewFromLocation('/foods/natto/')).toBe('foods')
-    expect(viewFromLocation('/foods/nothing/')).toBe('menu')
+    expect(viewFromLocation('/foods/nothing/')).toBe('foods')
   })
 
   it('アプリで食品の栄養素を見る・1日の食事に入れるリンクは、# のうしろに書く。入れるものが料理か食品かを見分けられる', () => {
-    expect(foodAppPath('04046')).toBe('/foods/#food=04046')
-    expect(foodAddPath('04046')).toBe('/#add=food.04046')
+    expect(foodAppPath('04046')).toBe('/#food=04046')
+    expect(foodAddPath('04046')).toBe('/balance/#add=food.04046')
     expect(hasAppLinkHash('#food=04046')).toBe(true)
     expect(hasAppLinkHash('#add=food.04046')).toBe(true)
     expect(addTargetFromParam(appLinkParam('add', '', '#add=food.04046')!)).toEqual({ kind: 'food', id: '04046' })

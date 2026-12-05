@@ -6,7 +6,7 @@
 // - 404.html と sitemap.xml（更新日は、ページの中身が実際に変わった日。scripts/lib/pageLastmod.ts）
 // - SNS などに貼ったときに出る画像（dist/og/…png。読みもののページごと）と、レシピ用の画像（dist/recipe-images/…png。料理ごとに3つの形）
 // 値は public/data の配信用 JSON から計算する（アプリと同じデータ・同じ計算）
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { withGa } from '../src/analytics'
 import { buildSitePages, NOT_FOUND_PAGE, renderDocument, sitemapXml } from '../src/pages/sitePages'
@@ -19,6 +19,10 @@ const DIST = 'dist'
 const { catalog, prices } = loadSiteInputs()
 
 const template = readFileSync(join(DIST, 'index.html'), 'utf8')
+// 本文の書体の CSS（src/fonts.css。アプリは src/fonts.ts で読む）。読みもののページは HTML から読む
+const fontsFiles = readdirSync(join(DIST, 'assets')).filter((f) => /^fonts-[\w-]+\.css$/.test(f))
+if (fontsFiles.length !== 1) throw new Error(`書体の CSS（dist/assets/fonts-….css）が1つではありません：${fontsFiles.join(', ') || 'なし'}`)
+const fontsCss = `/assets/${fontsFiles[0]}`
 // 公開した日・中身が最後に変わった日（data/sitemap-lastmod.json）を、ページに持たせる（レシピのデータに書く）
 const lastmodTable = JSON.parse(readFileSync(LASTMOD_FILE, 'utf8')) as LastmodTable
 const built = buildSitePages({ catalog, prices })
@@ -31,8 +35,8 @@ const write = (path: string, content: string | Uint8Array) => {
 }
 
 // どのページにも、Google アナリティクスを読みこむ1行を入れる（測定 ID があるときだけ。src/analytics.ts）
-for (const page of pages) write(join(DIST, page.path, 'index.html'), withGa(renderDocument(template, page)))
-write(join(DIST, '404.html'), withGa(renderDocument(template, NOT_FOUND_PAGE())))
+for (const page of pages) write(join(DIST, page.path, 'index.html'), withGa(renderDocument(template, page, fontsCss)))
+write(join(DIST, '404.html'), withGa(renderDocument(template, NOT_FOUND_PAGE(), fontsCss)))
 
 // サイトマップの更新日は、ページの中身が実際に変わった日（data/sitemap-lastmod.json）。ビルドした日は使わない。
 // 表が古いページ（テストで止まるので、ふつうは出ない）だけ、今日の日付にする

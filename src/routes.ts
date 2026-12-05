@@ -10,16 +10,21 @@ export const SITE_NAME = 'モグシル'
 export const SITE_NAME_KANA = 'もぐしる'
 export const SITE_ALT_NAMES = [SITE_NAME_KANA, 'もぐシル', 'mogushiru']
 
-// customize は「料理をアレンジ」
+// foods は「食品を調べる」（はじめのページ）、menu は「栄養バランス」（献立・栄養計算）、customize は「料理をアレンジ」
 export type View = 'menu' | 'foods' | 'ranking' | 'customize'
 
-export const VIEW_PATH: Record<View, string> = { menu: '/', foods: '/foods/', ranking: '/ranking/', customize: '/customize/' }
+// はじめのページ（/）は、食品の名前でさがして栄養素を見る画面（2026-12 から。それまでは「栄養バランス」がはじめのページで、
+// 「食品を調べる」は /foods/ だった。/foods/ は worker/index.ts が / へ送る）
+export const VIEW_PATH: Record<View, string> = { foods: '/', menu: '/balance/', ranking: '/ranking/', customize: '/customize/' }
+
+// 以前の「食品を調べる」の URL。いまは、定番の食品のページ（/foods/natto/ など）の上の階
+export const FOODS_PAGES_PATH = '/foods/'
 
 // 「このサイトについて」（運営者・数値の確かめ方・注意・プライバシー・出典・お問い合わせ）。フッターから入る。
 // プログラムを動かさなくても本文が読めるよう、アプリの画面ではなく読みもののページにしてある（src/pages/aboutPage.tsx）
 export const ABOUT_PATH = '/about/'
 
-// 上のメニューは3つ：栄養バランス（menu）・食品を調べる（foods）・成分ランキング（ranking）。
+// 上のメニューは3つ：食品を調べる（foods）・栄養バランス（menu）・成分ランキング（ranking）。
 // 「料理をアレンジ」（customize）は、栄養バランスの中の画面にした（上のメニューには出さず、1日の食事・最初の画面から入る。
 // URL は /customize/ のまま）。その画面を見ているあいだ、上のメニューは「栄養バランス」を選んだ形にする
 export type Feature = 'menu' | 'foods' | 'ranking'
@@ -28,18 +33,18 @@ export const VIEW_FEATURE: Record<View, Feature> = { menu: 'menu', customize: 'm
 
 // 画面ごとのタイトルと説明（ブラウザのタブ・検索結果・SNS に貼ったときの表示）
 export const VIEW_META: Record<View, { title: string; description: string; heading: string }> = {
-  // はじめのページ：検索でさがされる言葉（栄養計算・栄養バランス）を先に書く。Google は最初の「｜」より後ろを落とすことがあるので、
-  // 要点は最初の区切りに入れる。名前の読み（もぐしる）は、説明文と検索エンジン向けのデータ（alternateName）で伝える
+  // はじめのページ：食品の名前でさがして栄養素を見る。検索でさがされる言葉（食品・栄養素・カロリー）を先に書く。
+  // Google は最初の「｜」より後ろを落とすことがあるので、要点は最初の区切りに入れる。名前の読み（もぐしる）は、説明文と検索エンジン向けのデータ（alternateName）で伝える
+  foods: {
+    title: `食品の栄養素を検索｜カロリー・たんぱく質・ビタミンがすぐわかる｜${SITE_NAME}`,
+    heading: '食品の名前を入れるだけで、栄養素がすぐわかる',
+    description: `${SITE_NAME}（${SITE_NAME_KANA}）は、食品の名前を入れるだけで、カロリーとたんぱく質・脂質・炭水化物、ビタミン・ミネラルなど26の成分がすぐわかる、無料の栄養素検索サイトです。食材・料理・コンビニやメーカーの市販品を、ひらがな・カタカナ・漢字でさがせます。登録不要。`,
+  },
+  // 栄養バランス（/balance/）：検索でさがされる言葉（栄養計算・栄養バランス）を先に書く
   menu: {
     title: `栄養計算・栄養バランスチェック（無料）｜料理を選ぶだけ｜${SITE_NAME}`,
     heading: '料理を選ぶだけで、1日の栄養バランスがわかる',
     description: `${SITE_NAME}（${SITE_NAME_KANA}）は、料理を選ぶだけで1日のカロリーとPFCバランス、ビタミン・ミネラルの過不足を計算できる、無料の栄養計算・栄養バランスチェックのサイトです。登録不要。コンビニの商品や市販品も選べます。`,
-  },
-  foods: {
-    title: '食品の栄養素を名前で調べる｜食材・料理・市販品のカロリーと栄養｜モグシル',
-    heading: '食品の栄養素を名前で調べる',
-    description:
-      '食品の名前を入れると、食材・料理・コンビニやメーカーの市販品のカロリーと、たんぱく質・脂質・炭水化物、ビタミン・ミネラルなど26の成分がすぐ見られます。1日の目安に対する割合つき。野菜・肉・魚などの種類からもさがせます。登録不要・無料です。',
   },
   // ランキングを並べ替える道具の画面。検索には載せない（NOINDEX_VIEWS）。検索の受け皿は、読みものの一覧 /nutrients/（食品成分ランキング）
   ranking: {
@@ -62,20 +67,29 @@ const LEGACY_HASH: Record<string, View> = { '#ranking': 'ranking', '#customize':
 // 古い /#about は、読みもののページ（/about/）へ送る（アプリの画面ではないので、ページごと移る）
 const LEGACY_ABOUT_HASH = '#about'
 
-// いまの URL から画面を決める。古い # のリンク（/#ranking など）も開けるようにする
-export function viewFromLocation(pathname: string, hash = ''): View {
+// 「栄養バランス」をひらく指定（献立の例を呼び出す menu・1日の食事に入れる add）。はじめのページが「栄養バランス」だったころのリンク
+// （/#menu=…・/#add=…。以前の ? も）で来たら、「栄養バランス」（/balance/）を出す
+const BALANCE_LINK_NAMES = ['menu', 'add']
+const hasBalanceLink = (search: string, hash: string): boolean => BALANCE_LINK_NAMES.some((name) => appLinkParam(name, search, hash) !== null)
+
+// いまの URL から画面を決める。古い # のリンク（/#ranking など）・はじめのページが「栄養バランス」だったころのリンク（/#menu=…）も開けるようにする
+export function viewFromLocation(pathname: string, hash = '', search = ''): View {
   const path = pathname.endsWith('/') ? pathname : `${pathname}/`
-  const found = (Object.keys(VIEW_PATH) as View[]).find((v) => v !== 'menu' && VIEW_PATH[v] === path)
+  if (path === VIEW_PATH.foods) return LEGACY_HASH[hash] ?? (hasBalanceLink(search, hash) ? 'menu' : 'foods')
+  const found = (Object.keys(VIEW_PATH) as View[]).find((v) => VIEW_PATH[v] === path)
   if (found) return found
-  // 食品のページの URL（/foods/natto/）は、アプリの中では、その食品の栄養素の窓をひらいているあいだのアドレス。画面は「食品を調べる」
-  if (foodIdFromPath(path)) return 'foods'
-  return LEGACY_HASH[hash] ?? 'menu'
+  // 以前の「食品を調べる」の URL と、食品のページの URL（/foods/natto/。アプリの中では、その食品の栄養素の窓をひらいているあいだのアドレス）は「食品を調べる」
+  if (path === FOODS_PAGES_PATH || foodIdFromPath(path)) return 'foods'
+  return 'foods'
 }
 
-// 古い # のリンクで来たときに、アドレス欄を新しい URL に直す（直す必要がなければ null）
-export function legacyRedirect(pathname: string, hash: string): string | null {
-  const view = LEGACY_HASH[hash]
-  return view && (pathname === '/' || pathname === '') ? VIEW_PATH[view] : null
+// 古いリンクで来たときに、アドレス欄を新しい URL に直す（直す必要がなければ null）。
+// 古い # のリンク（/#ranking）と、「栄養バランス」をひらく指定のついたはじめのページ（/#menu=… → /balance/）。
+// 指定は、アプリが開いたときに読んで消す（App.tsx）ので、直した URL には付けない
+export function legacyRedirect(pathname: string, hash: string, search = ''): string | null {
+  if (pathname !== '/' && pathname !== '') return null
+  const view = LEGACY_HASH[hash] ?? (hasBalanceLink(search, hash) ? 'menu' : null)
+  return view ? VIEW_PATH[view] : null
 }
 
 // 古い # のリンクのうち、ページごと移るもの（/#about → /about/）。移る先のパスを返す（なければ null）
@@ -165,13 +179,13 @@ export const FOOD_PAGE_IDS: readonly string[] = FOOD_PAGES.map(([id]) => id)
 export const FOOD_SLUG: Readonly<Record<string, string>> = Object.fromEntries(FOOD_PAGES)
 
 // 食品のページの URL（ページのない食品は null）
-export const foodPagePath = (foodId: string): string | null => (FOOD_SLUG[foodId] ? `${VIEW_PATH.foods}${FOOD_SLUG[foodId]}/` : null)
+export const foodPagePath = (foodId: string): string | null => (FOOD_SLUG[foodId] ? `${FOODS_PAGES_PATH}${FOOD_SLUG[foodId]}/` : null)
 
 // 食品のページの URL から、食品番号を読む（食品のページでなければ null）
 export function foodIdFromPath(pathname: string): string | null {
   const path = pathname.endsWith('/') ? pathname : `${pathname}/`
-  if (!path.startsWith(VIEW_PATH.foods)) return null
-  const slug = path.slice(VIEW_PATH.foods.length, -1)
+  if (!path.startsWith(FOODS_PAGES_PATH)) return null
+  const slug = path.slice(FOODS_PAGES_PATH.length, -1)
   return FOOD_PAGES.find(([, s]) => s === slug)?.[0] ?? null
 }
 
@@ -228,6 +242,13 @@ export function legacyQueryRedirect(pathname: string, search: string): LegacyQue
   return null
 }
 
+// 移ったアプリの画面（以前の「食品を調べる」の /foods/ は、はじめのページ / になった。2026-12 の見直し）。
+// 移った先のパスを返す（なければ null）。Cloudflare の小さなプログラム（worker/index.ts）が 301 で送る。# の指定（/foods/#food=…）は、ブラウザが送り先に引きつぐ
+export function movedAppPath(pathname: string): string | null {
+  const path = pathname.endsWith('/') ? pathname : `${pathname}/`
+  return path === FOODS_PAGES_PATH ? VIEW_PATH.foods : null
+}
+
 // アプリのランキングを、成分を選んだ状態でひらく URL（/ranking/#n=iron）
 export const rankingAppPath = (key: NutrientKey): string => {
   const slug = NUTRIENT_SLUG[key]
@@ -274,7 +295,7 @@ export const MENU_PAGES: MenuPage[] = [
 
 export const menuPagePath = (page: MenuPage): string => `${MENUS_INDEX_PATH}${page.slug}/`
 
-// アプリで献立の例を呼び出した状態でひらく URL（/#menu=<献立のid>）
+// アプリで献立の例を呼び出した状態でひらく URL（/balance/#menu=<献立のid>）
 export const idealMenuAppPath = (id: string): string => appLink(VIEW_PATH.menu, 'menu', id)
 
 // ---- 料理の作り方（/dishes/<料理id>/） ----
@@ -304,20 +325,20 @@ export type DishTab = 'edit' | 'recipe'
 export const dishAppPath = (id: string, tab?: 'recipe'): string => `${appLink(VIEW_PATH.customize, 'dish', id)}${tab ? `&tab=${tab}` : ''}`
 export const dishTabFromParam = (value: string | null | undefined): DishTab => (value === 'recipe' ? 'recipe' : 'edit')
 
-// アプリで、その料理を1日の食事に入れる URL（/#add=<料理id>）。どの食事に入れるかは、開いてから選ぶ
+// アプリで、その料理を1日の食事に入れる URL（/balance/#add=<料理id>）。どの食事に入れるかは、開いてから選ぶ
 export const dishAddPath = (id: string): string => appLink(VIEW_PATH.menu, 'add', id)
 
-// 食品（食材）を1日の食事に入れる URL（/#add=food.<食品番号>）。量は、その食品の1回の量。料理の id には「.」が入らないので、見分けられる
+// 食品（食材）を1日の食事に入れる URL（/balance/#add=food.<食品番号>）。量は、その食品の1回の量。料理の id には「.」が入らないので、見分けられる
 const ADD_FOOD_PREFIX = 'food.'
 export const foodAddPath = (foodId: string): string => appLink(VIEW_PATH.menu, 'add', `${ADD_FOOD_PREFIX}${foodId}`)
 // /#add= の値から、入れるもの（料理か食品か）を読む
 export const addTargetFromParam = (value: string): { kind: 'dish' | 'food'; id: string } =>
   value.startsWith(ADD_FOOD_PREFIX) ? { kind: 'food', id: value.slice(ADD_FOOD_PREFIX.length) } : { kind: 'dish', id: value }
 
-// アプリで、その食品の栄養素の窓を出す URL（/foods/#food=<食品番号>）。量を変えて計算したり、そのまま1日の食事に足したりできる
+// アプリで、その食品の栄養素の窓を出す URL（/#food=<食品番号>）。量を変えて計算したり、そのまま1日の食事に足したりできる
 export const foodAppPath = (foodId: string): string => appLink(VIEW_PATH.foods, 'food', foodId)
 
-// アプリで、食材を並べてくらべる窓を出す URL（/foods/#compare=<食品番号>,<食品番号>…）。窓をひらいているあいだのアドレスにもする（貼ると、同じ食材をくらべた窓がひらく）。
+// アプリで、食材を並べてくらべる窓を出す URL（/#compare=<食品番号>,<食品番号>…）。窓をひらいているあいだのアドレスにもする（貼ると、同じ食材をくらべた窓がひらく）。
 // 区切りの「,」は、そのまま書く（%2C にしない。読みやすさのため）
 const COMPARE_PARAM = 'compare'
 const FOOD_ID = /^\d{5}$/
