@@ -1,0 +1,6 @@
+/* 本文の書体（Zen Maru Gothic）。このサイトから配信する（外部の Google Fonts に接続しない）。文字の範囲ごとに分かれていて、使う字のファイルだけが読まれる。
+   見た目の CSS（index.css）とは別のファイルにして、最初の表示を待たせない（書体の決まりだけで 280KB ほどある）：
+   - アプリの画面は、検索に使う食材のデータを読み終えてから読む（src/fonts.ts）
+   - 読みもののページは、HTML から読む（scripts/prerender.tsx） */
+@import '@fontsource/zen-maru-gothic/500.css';
+@import '@fontsource/zen-maru-gothic/700.css';

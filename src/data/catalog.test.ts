@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
-import type { Product } from '../domain/types'
-import { catalogState, fetchWithRetry, STORES_DATA_NAME, withMyData } from './catalog'
+import type { Dish, Food, Product } from '../domain/types'
+import { catalogState, earlyCatalog, fetchWithRetry, mainFromParts, STORES_DATA_NAME, withMyData } from './catalog'
 import { mergeProducts, withNullNutrients } from './products'
 
 describe('お気に入りを足したカタログ', () => {
@@ -96,5 +96,35 @@ describe('読み込みに失敗したら、もう1回だけ試す', () => {
     const read = vi.fn<() => Promise<string | null>>().mockResolvedValueOnce(null).mockRejectedValueOnce(new Error('offline'))
     expect(await fetchWithRetry(read, 2, 0)).toBeNull()
     expect(read).toHaveBeenCalledTimes(2)
+  })
+})
+
+describe('料理・市販品・食材を1つずつ読み終えたとき', () => {
+  const food = { id: '01088', displayName: 'ごはん' } as Food
+  const dish = { id: 'natto', name: '納豆' } as Dish
+  const other = { jan: '490', name: 'ほかの市販品', basis: '100g' } as Product
+
+  it('食材を読み終えたら、料理・市販品を待たずに、読み終えた分だけでさがせる', () => {
+    expect(earlyCatalog({ foods: undefined, dishes: [dish], products: undefined })).toBeNull()
+    const early = earlyCatalog({ foods: [food], dishes: undefined, products: undefined })
+    expect(early && [...early.foods.keys()]).toEqual(['01088'])
+    expect(early?.dishes.size).toBe(0)
+    expect(early?.products.size).toBe(0)
+    const more = earlyCatalog({ foods: [food], dishes: [dish], products: { products: [other] } })
+    expect(more && [...more.dishes.keys()]).toEqual(['natto'])
+    expect(more && [...more.products.keys()]).toEqual(['490'])
+  })
+
+  it('食材を読み込めなかったときは、先には出さない（3つそろってから、読み込めなかったものとして出す）', () => {
+    expect(earlyCatalog({ foods: null, dishes: [dish], products: undefined })).toBeNull()
+  })
+
+  it('3つとも読み終えるまでは、まとめない。読み込めなかったものは名前を failed に入れる', () => {
+    expect(mainFromParts({ foods: [food], dishes: [dish], products: undefined })).toBeNull()
+    const main = mainFromParts({ foods: [food], dishes: null, products: { products: [other], categories: { snack: 'お菓子' } } })
+    expect(main?.failed).toEqual(['料理'])
+    expect(main?.productCategories).toEqual({ snack: 'お菓子' })
+    expect(main && [...main.catalog.products.keys()]).toEqual(['490'])
+    expect(mainFromParts({ foods: null, dishes: null, products: null })?.failed).toEqual(['料理', '市販品', '食材'])
   })
 })
