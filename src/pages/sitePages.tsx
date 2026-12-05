@@ -39,9 +39,10 @@ import {
   relatedDishes,
   type RecipeImage,
 } from './dishPages'
+import { FOODS_DATA_PATH } from '../data/dataPaths'
 import { OPERATOR_NAME, OPERATOR_URL } from '../site'
 import { ABOUT_DESCRIPTION, ABOUT_HEADING, ABOUT_OG, AboutPage, ABOUT_TITLE } from './aboutPage'
-import { foodOgCard, FoodPage, foodPageDescription, foodPagesFor, foodPageTitle, FOODS_CRUMB } from './foodPages'
+import { foodOgCard, FoodPage, foodPageCrumbs, foodPageDescription, foodPagesFor, foodPageTitle } from './foodPages'
 import { menuGenreDescription, menuGenreOgCard, menuGenreTitle, MenuGenrePage, MenusIndexPage, menusFor, menusIndexOgCard, menusIndexTitle, planMenus } from './menuPages'
 import { NUTRIENT_COPY } from './nutrientCopy'
 import {
@@ -56,7 +57,7 @@ import {
 } from './nutrientPages'
 import type { OgCard } from './ogCard'
 import { RAKUTEN_SHOP_SCRIPT } from './rakuten'
-import { AppFallback, NotFoundPage, type Crumb } from './StaticLayout'
+import { AppFallback, NotFoundPage, type Crumb, type FallbackSearch } from './StaticLayout'
 
 // ビルドのあと（scripts/prerender.tsx）に書き出すページの一覧と、その HTML の作り方。
 // app: アプリの画面（プログラムを読んで動く。最初の HTML にはその画面の説明だけを入れておく）
@@ -81,6 +82,8 @@ export type SitePage = {
   images?: RecipeImage[]
   // このページだけが読む小さなプログラム（public に置いたファイルのパス）。読みもののページはふつう何も読まない
   script?: string
+  // 最初から読みはじめるデータ（アプリの画面。public に置いたファイルのパス）。プログラムが動きだすのを待たずに、HTML を読んだところで取りにいく
+  preload?: string[]
   // 公開した日と、中身が最後に変わった日（data/sitemap-lastmod.json から。scripts/prerender.tsx が入れる）。
   // 読みもののページの「最終更新」と、レシピのデータに書く
   dates?: PageDates
@@ -99,7 +102,7 @@ const WEBSITE_JSON_LD = {
   alternateName: SITE_ALT_NAMES,
   url: `${SITE_URL}/`,
   inLanguage: 'ja',
-  description: VIEW_META.menu.description,
+  description: VIEW_META.foods.description,
   publisher: { '@type': 'Organization', name: OPERATOR_NAME, url: OPERATOR_URL },
 }
 
@@ -118,8 +121,24 @@ const OG_NUTRIENTS: NutrientKey[] = ['protein', 'fiber', 'iron', 'calcium', 'vit
 // アプリの画面の最初の HTML に入れておく、読みもののページへのリンク（呼び名は routes.ts の READING_LINKS で決める）
 const APP_LINKS = READING_LINKS.map(({ name, path }) => ({ name, path }))
 
-// はじめのページには、よくさがされるページへの直リンクも入れる（最初の画面の「人気のページ」と同じ。StartChoice.tsx）
+// 「栄養バランス」とはじめのページには、よくさがされるページへの直リンクも入れる（最初の画面の「人気のページ」と同じ。StartChoice.tsx）
 const TOP_LINKS = [...POPULAR_LINKS.map(({ name, path }) => ({ name, path })), ...APP_LINKS]
+
+// はじめのページ（食品の検索）を SNS などに貼ったときの画像。サイト共通の og-image.png（料理を選ぶだけで…）は「栄養バランス」に合う絵なので、別に作る
+const TOP_OG: { card: OgCard; alt: string } = {
+  card: {
+    title: '食品の栄養素を検索',
+    sub: '食品の名前を入れるだけで、カロリーと栄養素がすぐわかる',
+    chips: ['カロリー', 'たんぱく質', '脂質', '炭水化物', '食物繊維', '鉄', 'カルシウム', 'ビタミンC'],
+    icons: ['10', '11', '04', '06', '13', '07'].map((group) => `/illustrations/food-group/${group}.svg`),
+  },
+  alt: `${SITE_NAME}。食品の名前を入れるだけで、カロリーとたんぱく質・脂質・炭水化物、ビタミン・ミネラルがすぐわかる`,
+}
+
+// アプリが動きだす前から欄が見えて打てるようにする画面（食品をさがす画面）。字はアプリの欄と同じ（FoodLookup.tsx）
+const FALLBACK_SEARCH: Partial<Record<View, FallbackSearch>> = {
+  foods: { placeholder: '食品名でさがす（例：納豆）', label: '食品・料理・市販品の名前でさがして、栄養素を見る' },
+}
 
 function appPage(view: View, links = APP_LINKS): SitePage {
   const meta = VIEW_META[view]
@@ -128,7 +147,7 @@ function appPage(view: View, links = APP_LINKS): SitePage {
     title: meta.title,
     description: meta.description,
     kind: 'app',
-    body: html(<AppFallback heading={meta.heading} description={meta.description} links={links} />),
+    body: html(<AppFallback view={view} heading={meta.heading} description={meta.description} links={links} search={FALLBACK_SEARCH[view]} />),
     ...(NOINDEX_VIEWS.includes(view) ? { noindex: true } : {}),
   }
 }
@@ -146,15 +165,17 @@ export function buildSitePages({ catalog, prices }: { catalog: Catalog; prices: 
   const foodLinks = foods.map((d) => ({ name: `${d.food.displayName}のカロリー・栄養`, path: d.path }))
 
   const pages: SitePage[] = [
-    { ...appPage('menu', TOP_LINKS), jsonLd: [WEBSITE_JSON_LD] },
-    appPage('foods', [...foodLinks, ...APP_LINKS]),
+    // はじめのページ（/）は食品の検索（2026-12 の見直し）。栄養バランスは /balance/
+    // 検索に最初に使う食材のデータは、プログラムを待たずに読みはじめる（遅い回線で、結果が出るまでを短くする。src/data/catalog.ts）
+    { ...appPage('foods', [...foodLinks, ...TOP_LINKS]), jsonLd: [WEBSITE_JSON_LD], og: og('top', TOP_OG), preload: [FOODS_DATA_PATH] },
+    appPage('menu', TOP_LINKS),
     ...foods.map((d) => ({
       path: d.path,
       title: foodPageTitle(d),
       description: foodPageDescription(d),
       kind: 'static' as const,
       body: html(<FoodPage data={d} others={foods.filter((o) => o !== d)} />),
-      crumbs: [{ name: SITE_NAME, path: '/' }, { name: FOODS_CRUMB, path: VIEW_PATH.foods }, { name: d.food.displayName }],
+      crumbs: foodPageCrumbs(d.food.displayName),
       og: og(`foods-${FOOD_SLUG[d.food.id]}`, foodOgCard(d)),
       script: BACK_RELOAD_SCRIPT,
     })),
@@ -261,7 +282,9 @@ function replaceOnce(src: string, pattern: RegExp, to: string): string {
   return src.replace(pattern, () => to)
 }
 
-export function renderDocument(template: string, page: SitePage): string {
+// fontsCss：本文の書体の CSS（src/fonts.css をビルドしたもの。/assets/fonts-….css）。読みもののページは HTML から読み、
+// アプリの画面は、検索に使うデータを読み終えてからプログラムが読む（src/fonts.ts）
+export function renderDocument(template: string, page: SitePage, fontsCss?: string): string {
   const url = `${SITE_URL}${page.path}`
   let out = template
   out = replaceOnce(out, /<title>[^<]*<\/title>/, `<title>${escapeHtml(page.title)}</title>`)
@@ -300,7 +323,14 @@ export function renderDocument(template: string, page: SitePage): string {
   for (const data of jsonLd) {
     out = replaceOnce(out, /<\/head>/, `  <script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>\n  </head>`)
   }
-  if (page.kind === 'app') return replaceOnce(out, /<div id="root"><\/div>/, `<div id="root">${page.body}</div>`)
+  if (page.kind === 'app') {
+    // fetch() で読むファイルなので as="fetch" と crossorigin（付けないと、同じファイルをもう一度取りにいく）
+    for (const path of page.preload ?? []) out = replaceOnce(out, /<\/head>/, `  <link rel="preload" href="${path}" as="fetch" crossorigin />\n  </head>`)
+    return replaceOnce(out, /<div id="root"><\/div>/, `<div id="root">${page.body}</div>`)
+  }
+  // 本文の書体の CSS は、見た目の CSS のすぐあとに
+  const css = /<link rel="stylesheet"[^>]*>/.exec(out)?.[0]
+  if (fontsCss && css) out = replaceOnce(out, /<link rel="stylesheet"[^>]*>/, `${css}\n    <link rel="stylesheet" crossorigin href="${fontsCss}">`)
   const body = withUpdatedDate(page.body, page.dates?.modified)
   // 読みもののページはアプリのプログラムを読まない（見た目の CSS と書体だけ使う）
   out = out.replace(/\s*<script type="module"[^>]*><\/script>/g, '').replace(/\s*<link rel="modulepreload"[^>]*>/g, '')

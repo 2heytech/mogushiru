@@ -27,7 +27,7 @@ export const ABOUT_DESCRIPTION = `${SITE_NAME}の運営者、数値の確かめ�
 export const ABOUT_OG: { card: OgCard; alt: string } = {
   card: {
     title: ABOUT_HEADING,
-    sub: '料理を選ぶだけで、1日の栄養バランスが分かる無料のサイト',
+    sub: '食品の名前を入れるだけで、栄養素がすぐわかる無料のサイト',
     chips: ['運営者', '数値の確かめ方', '出典とライセンス', 'プライバシー', 'お問い合わせ'],
   },
   alt: `${SITE_NAME}について。運営者、数値の確かめ方、出典とライセンス、プライバシー、お問い合わせ`,
@@ -195,10 +195,11 @@ export function AboutPage({ ads = ADS, products = PRODUCTS, analytics = ANALYTIC
 
         <Section id="about-what" title={titleOf('about-what')}>
           <p>
-            {SITE_NAME}（読み：{SITE_NAME_KANA}）は、料理を選ぶだけで、1日のカロリーと栄養バランスが分かる無料のサイトです。登録はいりません。
+            {SITE_NAME}（読み：{SITE_NAME_KANA}）は、食品の名前を入れるだけで、カロリーと栄養素がすぐわかる無料のサイトです。登録はいりません。
+            食材・料理・コンビニやメーカーの市販品を、ひらがな・カタカナ・漢字のどれでもさがせます。
           </p>
           <p>
-            食べたものを朝・昼・晩に入れると、カロリー、たんぱく質・脂質・炭水化物のバランス、ビタミン・ミネラルの過不足を、年齢や性別に合わせた1日の目安とくらべて見られます。
+            「栄養バランス」では、食べたものを朝・昼・晩に入れると、カロリー、たんぱく質・脂質・炭水化物のバランス、ビタミン・ミネラルの過不足を、年齢や性別に合わせた1日の目安とくらべて見られます。
           </p>
         </Section>
 

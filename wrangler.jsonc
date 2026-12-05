@@ -11,7 +11,7 @@
     // worker/index.ts から静的なファイルを返すための口
     "binding": "ASSETS",
     // ここに書いたパスだけ、静的なファイルより先に worker/index.ts を動かす（最後の / のない形も）。ほかのページは、これまでどおりファイルをそのまま返す
-    "run_worker_first": ["/ranking/", "/ranking", "/customize/", "/customize"],
+    "run_worker_first": ["/ranking/", "/ranking", "/customize/", "/customize", "/foods/", "/foods"],
     // 画面ごとのページ（/ranking/ など）と読みもののページはビルドで HTML を書き出しているので、
     // 知らないパスには 404.html を「見つからない」（404）として返す（アプリの画面を返すと、検索エンジンが中身のないページとして数えてしまう）
     "not_found_handling": "404-page"
