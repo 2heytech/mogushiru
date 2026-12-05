@@ -259,6 +259,8 @@ describe('答え合わせ：出しかた', () => {
     }
     // 「まっく」を、あいまい検索で まくわうり にしない
     expect(searchLookup(index, 'まっく').sections.find((s) => s.kind === 'food')).toBeUndefined()
+    // 店の名前だけなら、名前の途中に入っているだけの料理（「モス」で ハモすき）は出さない
+    expect(searchLookup(index, 'モス').sections.map((s) => s.kind)).toEqual(['product'])
   })
 
   it('外食チェーンのメニューは、店の呼び名と品名でさがせる', () => {
