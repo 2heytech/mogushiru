@@ -1,3 +1,5 @@
+import { editDistanceWithin, looseKey, typoAllowance } from './fuzzy'
+
 // 漢字とかなで書き方がゆれる食べものの言葉を、ひらがなにそろえる読み（「鶏胸肉」「とりむね肉」「鶏むね肉」を同じ言葉として読む）。
 // さがす言葉と、名前・よみの両方を同じ決まりで直すので、読みが辞書のとおりでなくてもよい（牛乳・牛丼の「牛」は「ぎゅう」にそろえる、など）。
 // 入れるのは、ふだん漢字でもかなでも書く言葉だけ。読みがほかの食べものと重なるもの（酒と鮭、桃ともも肉、柿と牡蠣）は入れない。
@@ -91,6 +93,7 @@ const READINGS: Record<string, string> = {
   寿司: 'すし',
   鮨: 'すし',
   // 料理のことば
+  身: 'み',
   唐揚げ: 'からあげ',
   から揚げ: 'からあげ',
   天ぷら: 'てんぷら',
@@ -100,6 +103,48 @@ const READINGS: Record<string, string> = {
   竹輪: 'ちくわ',
   蒲鉾: 'かまぼこ',
   茶: 'ちゃ',
+  // 市販品・料理の名前によく出る言葉（2026-12。ひらがなで「からあげべんとう」「やきにく」と入れても、から揚弁当・焼肉丼が見つかるように）
+  弁当: 'べんとう',
+  焼酎: 'しょうちゅう',
+  焼売: 'しゅうまい',
+  焼き: 'やき',
+  焼: 'やき',
+  唐揚: 'からあげ',
+  揚げ: 'あげ',
+  炒め: 'いため',
+  炒飯: 'ちゃーはん',
+  餃子: 'ぎょうざ',
+  麻婆: 'まーぼー',
+  酢豚: 'すぶた',
+  明太子: 'めんたいこ',
+  明太: 'めんたい',
+  親子: 'おやこ',
+  天丼: 'てんどん',
+  手巻き: 'てまき',
+  手巻: 'てまき',
+  野菜: 'やさい',
+  中華: 'ちゅうか',
+  和風: 'わふう',
+  海鮮: 'かいせん',
+  鍋: 'なべ',
+  塩: 'しお',
+  梅干し: 'うめぼし',
+  梅干: 'うめぼし',
+  梅: 'うめ',
+  抹茶: 'まっちゃ',
+  緑茶: 'りょくちゃ',
+  紅茶: 'こうちゃ',
+  烏龍茶: 'うーろんちゃ',
+  珈琲: 'こーひー',
+  砂糖: 'さとう',
+  黒糖: 'こくとう',
+  蜂蜜: 'はちみつ',
+  食パン: 'しょくぱん',
+  煎餅: 'せんべい',
+  饅頭: 'まんじゅう',
+  団子: 'だんご',
+  大福: 'だいふく',
+  羊羹: 'ようかん',
 }
 const READING_WORDS = new RegExp(
   Object.keys(READINGS)
@@ -188,6 +233,20 @@ function readingWords(field: string): string[] | null {
     words = folded.some((w, i) => w !== plain[i]) ? folded : null
     if (READING_WORDS_OF.size >= WORDS_LIMIT) READING_WORDS_OF.clear()
     READING_WORDS_OF.set(field, words)
+  }
+  return words
+}
+
+// ゆるい読み（fuzzy.ts の looseKey）にした語。ふつうの検索で見つからないときにだけ使う（「食品を調べる」）
+const LOOSE_WORDS = new Map<string, string[]>()
+
+function looseWords(field: string): string[] {
+  let words = LOOSE_WORDS.get(field)
+  if (!words) {
+    // ふつうの検索で正規化した語（覚えてあるもの）から作る
+    words = (readingWords(field) ?? normalizedWords(field)).map(looseKey).filter(Boolean)
+    if (LOOSE_WORDS.size >= WORDS_LIMIT) LOOSE_WORDS.clear()
+    LOOSE_WORDS.set(field, words)
   }
   return words
 }
@@ -282,6 +341,55 @@ export function matcher(query: string): (...fields: (string | undefined)[]) => b
 export function ranker(query: string): (...fields: (string | undefined)[]) => number | null {
   const q = toQuery(query)
   return q ? (...fields) => rankOf(q, fields) : () => 0
+}
+
+// ゆるい読みでくらべる（小さい字・のばす音・記号のちがいを気にしない。「ほーれんそー」で ほうれんそう、「しようゆ」で しょうゆ）。
+// 度合いは matchRank と同じ（0: 語と同じ / 1: 語の先頭 / 2: 語の途中）。splitRanker と同じ形で返す（reading は使わない）
+export function looseRanker(query: string): ReturnType<typeof splitRanker> {
+  const q = looseKey(normalizeReading(query))
+  const none = () => null
+  // 1字になってしまう言葉（「あああ」）は、なんにでも入っているので、くらべない
+  if ([...q].length < 2) return { plain: none, reading: none }
+  return {
+    plain: (...fields) => {
+      let best: number | null = null
+      for (const field of fields) {
+        if (!field) continue
+        for (const w of looseWords(field)) {
+          const rank = wordRank(q, w)
+          if (rank !== null && (best === null || rank < best)) best = rank
+          if (best === 0) return 0
+        }
+      }
+      return best
+    },
+    reading: none,
+  }
+}
+
+// 打ちまちがいを許してくらべる（ゆるい読みで、1〜2字のぬけ・よけい・入れかわり。「ぶろっくりー」で ブロッコリー）。
+// 語ぜんたいとほぼ同じなら 1、語の途中にほぼ入っていれば 2（wholeOnly のときは、語ぜんたいだけ）。短い言葉は許さない（いつも一致しない）
+export function typoRanker(query: string, wholeOnly = false): ReturnType<typeof splitRanker> {
+  const q = looseKey(normalizeReading(query))
+  const max = typoAllowance([...q].length)
+  const first = [...q][0]
+  const none = () => null
+  if (max === 0) return { plain: none, reading: none }
+  return {
+    plain: (...fields) => {
+      let best: number | null = null
+      for (const field of fields) {
+        if (!field) continue
+        for (const w of looseWords(field)) {
+          // 語ぜんたいとくらべるときは、1字目は同じものだけ（打ちまちがいは1字目より後ろに多い。「はんばく」で「えんばく」を出さない）
+          if (w.startsWith(first) && editDistanceWithin(q, w, max, true) <= max) return 1
+          if (!wholeOnly && best === null && editDistanceWithin(q, w, max) <= max) best = 2
+        }
+      }
+      return best
+    },
+    reading: none,
+  }
 }
 
 // 書いたままの字でくらべる度合いと、ひらがなにそろえてくらべる度合いを、別べつに調べる（「食品を調べる」の検索。lookupQuery.ts）。

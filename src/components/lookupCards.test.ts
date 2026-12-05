@@ -394,3 +394,52 @@ describe('食材を、漢字・ひらがな・カタカナでさがす', () => {
     })
   })
 })
+
+describe('あいまい検索（2026-12）', () => {
+  const store = () =>
+    catalog({
+      products: new Map(
+        [
+          product('seven-1', 'ななチキ', { brand: 'セブン-イレブン', source: { name: 'セブン-イレブン', url: 'https://example.com/s', fetchedAt: '2026-11-01' } }),
+          product('4900000000002', 'サラダチキン プレーン'),
+        ].map((p) => [p.jan, p]),
+      ),
+    })
+
+  it('のばし棒・小さい字のちがいを気にしない', () => {
+    expect(names('かれえらいす', 'dish')).toEqual(['カレーライス'])
+    expect(names('にくじやが', 'dish')).toEqual(['肉じゃが'])
+    expect(names('ビイル', 'dish')).toEqual(['ビール'])
+    expect(result('かれえらいす').near).toBeUndefined()
+  })
+
+  it('ローマ字で入れても見つかる', () => {
+    expect(names('nikujaga', 'dish')).toEqual(['肉じゃが'])
+    expect(names('misoshiru', 'dish')).toEqual(['みそ汁'])
+  })
+
+  it('言葉の途中の「の」を外してさがす', () => {
+    expect(names('とりのむね肉', 'food')).toEqual(['鶏むね肉'])
+  })
+
+  it('打ちまちがいは、近い名前のものを出して、そう知らせる', () => {
+    const r = result('かれーらいう')
+    expect(r.sections.find((s) => s.kind === 'dish')?.hits.map((h) => h.card.name)).toEqual(['カレーライス'])
+    expect(r.near).toBe(true)
+  })
+
+  it('短い言葉・意味のない言葉では、あいまいにさがさない', () => {
+    expect(search('あああ')).toEqual([])
+    expect(search('ほげほげ')).toEqual([])
+  })
+
+  it('店の名前といっしょに入れた言葉が、その店の商品になければ、店の名前を外してさがし、そう知らせる', () => {
+    const r = result('セブン サラダチキン', store())
+    expect(r.sections.find((s) => s.kind === 'product')?.hits.map((h) => h.card.name)).toEqual(['サラダチキン プレーン'])
+    expect(r.missingStore).toEqual({ store: 'セブン-イレブン', words: ['サラダチキン'] })
+    // その店の商品にあれば、ふつうに出す
+    const found = result('セブン ななチキ', store())
+    expect(found.sections.find((s) => s.kind === 'product')?.hits.map((h) => h.card.name)).toEqual(['ななチキ'])
+    expect(found.missingStore).toBeUndefined()
+  })
+})

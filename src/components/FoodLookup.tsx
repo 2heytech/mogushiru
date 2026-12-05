@@ -1,9 +1,13 @@
 import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { highlightRanges, lookupWords } from '../domain/lookupQuery'
 import { itemTotals, type Catalog } from '../domain/nutrition'
-import { foodPagePath, VIEW_META } from '../routes'
+import { nutrientFromQuery } from '../domain/nutrientWords'
+import { RANKING_NUTRIENTS } from '../domain/ranking'
+import type { NutrientKey } from '../domain/types'
+import { foodPagePath, rankingAppPath, VIEW_META } from '../routes'
 import type { RecentLookup } from '../store/useAppStore'
 import { inAppLink } from './inAppLink'
+import { UiIcon } from './UiIcon'
 import {
   browseLookup,
   comparePicks,
@@ -251,6 +255,7 @@ export function FoodLookup({
   onClearRecent,
   onOpen,
   onCompare,
+  onRanking,
 }: {
   // 読み終えたデータ（食材を読み終えたら、料理・市販品を待たずにわたされる。何も読んでいないあいだは空）
   catalog: Catalog
@@ -268,6 +273,8 @@ export function FoodLookup({
   onOpen: (item: LookupItem) => void
   // 食材を並べてくらべる窓をひらく。食材（食品番号）を渡さなければ、前にくらべていた食材の続きから
   onCompare: (foodIds?: string[]) => void
+  // 成分の言葉（「鉄分」「たんぱく質が多い食べ物」）を入れたときの、成分ランキングへの近道
+  onRanking: (key: NutrientKey) => void
 }) {
   const { query, kind, facet, sort } = state
   const loadFailed = useLoadFailed()
@@ -318,6 +325,11 @@ export function FoodLookup({
     () => (result.either && kind !== 'dish' && kind !== 'product' ? comparePicks(index.groups.food, result.either, catalog).flatMap((id) => catalog.foods.get(id) ?? []) : []),
     [result.either, kind, index, catalog],
   )
+  // 成分の言葉を入れたとき（鉄分）は、その成分の多い食品のランキングへの近道を出す
+  const rankingNutrient = useMemo(() => {
+    const key = nutrientFromQuery(deferred)
+    return key ? (RANKING_NUTRIENTS.find((n) => n.key === key) ?? null) : null
+  }, [deferred])
   // 候補の名前の中で色をつける言葉（2つに分けてさがしたときは、その2つ）
   const words = useMemo(() => (result.split ? result.split.flatMap(lookupWords) : lookupWords(deferred)), [result.split, deferred])
   const recentCards = useMemo(() => recent.flatMap((r) => lookupCard(r, catalog) ?? []), [recent, catalog])
@@ -540,16 +552,37 @@ export function FoodLookup({
           <p className="sr-only" role="status">
             {total === 0 ? (loadFailed ? '読み込めなかったデータがあります' : '見つかりませんでした') : sections.map((s) => `${LOOKUP_KIND_LABEL[s.kind]}${s.hits.length}件`).join('、')}
           </p>
+          {rankingNutrient && (
+            <a
+              href={rankingAppPath(rankingNutrient.key)}
+              onClick={(e) => inAppLink(e, () => onRanking(rankingNutrient.key))}
+              className="flex min-h-12 w-full items-center gap-2.5 rounded-2xl bg-white px-3 py-1.5 text-left shadow-sm transition hover:bg-coral/5 lg:max-w-xl"
+            >
+              <span aria-hidden className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-ok/20">
+                <UiIcon name="ranking" className="h-6 w-6" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-bold text-coral-ink">{rankingNutrient.label}が多い食品のランキング</span>
+                <span className="block text-xs text-ink-soft">成分ランキングで、{rankingNutrient.label}の多い順に見る</span>
+              </span>
+              <span aria-hidden className="shrink-0 font-bold text-coral-ink">
+                ›
+              </span>
+            </a>
+          )}
           {total === 0 ? (
             <>
-              <div className="rounded-2xl bg-white/70 px-4 py-5 text-center text-sm text-ink-soft">
-                {loadFailed || loading ? (
-                  <p>「{deferred.trim()}」は、{loading ? 'いま読み込めている分' : '読み込めたデータ'}の中にはありませんでした。</p>
-                ) : (
-                  <p>「{deferred.trim()}」は見つかりませんでした。ひらがなや別の呼び名、短い言葉でもためしてみてください。</p>
-                )}
-                {loadingNote && <div className="mt-1">{loadingNote}</div>}
-              </div>
+              {/* 成分の言葉（鉄分が多い食べ物）で、ランキングへの近道を出したときは、「見つかりませんでした」とは書かない */}
+              {!(rankingNutrient && !loading && !loadFailed) && (
+                <div className="rounded-2xl bg-white/70 px-4 py-5 text-center text-sm text-ink-soft">
+                  {loadFailed || loading ? (
+                    <p>「{deferred.trim()}」は、{loading ? 'いま読み込めている分' : '読み込めたデータ'}の中にはありませんでした。</p>
+                  ) : (
+                    <p>「{deferred.trim()}」は見つかりませんでした。ひらがなや別の呼び名、短い言葉でもためしてみてください。</p>
+                  )}
+                  {loadingNote && <div className="mt-1">{loadingNote}</div>}
+                </div>
+              )}
               <Categories showAlcohol={showAlcohol} kinds={kind === 'all' ? LOOKUP_KINDS : [kind]} onPick={(k, f) => browse(k, f.id, '')} />
             </>
           ) : (
@@ -557,6 +590,14 @@ export function FoodLookup({
               {result.split && (
                 <p className="rounded-2xl bg-white/70 px-3 py-2 text-xs text-ink-soft">
                   「{deferred.trim()}」そのままでは見つからなかったので、「{result.split[0]}」と「{result.split[1]}」の両方をふくむものを出しています。
+                </p>
+              )}
+              {result.near && (
+                <p className="rounded-2xl bg-white/70 px-3 py-2 text-xs text-ink-soft">「{deferred.trim()}」と同じ名前のものは見つからなかったので、近い名前のものを出しています。</p>
+              )}
+              {result.missingStore && (
+                <p className="rounded-2xl bg-white/70 px-3 py-2 text-xs text-ink-soft">
+                  {result.missingStore.store}の商品に{result.missingStore.words.map((w) => `「${w}」`).join('')}は見つからなかったので、ほかのものを出しています。
                 </p>
               )}
               {result.either && (
