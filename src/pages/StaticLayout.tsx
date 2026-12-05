@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { FeatureTabs, FeatureTabsCompact } from '../components/FeatureTabs'
 import { LogoMogu } from '../components/Mascot'
 import { SiteFooter } from '../components/SiteFooter'
-import { SEARCH_BOX_CLASS, SEARCH_HERO_CLASS, SEARCH_ICON_CLASS, SEARCH_INPUT_CLASS, SEARCH_LEAD, SEARCH_LEAD_CLASS, SEARCH_TITLE_CLASS, STATIC_SEARCH_ID } from '../components/staticSearch'
+import { SEARCH_BOX_CLASS, SEARCH_HERO_CLASS, SEARCH_ICON_CLASS, SEARCH_INPUT_CLASS, SEARCH_TITLE_CLASS, STATIC_SEARCH_ID } from '../components/staticSearch'
 import { READING_LINKS, VIEW_PATH, type View } from '../routes'
 
 // ビルドのときに書き出す読みもののページ（食品成分ランキング・献立の例・料理のカロリー・栄養）の枠。
@@ -142,10 +142,9 @@ export function AppFallback({ view, heading, description, links, search }: { vie
       <FeatureTabs view={view} />
       <main className={search ? '' : 'py-6'}>
         {search ? (
-          // 食品をさがす画面：アプリの見出し・欄と同じ形（staticSearch.ts）。説明文（description）は head の説明に入っている
+          // 食品をさがす画面：アプリの見出し（見えない）・欄と同じ形（staticSearch.ts）。説明文（description）は head の説明に入っている
           <div className={SEARCH_HERO_CLASS}>
             <h1 className={SEARCH_TITLE_CLASS}>{heading}</h1>
-            <p className={SEARCH_LEAD_CLASS}>{SEARCH_LEAD}</p>
             <div className={SEARCH_BOX_CLASS}>
               <svg viewBox="0 0 24 24" aria-hidden className={SEARCH_ICON_CLASS} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
                 <circle cx="11" cy="11" r="6.5" />
