@@ -66,8 +66,8 @@ const FACET_OTHER = 'other'
 // 食材：食品群。よく調べるものから（成分表の番号順ではなく）
 const FOOD_FACETS = ['01', '11', '10', '12', '13', '04', '06', '07', '02', '08', '09', '05', '15', '16', '17', '14', '03', '18']
 const DISH_FACETS: DishCategory[] = ['staple', 'main', 'side', 'soup', 'noodle', 'bowl', 'bread', 'snack', 'drink', 'alcohol']
-// 市販品：コンビニ → スーパー → メーカー
-const PRODUCT_FACETS = ['seven', 'famima', 'lawson', 'topvalu', 'maker']
+// 市販品：コンビニ → 外食チェーン → スーパー → メーカー
+const PRODUCT_FACETS = ['seven', 'famima', 'lawson', 'chain', 'topvalu', 'maker']
 const STORE_LABEL: Record<string, string> = Object.fromEntries(PRODUCT_STORES.map((s) => [s.id, s.label]))
 
 export type LookupFacet = { id: string; label: string; image?: string }
@@ -440,6 +440,9 @@ export function searchLookup(index: LookupIndex, query: string): LookupResult {
       }
     }
   }
+  // 店の名前だけを入れたとき（「モス」「ミスド」）は、その店の商品を出す。食材・料理は、名前の先頭から一致するものだけ残す
+  // （「モス」で、料理の「ハモすき」を商品より先に出さない）
+  if (storeOf(query.trim()) && found.some((s) => s.kind === 'product')) found = found.filter((s) => s.kind === 'product' || s.best <= RANK_PREFIX)
   // 並びは 食材 → 料理 → 市販品。食材には途中の一致しかなく、料理には語の先頭からの一致があるときだけ、料理を先にする
   const food = found.find((s) => s.kind === 'food')
   const dish = found.find((s) => s.kind === 'dish')

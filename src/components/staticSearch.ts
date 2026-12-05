@@ -17,7 +17,7 @@ export function readStaticSearch(doc: PageLike | undefined = (globalThis as { do
 
 // はじめのページ（食品の検索）の、見出しの下の説明と欄の見た目。字の大きさは、スマホで16px（これより小さいと、iPhone で欄を押したときに画面が拡大される）。アプリの欄（FoodLookup.tsx）と、アプリが動きだすまでの欄（AppFallback）で同じにして、
 // 入れかわるときに位置や大きさが変わらないようにする
-export const SEARCH_LEAD = '食材・料理・コンビニやメーカーの商品の、カロリーと栄養素を調べられます。ひらがな・カタカナ・漢字のどれでもさがせます。'
+export const SEARCH_LEAD = '食材・料理と、コンビニ・外食チェーン・メーカーの商品の、カロリーと栄養素を調べられます。ひらがな・カタカナ・漢字のどれでもさがせます。'
 export const SEARCH_HERO_CLASS = 'space-y-2.5 rounded-[var(--radius-card)] bg-white/60 p-4 sm:p-5'
 // 見出しは「、」のあとで折り返す（「栄|養素」のように言葉の途中で切らない）。入りきらない幅では、どこでも折り返す
 export const SEARCH_TITLE_CLASS = 'text-xl leading-snug font-bold [overflow-wrap:anywhere] [word-break:keep-all] sm:text-2xl'

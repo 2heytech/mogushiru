@@ -72,6 +72,12 @@ describe('読み終えたデータから、画面にわたす形を作る', () =
     expect(s.status === 'ready' && [...s.catalog.products.keys()]).toEqual(['seven-1', '490'])
   })
 
+  it('全部を読み終えるまでは、先に読んだ分（コンビニ・外食チェーンなど）を足しておく（読み終えた扱いにはしない）', () => {
+    const s = catalogState(main(), null, [store])
+    expect(s).toMatchObject({ status: 'ready', failed: [], storesLoaded: false })
+    expect(s.status === 'ready' && [...s.catalog.products.keys()]).toEqual(['seven-1', '490'])
+  })
+
   it('読み込めなかったデータは、名前を failed に入れる（空のまま画面は出す）', () => {
     const s = catalogState(main(['料理']), 'failed')
     expect(s).toMatchObject({ status: 'ready', failed: ['料理', STORES_DATA_NAME], storesLoaded: true })
@@ -113,6 +119,12 @@ describe('料理・市販品・食材を1つずつ読み終えたとき', () => 
     const more = earlyCatalog({ foods: [food], dishes: [dish], products: { products: [other] } })
     expect(more && [...more.dishes.keys()]).toEqual(['natto'])
     expect(more && [...more.products.keys()]).toEqual(['490'])
+  })
+
+  it('コンビニ・外食チェーンなどの商品を先に読み終えていれば、それも先にさがせる', () => {
+    const store = { jan: 'chain-mos-1', name: 'お店のメニュー', basis: 'serving' } as Product
+    const early = earlyCatalog({ foods: [food], dishes: undefined, products: undefined }, [store])
+    expect(early && [...early.products.keys()]).toEqual(['chain-mos-1'])
   })
 
   it('食材を読み込めなかったときは、先には出さない（3つそろってから、読み込めなかったものとして出す）', () => {

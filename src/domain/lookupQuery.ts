@@ -44,6 +44,14 @@ const SYNONYMS: Record<string, string[]> = {
   ファミマ: ['ファミリーマート'],
   セブンイレブン: ['セブン-イレブン'],
   セブイレ: ['セブン-イレブン'],
+  // 外食チェーンの呼び名（2026-12）
+  マック: ['マクドナルド'],
+  マクド: ['マクドナルド'],
+  モス: ['モスバーガー'],
+  ミスド: ['ミスタードーナツ'],
+  ココイチ: ['CoCo壱番屋'],
+  ココ壱: ['CoCo壱番屋'],
+  吉牛: ['吉野家'],
   // 英語で入れたとき（ローマ字で読める言葉は fuzzy.ts の romajiToKana で読む）
   curry: ['カレー'],
   chicken: ['チキン', '鶏肉'],
@@ -162,11 +170,13 @@ const RANKER: Record<LookupMode, (word: string) => Rank> = { exact: splitRanker,
 // 英語の言葉で、別の呼び名（カレー など）があるもの。ローマ字としては読まない（「rice」を「りせ」と読まない）
 export const isEnglishWord = (word: string): boolean => /^[a-z]+$/i.test(word.trim()) && synonymsOf(word).length > 0
 
-// ゆるい読みにすると変わる書き方（のばし棒・小さい字・記号など）が入っているか
+// ゆるい読みにすると変わる書き方（のばし棒・小さい字・記号など）が入っていて、ゆるい読みでも3字以上あるか
+// （「まっく」は「まく」になり、まくわうり などに当たるので使わない）
 export const hasLooseSpelling = (query: string): boolean =>
   queryWords(query).some((w) => {
     const n = normalizeReading(w)
-    return looseKey(n) !== n
+    const loose = looseKey(n)
+    return loose !== n && [...loose].length >= 3
   })
 
 function tokenRankers(word: string, mode: LookupMode = 'exact'): Rank[] {
@@ -205,6 +215,13 @@ const STORE_WORDS: Record<string, string> = Object.fromEntries(
       [['ファミマ', 'ファミリーマート'], 'ファミリーマート'],
       [['ローソン'], 'ローソン'],
       [['トップバリュ', 'イオン'], 'トップバリュ'],
+      [['マクドナルド', 'マック', 'マクド'], 'マクドナルド'],
+      [['モスバーガー', 'モス'], 'モスバーガー'],
+      [['ミスタードーナツ', 'ミスド'], 'ミスタードーナツ'],
+      [['松屋'], '松屋'],
+      [['CoCo壱番屋', 'ココイチ', 'ココ壱', '壱番屋'], 'CoCo壱番屋'],
+      [['吉野家', '吉牛', 'よしのや'], '吉野家'],
+      [['すき家', 'すきや'], 'すき家'],
     ] as const
   ).flatMap(([words, label]) => words.map((w) => [normalizeForSearch(w), label])),
 )

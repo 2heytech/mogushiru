@@ -1,0 +1,1867 @@
+{
+ "fetchedAt": "2026-12-05",
+ "items": [
+  {
+   "chain": "misterdonut",
+   "name": "もふもふ ピカチュウ ドーナツ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 367,
+    "protein": 4.2,
+    "fat": 23.6,
+    "carb": 34.6,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・アローラディグダ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 390,
+    "protein": 3.3,
+    "fat": 24,
+    "carb": 40.3,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポケモンたちの あつまれ！エンゼル＆カスタード",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 265,
+    "protein": 3.3,
+    "fat": 17.6,
+    "carb": 23.1,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・リース 焦がしキャラメルフレーバー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 263,
+    "protein": 1.5,
+    "fat": 16.5,
+    "carb": 27.3,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・リース ホワイト",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 260,
+    "protein": 1.4,
+    "fat": 15.9,
+    "carb": 28,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ヤドン ドーナツ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 291,
+    "protein": 2.7,
+    "fat": 17.9,
+    "carb": 29.4,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・ショコラ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 224,
+    "protein": 1.4,
+    "fat": 12.7,
+    "carb": 26.2,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・ダブルショコラ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 249,
+    "protein": 1.8,
+    "fat": 16.4,
+    "carb": 23.6,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・ザクショコラ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 283,
+    "protein": 2.2,
+    "fat": 17.5,
+    "carb": 29.3,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・ショコラ フレーク＆生チョコクリーム",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 312,
+    "protein": 2.9,
+    "fat": 19.7,
+    "carb": 30.7,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・ショコラ クッキー＆生チョコクリーム",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 323,
+    "protein": 2.5,
+    "fat": 19.9,
+    "carb": 33.3,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "サクッと濃厚 ビーフシチューパイ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 272,
+    "protein": 5,
+    "fat": 16.6,
+    "carb": 25.2,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "サクッとまろやか 鮭ポテクリームシチューパイ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 310,
+    "protein": 4.6,
+    "fat": 19.6,
+    "carb": 28.3,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "サクッと香る 煮込みトマチキパイ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 267,
+    "protein": 5.9,
+    "fat": 15.4,
+    "carb": 25.5,
+    "salt": 1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "香港風 ぷりぷり！海老ワンタン麺",
+   "category": "noodle",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 264,
+    "protein": 10,
+    "fat": 4.5,
+    "carb": 49.3,
+    "salt": 4.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "四川風 辛辛！やみつき麻辣麺",
+   "category": "noodle",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 324,
+    "protein": 12.4,
+    "fat": 10,
+    "carb": 50,
+    "salt": 3.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "広東風 とろとろ！五目あんかけ麺",
+   "category": "noodle",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 312,
+    "protein": 11.3,
+    "fat": 7.3,
+    "carb": 53.8,
+    "salt": 5.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・リング",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 218,
+    "protein": 1.2,
+    "fat": 12,
+    "carb": 26.5,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・黒糖",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 202,
+    "protein": 1.2,
+    "fat": 12.1,
+    "carb": 22,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・エンゼル",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 250,
+    "protein": 1.7,
+    "fat": 16,
+    "carb": 24.8,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・ストロベリー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 244,
+    "protein": 1.4,
+    "fat": 15.8,
+    "carb": 24.1,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ポン・デ・リング プレーン",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 193,
+    "protein": 1.2,
+    "fat": 12,
+    "carb": 20.2,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "エンゼルクリーム",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 192,
+    "protein": 3.3,
+    "fat": 10.9,
+    "carb": 20,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "カスタードクリーム",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 214,
+    "protein": 3.6,
+    "fat": 10.8,
+    "carb": 25.7,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ハニーディップ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 217,
+    "protein": 3.9,
+    "fat": 11.8,
+    "carb": 24,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "シュガーレイズド",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 208,
+    "protein": 3.9,
+    "fat": 11.9,
+    "carb": 21.3,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "チョコリング",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 251,
+    "protein": 4.4,
+    "fat": 15.9,
+    "carb": 22.6,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ストロベリーリング",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 253,
+    "protein": 4,
+    "fat": 16.1,
+    "carb": 22.9,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホワイトチョコリング",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 266,
+    "protein": 4.1,
+    "fat": 16.3,
+    "carb": 25.7,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "シナモンリング",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 216,
+    "protein": 3.9,
+    "fat": 12,
+    "carb": 23.2,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "フレンチクルーラー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 147,
+    "protein": 1.5,
+    "fat": 9.5,
+    "carb": 13.9,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "エンゼルフレンチ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 185,
+    "protein": 2.1,
+    "fat": 13.9,
+    "carb": 12.7,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ストロベリーカスタードフレンチ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 198,
+    "protein": 2,
+    "fat": 13.9,
+    "carb": 16,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "オールドファッション",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 294,
+    "protein": 3,
+    "fat": 18.8,
+    "carb": 28.2,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "チョコファッション",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 331,
+    "protein": 3.4,
+    "fat": 21.6,
+    "carb": 31,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "オールドファッション ハニー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 356,
+    "protein": 3.1,
+    "fat": 18.8,
+    "carb": 44.1,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "オールドファッション シナモン",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 302,
+    "protein": 3,
+    "fat": 18.9,
+    "carb": 30.1,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "チョコレート",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 252,
+    "protein": 2.8,
+    "fat": 14.6,
+    "carb": 27.4,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ダブルチョコレート",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 278,
+    "protein": 3.2,
+    "fat": 18.1,
+    "carb": 25.4,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ゴールデンチョコレート",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 281,
+    "protein": 3,
+    "fat": 15.1,
+    "carb": 33.2,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ココナツチョコレート",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 274,
+    "protein": 3,
+    "fat": 17.3,
+    "carb": 27.1,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ハニーチュロ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 201,
+    "protein": 3.2,
+    "fat": 10.2,
+    "carb": 24.4,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "チョコチュロ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 266,
+    "protein": 4,
+    "fat": 16.6,
+    "carb": 25.3,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ストロベリーチュロ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 269,
+    "protein": 3.4,
+    "fat": 16.9,
+    "carb": 25.8,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "もっちりフルーツスティック プレーン",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 136,
+    "protein": 2.4,
+    "fat": 5.3,
+    "carb": 20.3,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "もっちりフルーツスティック シナモン",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 140,
+    "protein": 2.4,
+    "fat": 5.3,
+    "carb": 21.2,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "もっちりフルーツスティック ハニー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 144,
+    "protein": 2.4,
+    "fat": 5.3,
+    "carb": 22.2,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホット・スイーツパイ りんご",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 257,
+    "protein": 3,
+    "fat": 12.8,
+    "carb": 32.8,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホット・セイボリーパイ BBQフランクフルト",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 318,
+    "protein": 6.8,
+    "fat": 21.6,
+    "carb": 23.6,
+    "salt": 1.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "エビグラタンパイ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 237,
+    "protein": 4.8,
+    "fat": 13.5,
+    "carb": 23.7,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "しっとりマフィン バター風味",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 344,
+    "protein": 4.2,
+    "fat": 18,
+    "carb": 41.1,
+    "salt": 0.9
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "しっとりマフィン チョコ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 323,
+    "protein": 3.9,
+    "fat": 17.3,
+    "carb": 37.7,
+    "salt": 0.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ふかふか焼きドーナッツ プレーン （２個入り）",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 186,
+    "protein": 1.3,
+    "fat": 7.7,
+    "carb": 27.4,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ふかふか焼きドーナッツ プレーン （１個あたり）",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 93,
+    "protein": 0.7,
+    "fat": 3.9,
+    "carb": 13.7,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ エンゼルクリームボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 37,
+    "protein": 0.5,
+    "fat": 2.2,
+    "carb": 3.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ストロベリーボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 36,
+    "protein": 0.4,
+    "fat": 2.5,
+    "carb": 3.1,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ゴールデンチョコレートボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 50,
+    "protein": 0.5,
+    "fat": 2.3,
+    "carb": 6.8,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ココナツチョコレートボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 48,
+    "protein": 0.5,
+    "fat": 2.9,
+    "carb": 5.3,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ポン・デ・ストロベリーボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 46,
+    "protein": 0.3,
+    "fat": 2.9,
+    "carb": 4.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ポン・デ・リング チョコレートボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 46,
+    "protein": 0.3,
+    "fat": 2.9,
+    "carb": 4.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ポン・デ・リングボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 36,
+    "protein": 0.2,
+    "fat": 2,
+    "carb": 4.4,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ポン・デ・シュガーボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 35,
+    "protein": 0.2,
+    "fat": 2,
+    "carb": 4,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ オールドファッションボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 60,
+    "protein": 0.5,
+    "fat": 4.3,
+    "carb": 4.8,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ チョコファッションボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 72,
+    "protein": 0.6,
+    "fat": 5.2,
+    "carb": 5.7,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ ストロベリーファッションボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 73,
+    "protein": 0.5,
+    "fat": 5.3,
+    "carb": 5.8,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ドーナツポップ オールドファッション 黒糖ボール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 64,
+    "protein": 0.5,
+    "fat": 4.3,
+    "carb": 5.7,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "たっぷりチョコファッション",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 387,
+    "protein": 3.8,
+    "fat": 25.7,
+    "carb": 35.1,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ストロベリー＆チョコファッション",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 420,
+    "protein": 3.7,
+    "fat": 28.2,
+    "carb": 37.8,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "カスタード＆エンゼルクリーム",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 200,
+    "protein": 3.4,
+    "fat": 10.6,
+    "carb": 22.7,
+    "salt": 0.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ダブルクリームフレンチ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 195,
+    "protein": 2.2,
+    "fat": 14.2,
+    "carb": 14.3,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "汁そば",
+   "category": "noodle",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 206,
+    "protein": 8.4,
+    "fat": 1.1,
+    "carb": 43.7,
+    "salt": 3.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "四川担々麺",
+   "category": "noodle",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 520,
+    "protein": 15.3,
+    "fat": 29.4,
+    "carb": 52,
+    "salt": 4.5
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "たまごチャーハン【国産米使用】",
+   "category": "bento",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 582,
+    "protein": 13.5,
+    "fat": 24.6,
+    "carb": 72.6,
+    "salt": 2.7
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "たまごチャーハン（ハーフサイズ）【国産米使用】",
+   "category": "bento",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 291,
+    "protein": 6.8,
+    "fat": 12.3,
+    "carb": 36.3,
+    "salt": 1.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "北海道産コーンスープ",
+   "category": "side",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 115,
+    "protein": 2.5,
+    "fat": 3.1,
+    "carb": 19.3,
+    "salt": 1.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ミスド ブレンドコーヒー 【マグカップ】",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 7,
+    "protein": 0.4,
+    "fat": 0,
+    "carb": 1.2,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ミスド ブレンドコーヒー 【ペーパーパッケージ】",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 9,
+    "protein": 0.4,
+    "fat": 0,
+    "carb": 1.5,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ミスド アイスコーヒー",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 6,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 1.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "カフェインレスコーヒー",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 9,
+    "protein": 0.4,
+    "fat": 0,
+    "carb": 1.5,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "カフェインレスアイスコーヒー",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 5,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 0.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ミスド カフェオレ 【マグカップ】",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 66,
+    "protein": 1.7,
+    "fat": 2.9,
+    "carb": 8.1,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ミスド カフェオレ 【ペーパーパッケージ】",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 82,
+    "protein": 2.1,
+    "fat": 3.6,
+    "carb": 10.2,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ミスド アイスカフェオレ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 67,
+    "protein": 1.7,
+    "fat": 3.1,
+    "carb": 8.2,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "カフェインレスカフェオレ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 51,
+    "protein": 1.4,
+    "fat": 2.1,
+    "carb": 6.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "カフェインレスアイスカフェオレ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 47,
+    "protein": 1.2,
+    "fat": 2.1,
+    "carb": 5.8,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ロイヤルミルクティ 【マグカップ】",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 64,
+    "protein": 1.6,
+    "fat": 3,
+    "carb": 7.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ロイヤルミルクティ 【ペーパーパッケージ】",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 80,
+    "protein": 2,
+    "fat": 3.8,
+    "carb": 9.6,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスロイヤルミルクティ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 68,
+    "protein": 1.7,
+    "fat": 3.2,
+    "carb": 8.1,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホットティ ダージリン",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 3,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 0.3,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホットティ ダージリン ミルク",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 15,
+    "protein": 0.4,
+    "fat": 1.3,
+    "carb": 0.5,
+    "salt": 0.03
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホットティ ダージリン レモン",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 3,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 0.5,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスティ アールグレイ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 2,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 0.2,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスティ アールグレイ ミルク",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 15,
+    "protein": 0.4,
+    "fat": 1.3,
+    "carb": 0.4,
+    "salt": 0.03
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスティ アールグレイ レモン",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 3,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 0.4,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホットジャスミンティ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 3,
+    "protein": 0.3,
+    "fat": 0,
+    "carb": 0,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスジャスミンティ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 2,
+    "protein": 0.2,
+    "fat": 0,
+    "carb": 0,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスウーロンティ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 0,
+    "protein": 0,
+    "fat": 0,
+    "carb": 0,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホットミルク",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 123,
+    "protein": 5.9,
+    "fat": 7.2,
+    "carb": 8.7,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスミルク",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 161,
+    "protein": 7.8,
+    "fat": 9.5,
+    "carb": 11.4,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "マダガスカルバニラ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 277,
+    "protein": 7.5,
+    "fat": 5.1,
+    "carb": 50.4,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "チョコファジ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 364,
+    "protein": 8.4,
+    "fat": 15.9,
+    "carb": 46.8,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ミニッツメイド オレンジ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 83,
+    "protein": 0.2,
+    "fat": 0.2,
+    "carb": 20.1,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "りんご１００％ジュース ※濃縮還元",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 89,
+    "protein": 0.2,
+    "fat": 0.4,
+    "carb": 21.5,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "コカ・コーラ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 103,
+    "protein": 0,
+    "fat": 0,
+    "carb": 25.8,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "メロンソーダ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 116,
+    "protein": 0,
+    "fat": 0,
+    "carb": 28.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "カルピス",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 128,
+    "protein": 0.5,
+    "fat": 0.2,
+    "carb": 30.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "タピオカ もちもち黒糖ロイヤルミルクティ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 282,
+    "protein": 1.5,
+    "fat": 2.6,
+    "carb": 63,
+    "salt": 0.1
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "タピオカ もちもち黒糖ミルク",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 333,
+    "protein": 5.2,
+    "fat": 6,
+    "carb": 64.6,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ぷにゅんフングイフルーツティ ピーチ＆ドラゴンフルーツ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 228,
+    "protein": 0.6,
+    "fat": 0.2,
+    "carb": 55.9,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ぷにゅんフングイフルーツティ パイン＆マンゴー＆パッションフルーツ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 188,
+    "protein": 0.6,
+    "fat": 0,
+    "carb": 46,
+    "salt": 0
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "マイルドカフェラテ S",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 120,
+    "protein": 5.9,
+    "fat": 6.7,
+    "carb": 8.7,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "マイルドカフェラテ M",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 142,
+    "protein": 7,
+    "fat": 7.9,
+    "carb": 10.4,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスマイルドカフェラテ S",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 102,
+    "protein": 5,
+    "fat": 5.7,
+    "carb": 7.4,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスマイルドカフェラテ M",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 136,
+    "protein": 6.7,
+    "fat": 7.6,
+    "carb": 9.9,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ショコラカフェラテ S",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 189,
+    "protein": 6.5,
+    "fat": 7,
+    "carb": 25.9,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ショコラカフェラテ M",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 236,
+    "protein": 7.8,
+    "fat": 8.4,
+    "carb": 33.7,
+    "salt": 0.4
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスショコラカフェラテ S",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 163,
+    "protein": 5.6,
+    "fat": 6,
+    "carb": 22.7,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスショコラカフェラテ M",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 222,
+    "protein": 7.5,
+    "fat": 8,
+    "carb": 31.4,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホットミルクチョコ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 184,
+    "protein": 6.5,
+    "fat": 7.1,
+    "carb": 24.5,
+    "salt": 0.3
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスミルクチョコ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 154,
+    "protein": 5,
+    "fat": 5.4,
+    "carb": 22.4,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ダブルエスプレッソラテ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 142,
+    "protein": 7,
+    "fat": 7.9,
+    "carb": 10.4,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "アイスダブルエスプレッソラテ",
+   "category": "drink",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 137,
+    "protein": 6.8,
+    "fat": 7.6,
+    "carb": 10.2,
+    "salt": 0.2
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ホームカット",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 200,
+    "protein": 2.4,
+    "fat": 11.4,
+    "carb": 22,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ハニードゥ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 234,
+    "protein": 2.4,
+    "fat": 11.4,
+    "carb": 30.7,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "パウダード",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 223,
+    "protein": 2.4,
+    "fat": 11.7,
+    "carb": 26.9,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "シナモン",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 212,
+    "protein": 2.4,
+    "fat": 11.5,
+    "carb": 24.8,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ココナツ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 251,
+    "protein": 2.7,
+    "fat": 14.5,
+    "carb": 28.2,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "バタークランチ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 248,
+    "protein": 2.6,
+    "fat": 11.8,
+    "carb": 33.1,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "プレーンクルーラー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 169,
+    "protein": 2.6,
+    "fat": 6.7,
+    "carb": 24.7,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "シュガークルーラー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 182,
+    "protein": 2.7,
+    "fat": 6.8,
+    "carb": 27.6,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "シナモンクルーラー",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 178,
+    "protein": 2.7,
+    "fat": 6.7,
+    "carb": 26.6,
+    "salt": 0.6
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "ツイスティ",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 334,
+    "protein": 5,
+    "fat": 20.5,
+    "carb": 32.6,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  },
+  {
+   "chain": "misterdonut",
+   "name": "コーヒーロール",
+   "category": "dessert",
+   "url": "https://www.misterdonut.jp/m_menu/eiyou/eiyou.pdf",
+   "label": {
+    "energyKcal": 345,
+    "protein": 4.9,
+    "fat": 22.2,
+    "carb": 31.5,
+    "salt": 0.8
+   },
+   "fetchedAt": "2026-12-05"
+  }
+ ]
+}

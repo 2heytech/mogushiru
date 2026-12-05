@@ -243,7 +243,9 @@ describe('答え合わせ：出しかた', () => {
 
   it('打ちまちがいを許すときも、メーカーの名前とはくらべない（「はんばーく」で、メーカーの「はくばく」の商品を出さない）', () => {
     const products = searchLookup(index, 'はんばーく').sections.find((s) => s.kind === 'product')?.hits ?? []
-    expect(products.every((h) => h.card.name.includes('ハンバーグ') || h.card.name.includes('はんばーぐ'))).toBe(true)
+    // 外食チェーンの「ハンバーガー」は打ちまちがいの近さで出てよい
+    expect(products.length).toBeGreaterThan(0)
+    expect(products.every((h) => /ハンバ|はんば/.test(h.card.name))).toBe(true)
   })
 
   it('「鮭」で、日本酒（よみの「おさけ」）を出さない', () => {
@@ -251,10 +253,29 @@ describe('答え合わせ：出しかた', () => {
     expect(searchLookup(index, '鮭').sections.find((s) => s.kind === 'dish')?.hits.some((h) => h.card.name.startsWith('日本酒'))).toBe(false)
   })
 
-  it('店の呼び名（ファミマ・セブン・ローソン）で、その店の商品が出る', () => {
-    for (const store of ['ファミマ', 'セブン', 'セブンイレブン', 'ローソン']) {
+  it('店の呼び名（ファミマ・セブン・ローソン・マック・ミスド・ココイチ など）で、その店の商品が出る', () => {
+    for (const store of ['ファミマ', 'セブン', 'セブンイレブン', 'ローソン', 'マック', 'まっく', 'マクド', 'モス', 'ミスド', '松屋', 'ココイチ', '吉野家', '吉牛', 'すき家']) {
       expect(searchLookup(index, store).sections.find((s) => s.kind === 'product')?.hits.length ?? 0, store).toBeGreaterThan(0)
     }
+    // 「まっく」を、あいまい検索で まくわうり にしない
+    expect(searchLookup(index, 'まっく').sections.find((s) => s.kind === 'food')).toBeUndefined()
+    // 店の名前だけなら、名前の途中に入っているだけの料理（「モス」で ハモすき）は出さない
+    expect(searchLookup(index, 'モス').sections.map((s) => s.kind)).toEqual(['product'])
+  })
+
+  it('外食チェーンのメニューは、店の呼び名と品名でさがせる', () => {
+    const top = (q: string) =>
+      searchLookup(index, q)
+        .sections.find((s) => s.kind === 'product')
+        ?.hits.slice(0, 5)
+        .map((h) => h.card.name) ?? []
+    expect(top('マクド ナゲット').some((n) => n.includes('チキンマックナゲット'))).toBe(true)
+    expect(top('ぽんでりんぐ').some((n) => n.includes('ポン・デ・リング'))).toBe(true)
+    expect(top('松屋 牛めし').some((n) => n.includes('牛めし'))).toBe(true)
+    expect(top('ココイチ ロースカツ').some((n) => n.includes('ロースカツ'))).toBe(true)
+    // 吉野家・すき家は「牛丼（並盛）」のように大きさごと
+    expect(top('吉野家 牛丼')[0]).toMatch(/^牛丼（/)
+    expect(top('すき家 ねぎ玉牛丼').every((n) => n.startsWith('ねぎ玉牛丼（'))).toBe(true)
   })
 
   it('意味のない言葉では、何も出さない（あいまい検索で、関係のないものを出さない）', () => {
