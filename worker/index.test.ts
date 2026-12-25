@@ -39,16 +39,12 @@ describe('以前の URL を、いまのページへ 301 で送る', () => {
     }
   })
 
-  it('以前の「食品を調べる」（/foods/）は、はじめのページ（/）へ。食品のページ（/foods/natto/）は送らない', async () => {
-    for (const url of ['https://mogushiru.app/foods/', 'https://mogushiru.app/foods']) {
+  it('食品の一覧（/foods/）と食品のページ（/foods/natto/）は送らない（/foods/ は、2026-12-25 から読みもののページ）', async () => {
+    for (const url of ['https://mogushiru.app/foods/', 'https://mogushiru.app/foods/?utm_source=x', 'https://mogushiru.app/foods/natto/']) {
       const res = await get(url)
-      expect(res.status, url).toBe(301)
-      expect(res.headers.get('Location'), url).toBe('https://mogushiru.app/')
+      expect(res.status, url).toBe(200)
+      expect(await res.text(), url).toBe(`asset:${new URL(url).pathname}`)
     }
-    expect((await get('https://mogushiru.app/foods/?utm_source=x')).headers.get('Location')).toBe('https://mogushiru.app/?utm_source=x')
-    const page = await get('https://mogushiru.app/foods/natto/')
-    expect(page.status).toBe(200)
-    expect(await page.text()).toBe('asset:/foods/natto/')
   })
 
   it('読むだけでないリクエスト（POST など）は送らない', async () => {
@@ -56,7 +52,7 @@ describe('以前の URL を、いまのページへ 301 で送る', () => {
   })
 
   it('301 の答えにも、https で開かせる設定（HSTS）と nosniff を付ける（public/_headers は、ここで作る答えには付かない）', async () => {
-    for (const url of ['https://mogushiru.app/ranking/?n=iron', 'https://mogushiru.app/customize/?dish=nikujaga', 'https://mogushiru.app/foods/']) {
+    for (const url of ['https://mogushiru.app/ranking/?n=iron', 'https://mogushiru.app/customize/?dish=nikujaga']) {
       const res = await get(url)
       expect(res.status, url).toBe(301)
       expect(res.headers.get('Strict-Transport-Security'), url).toBe(REDIRECT_HEADERS['Strict-Transport-Security'])

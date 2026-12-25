@@ -2,6 +2,7 @@
 // ビルドのときに書き出す読みもののページ（成分ごとのランキング・献立の例・料理・食品・このサイトについて）の両方で使う。
 // 画面の切り替えは以前は #ranking のように # で持っていた。検索エンジンは # の違いを別のページとして読まないので、ふつうのパスにした
 import type { IdealGenre } from './domain/idealMenus'
+import { FOOD_PAGES } from './foodSlugs'
 import type { NutrientKey } from './domain/types'
 
 export const SITE_URL = 'https://mogushiru.app'
@@ -14,10 +15,11 @@ export const SITE_ALT_NAMES = [SITE_NAME_KANA, 'もぐシル', 'mogushiru']
 export type View = 'menu' | 'foods' | 'ranking' | 'customize'
 
 // はじめのページ（/）は、食品の名前でさがして栄養素を見る画面（2026-12 から。それまでは「栄養バランス」がはじめのページで、
-// 「食品を調べる」は /foods/ だった。/foods/ は worker/index.ts が / へ送る）
+// 「食品を調べる」は /foods/ だった。/foods/ は、いまは食品の一覧のページ）
 export const VIEW_PATH: Record<View, string> = { foods: '/', menu: '/balance/', ranking: '/ranking/', customize: '/customize/' }
 
-// 以前の「食品を調べる」の URL。いまは、定番の食品のページ（/foods/natto/ など）の上の階
+// 食品の一覧のページ（読みもの）。食品のページ（/foods/natto/ など）の上の階。2026-12-05 までは、アプリの「食品を調べる」の URL だった
+// （そのころの /foods/#food=…・#compare=… は、一覧のページの小さなプログラム public/foods-index.js が、はじめのページへ送る）
 export const FOODS_PAGES_PATH = '/foods/'
 
 // 「このサイトについて」（運営者・数値の確かめ方・注意・プライバシー・出典・お問い合わせ）。フッターから入る。
@@ -156,28 +158,21 @@ export const nutrientFromSlug = (slug: string | null | undefined): NutrientKey |
   return hit ? hit[0] : null
 }
 
-// ---- 食品のページ（/foods/<slug>/） ----
-// 定番の食品（食品を調べるの「定番の食品」と同じ12品）に、1食分と100gのカロリー・栄養のページを作る。
-// 成分表の食品番号と、URL の名前。並びは「定番の食品」に出す順：ごはん・食パン・卵・納豆・牛乳・ヨーグルト・バナナ・鶏むね肉・鮭・木綿豆腐・ブロッコリー・さつまいも。
+// ---- 食品のページ（/foods/<slug>/）と、その一覧（/foods/） ----
+// よく使う食品（約300品。src/foodSlugs.ts の FOOD_PAGES）に、1食分と100gのカロリー・栄養のページを作る。
 // アプリでその食品の栄養素の窓をひらいたときも、アドレスをこの URL にする（貼ったり読みこみ直したりすると、同じ食品のページがひらく）
-const FOOD_PAGES: readonly (readonly [foodId: string, slug: string])[] = [
-  ['01088', 'rice'],
-  ['01026', 'bread'],
-  ['12004', 'egg'],
-  ['04046', 'natto'],
-  ['13003', 'milk'],
-  ['13025', 'yogurt'],
-  ['07107', 'banana'],
-  ['11220', 'chicken-breast'],
-  ['10134', 'salmon'],
-  ['04032', 'tofu'],
-  ['06263', 'broccoli'],
-  ['02006', 'sweet-potato'],
-]
 
-// ページのある食品（並び順つき）
+// ページのある食品（並び順つき。食品の一覧に出す順）
 export const FOOD_PAGE_IDS: readonly string[] = FOOD_PAGES.map(([id]) => id)
 export const FOOD_SLUG: Readonly<Record<string, string>> = Object.fromEntries(FOOD_PAGES)
+const FOOD_ID_BY_SLUG: ReadonlyMap<string, string> = new Map(FOOD_PAGES.map(([id, slug]) => [slug, id]))
+
+// アプリの「定番の食品」（さがす前に出す12品。押すとすぐ栄養素の一覧がひらく）。成分表の食品番号と並び：
+// ごはん・食パン・卵・納豆・牛乳・ヨーグルト・バナナ・鶏むね肉・鮭・木綿豆腐・ブロッコリー・さつまいも。どれも食品のページがある
+export const STAPLE_FOOD_IDS: readonly string[] = ['01088', '01026', '12004', '04046', '13003', '13025', '07107', '11220', '10134', '04032', '06263', '02006']
+
+// 食品の一覧のページ（/foods/）の名前。食品のページのパンくず・フッター・はじめのページから、この名前でつなぐ
+export const FOODS_INDEX_NAME = '食品のカロリー・栄養'
 
 // 食品のページの URL（ページのない食品は null）
 export const foodPagePath = (foodId: string): string | null => (FOOD_SLUG[foodId] ? `${FOODS_PAGES_PATH}${FOOD_SLUG[foodId]}/` : null)
@@ -186,8 +181,7 @@ export const foodPagePath = (foodId: string): string | null => (FOOD_SLUG[foodId
 export function foodIdFromPath(pathname: string): string | null {
   const path = pathname.endsWith('/') ? pathname : `${pathname}/`
   if (!path.startsWith(FOODS_PAGES_PATH)) return null
-  const slug = path.slice(FOODS_PAGES_PATH.length, -1)
-  return FOOD_PAGES.find(([, s]) => s === slug)?.[0] ?? null
+  return FOOD_ID_BY_SLUG.get(path.slice(FOODS_PAGES_PATH.length, -1)) ?? null
 }
 
 // ---- 読みもののページから、アプリを「この成分・この献立・この料理」で開くリンク ----
@@ -241,13 +235,6 @@ export function legacyQueryRedirect(pathname: string, search: string): LegacyQue
     return id && DISH_ID.test(id) ? { path: dishPagePath(id), kind: 'dish' } : null
   }
   return null
-}
-
-// 移ったアプリの画面（以前の「食品を調べる」の /foods/ は、はじめのページ / になった。2026-12 の見直し）。
-// 移った先のパスを返す（なければ null）。Cloudflare の小さなプログラム（worker/index.ts）が 301 で送る。# の指定（/foods/#food=…）は、ブラウザが送り先に引きつぐ
-export function movedAppPath(pathname: string): string | null {
-  const path = pathname.endsWith('/') ? pathname : `${pathname}/`
-  return path === FOODS_PAGES_PATH ? VIEW_PATH.foods : null
 }
 
 // アプリのランキングを、成分を選んだ状態でひらく URL（/ranking/#n=iron）

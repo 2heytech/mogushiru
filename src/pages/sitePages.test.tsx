@@ -2,10 +2,11 @@ import { existsSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { mergeProducts, withNullNutrients } from '../data/products'
 import { itemTotals, type Catalog } from '../domain/nutrition'
-import { NUTRIENT_GROUPS, type PriceTable } from '../domain/ranking'
+import { NUTRIENT_GROUPS, RANKING_NUTRIENTS, type PriceTable } from '../domain/ranking'
 import { servingFor } from '../domain/serving'
 import type { Dish, Food, Product } from '../domain/types'
-import { FOOD_PAGE_IDS, foodIdFromPath, foodPagePath, nutrientPagePath } from '../routes'
+import { FOOD_PAGE_IDS, foodIdFromPath, foodPagePath, nutrientPagePath, STAPLE_FOOD_IDS } from '../routes'
+import { FOOD_COPY } from './foodCopy'
 import { CUISINE_DISH_IDS } from './dishCuisine'
 import { INDEX_FILTERS } from './dishPages'
 import { renderToStaticMarkup } from 'react-dom/server'
@@ -72,9 +73,8 @@ describe('書き出すページ', () => {
   it('アプリの4画面・このサイトについて・成分26ページ・献立の例のページがあり、URL は重ならない', () => {
     const paths = pages.map((p) => p.path)
     expect(new Set(paths).size).toBe(paths.length)
-    for (const p of ['/', '/balance/', '/ranking/', '/customize/', '/about/', '/nutrients/', '/menus/']) expect(paths).toContain(p)
-    // 以前の「食品を調べる」（/foods/）は書き出さない（サーバーが / へ送る。worker/index.ts）
-    expect(paths).not.toContain('/foods/')
+    // /foods/ は、食品の一覧（読みもの。2026-12-05〜25 は、はじめのページへ送っていた）
+    for (const p of ['/', '/balance/', '/ranking/', '/customize/', '/about/', '/nutrients/', '/menus/', '/foods/']) expect(paths).toContain(p)
     expect(paths.filter((p) => /^\/nutrients\/[a-z0-9-]+\/$/.test(p))).toHaveLength(26)
     expect(paths.filter((p) => /^\/menus\/[a-z-]+\/$/.test(p)).length).toBeGreaterThanOrEqual(6)
   })
@@ -138,7 +138,8 @@ describe('書き出すページ', () => {
     // 説明文の1位は、ページの一覧の1位と同じ食品
     const first = /^[^。]+。ふだん1回に食べる量では、1位 (.+?) [\d.,]+mg、/.exec(c.description)?.[1]
     const list = c.body.slice(c.body.indexOf('id="list-serving"'))
-    expect(list.slice(0, list.indexOf('</li>'))).toContain(`>${first}</p>`)
+    // 食品のページがある食品は、名前がリンク
+    expect(list.slice(0, list.indexOf('</li>'))).toMatch(new RegExp(`>${first!.replace(/[（）]/g, '\\$&')}(</a>)?</p>`))
   })
 
   it('成分のページの一覧には、成分表のままの名前（空白で区切った長い名前）を出さない', () => {
@@ -367,7 +368,7 @@ describe('HTML のひな形への差しこみ', () => {
     expect(noindex).toEqual(['/ranking/'])
     expect(xml.match(/<loc>/g)).toHaveLength(pages.length - 1)
     for (const path of ['/', '/balance/', '/customize/', '/about/', '/nutrients/']) expect(xml).toContain(`<loc>https://mogushiru.app${path}</loc>`)
-    expect(xml).not.toContain('<loc>https://mogushiru.app/foods/</loc>')
+    expect(xml).toContain('<loc>https://mogushiru.app/foods/</loc>')
     // サイトの中のリンクは残す：成分のページの「くらべ方や種類を変えて見る」と、一覧の「条件を変えて並べ替える」
     expect(page('/nutrients/iron/').body).toContain('href="/ranking/#n=iron"')
     expect(page('/nutrients/').body).toMatch(/<a href="\/ranking\/"[^>]*>条件を変えて並べ替える<\/a>/)
@@ -1408,18 +1409,46 @@ describe('読みもののページの「最終更新」', () => {
   })
 })
 
-describe('定番の食品のページ（/foods/natto/ など）', () => {
+describe('食品のページ（/foods/natto/ など）と、食品の一覧（/foods/）', () => {
   const foodPages = FOOD_PAGE_IDS.map((id) => ({ id, food: catalog.foods.get(id)!, page: page(foodPagePath(id)!) }))
   const text = (html: string) => html.replace(/<!-- -->/g, '').replace(/<[^>]+>/g, '')
   const main = (p: SitePage) => /<main>[\s\S]*<\/main>/.exec(p.body)![0]
+  const index = page('/foods/')
 
-  it('定番の12食品にページがあり、検索に載せる（サイトマップに入る）', () => {
-    expect(foodPages).toHaveLength(12)
-    for (const { id, page: p } of foodPages) {
+  it('えらんだ食品（約300品）のどれにもページがあり、検索に載せる（サイトマップに入る）', () => {
+    expect(foodPages.length).toBeGreaterThanOrEqual(300)
+    const xml = sitemapXml(pages)
+    for (const { id, food, page: p } of foodPages) {
+      expect(food, id).toBeDefined()
       expect(p, id).toBeDefined()
       expect(p.kind).toBe('static')
       expect(p.noindex).toBeUndefined()
-      expect(sitemapXml(pages)).toContain(`<loc>https://mogushiru.app${p.path}</loc>`)
+      expect(xml).toContain(`<loc>https://mogushiru.app${p.path}</loc>`)
+    }
+    // 料理のページと同じ名前の食品は入れない（「肉じゃが カロリー」を2つのページで取り合わない）
+    const dishNames = new Set(pages.filter((p) => /^\/dishes\/[a-z0-9-]+\/$/.test(p.path)).map((p) => p.crumbs?.at(-1)?.name))
+    for (const { food, page: p } of foodPages) expect(dishNames.has(food.displayName), p.path).toBe(false)
+  })
+
+  it('どの食品にも、説明（src/pages/foodCopy.ts）がある。並べる成分には値があり、くらべる食品は成分表にある', () => {
+    expect(Object.keys(FOOD_COPY).sort()).toEqual([...FOOD_PAGE_IDS].sort())
+    for (const { id, food } of foodPages) {
+      const copy = FOOD_COPY[id]
+      expect(RANKING_NUTRIENTS.some((n) => n.key === copy.focus), id).toBe(true)
+      expect(food.per100g[copy.focus], `${id} ${food.displayName} ${copy.focus}`).not.toBeNull()
+      // 説明は、どの状態・どの種類の値かを1文以上で書く
+      expect(copy.note, id).toMatch(/^.{6,}。$/)
+      // 説明には、成分の量を数字で書かない（値は表から読む。成分表が変わっても、ずれない。「コップ1杯は200g」のような重さは書いてよい）
+      expect(copy.note, id).not.toMatch(/\d+(\.\d+)?\s*(kcal|mg|µg|%)/)
+      expect(copy.note, id).not.toContain('糖質')
+      expect(new Set(copy.related.map((r) => r.id)).size, id).toBe(copy.related.length)
+      for (const r of copy.related) {
+        const other = catalog.foods.get(r.id)
+        expect(other, `${id} → ${r.id}`).toBeDefined()
+        expect(r.id, id).not.toBe(id)
+        // 呼び名を書かないときは、ふだんの呼び名のある食品（成分表の長い名前のままでは出さない）
+        if (!r.label) expect(other!.displayName, `${id} → ${r.id}`).not.toBe(other!.name)
+      }
     }
   })
 
@@ -1433,15 +1462,34 @@ describe('定番の食品のページ（/foods/natto/ など）', () => {
     const chicken = page('/foods/chicken-breast/')
     expect(chicken.title).toBe('鶏むね肉（皮なし）100gのカロリーとたんぱく質｜モグシル')
     expect(text(chicken.body)).toContain('鶏むね肉（皮なし）のみなら、100gで105kcal、たんぱく質23.3gです。1食分（80g）では84kcal、たんぱく質18.6gです。')
+    expect(page('/foods/cabbage/').title).toBe('キャベツ100gのカロリーとビタミンC｜モグシル')
     // 1食分がちょうど100gの食品は、1食分だけ
     expect(page('/foods/banana/').title).toBe('バナナ1本（100g）のカロリーと炭水化物｜モグシル')
     expect(text(page('/foods/banana/').body)).not.toContain('100gあたりでは')
+    // 名前にもう書いてある「（ゆで）」は、量の呼び名でくり返さない。量の呼び名に名前が入っているときは、名前をくり返さない
+    expect(page('/foods/udon/').title).toBe('うどん（ゆで）1玉（200g）のカロリーと炭水化物｜モグシル')
+    expect(page('/foods/mochi/').title).toBe('切りもち1個ほど（50g）のカロリーと炭水化物｜モグシル')
+    // 菓子・飲み物・調味料は「〜は、」と書く
+    expect(text(page('/foods/beer/').body)).toMatch(/ビールは、缶1本（350g）で\d+kcal、炭水化物[\d.]+gです。/)
+    expect(text(page('/foods/soy-sauce/').body)).toMatch(/しょうゆ（濃口）は、小さじ1（6g）で\d+kcal、塩分[\d.]+gです。/)
+    // さがすときの言葉に合わせた呼び名（塩分・鉄分・オメガ3脂肪酸）。数字で終わる呼び名は、量とのあいだをあける
+    expect(page('/foods/pork-liver/').title).toBe('豚レバー100gのカロリーと鉄分｜モグシル')
+    expect(page('/foods/egoma-oil/').title).toBe('えごま油大さじ1（12g）のカロリーとオメガ3脂肪酸｜モグシル')
+    expect(text(page('/foods/garlic/').body)).toMatch(/にんにくのみなら、100gで\d+kcal、ビタミンB6 [\d.]+mgです。/)
+    const titles = new Set<string>()
     for (const { food, page: p } of foodPages) {
-      expect(p.title.startsWith(food.displayName), p.path).toBe(true)
-      expect(p.title, p.path).toMatch(/のカロリーと(たんぱく質|炭水化物|カルシウム|ビタミンC)｜モグシル$/)
+      const h1 = text(/<h1[^>]*>(.*?)<\/h1>/.exec(p.body)![1])
+      expect(h1, p.path).toMatch(/^.+（\d+(\.\d+)?g）のカロリーと.+$|^.+100gのカロリーと.+$/)
+      // タイトルは、見出し＋サイトの名前。40字をこえるときは、見出しだけ
+      expect([`${h1}｜モグシル`, h1], p.path).toContain(p.title)
       expect(p.title.length, p.title).toBeLessThanOrEqual(40)
+      expect(p.title.endsWith('｜モグシル') || `${h1}｜モグシル`.length > 40, p.title).toBe(true)
       expect(p.body.match(/<h1/g), p.path).toHaveLength(1)
+      expect(text(p.body), p.path).toContain(`${food.displayName}${/菓子|飲み物|調味料/.test(text(/<p class="text-xs font-bold text-coral-ink">(.*?)<\/p>/.exec(p.body)![1])) ? 'は、' : 'のみなら、'}`)
+      expect(p.description.length, p.path).toBeLessThanOrEqual(170)
+      titles.add(p.title)
     }
+    expect(titles.size).toBe(foodPages.length)
   })
 
   it('1食分と100gの26成分の表があり、値はアプリの「食品を調べる」と同じ計算', () => {
@@ -1456,7 +1504,8 @@ describe('定番の食品のページ（/foods/natto/ など）', () => {
       // 1食分が100gでない食品は、100gの列もある
       if (serving.grams !== 100) expect(energy[2], p.path).toBe(kcal(100))
       expect(energy.at(-1), p.path).toMatch(/^目安の[\d.]+%$/)
-      expect(rows.find((r) => r[0].startsWith('食塩相当量'))!.at(-1), p.path).toMatch(/^上限の[\d.]+%$/)
+      // 成分表に食塩の値のない食品（焼酎など）は「—」
+      expect(rows.find((r) => r[0].startsWith('食塩相当量'))!.at(-1), p.path).toMatch(food.per100g.salt === null ? /^—$/ : /^上限の[\d.]+%$/)
     }
   })
 
@@ -1464,6 +1513,7 @@ describe('定番の食品のページ（/foods/natto/ など）', () => {
     for (const { id, food, page: p } of foodPages) {
       const body = text(main(p))
       expect(body, p.path).toContain('この値について')
+      expect(body, p.path).toContain(FOOD_COPY[id].note)
       expect(body, p.path).toContain(`文部科学省「日本食品標準成分表（八訂）増補2023年」の「${food.name.replace(/[　 ]+/g, ' ').trim()}」（食品番号 ${id}）`)
     }
     const chicken = text(main(page('/foods/chicken-breast/')))
@@ -1480,19 +1530,61 @@ describe('定番の食品のページ（/foods/natto/ など）', () => {
     }
   })
 
-  it('はじめのページ（食品を調べる）の最初の HTML と、ほかの食品のページ、成分のランキングの食品の名前から、ふつうのリンクでつながる', () => {
+  it('食品の一覧（/foods/）に、どの食品も種類ごとに並ぶ。名前の横に、タイトルで先に答える量とカロリー', () => {
+    expect(index.kind).toBe('static')
+    expect(index.noindex).toBeUndefined()
+    expect(index.title).toBe(`食品のカロリー・栄養成分の一覧（${foodPages.length}品）｜モグシル`)
+    expect(index.title.length).toBeLessThanOrEqual(40)
+    expect(index.crumbs).toEqual([{ name: 'モグシル', path: '/' }, { name: '食品のカロリー・栄養' }])
+    expect(sitemapXml(pages)).toContain('<loc>https://mogushiru.app/foods/</loc>')
+    const body = main(index)
+    expect(body.match(/<h1/g)).toHaveLength(1)
+    expect(index.body).not.toContain('style=')
+    for (const { food, page: p } of foodPages) expect(body, p.path).toMatch(new RegExp(`<a href="${p.path}"[^>]*>${food.displayName.replace(/[（）/]/g, '\\$&')}</a>`))
+    expect(text(body)).toMatch(/納豆1パック（45g） 83 kcal/)
+    // 種類の見出しは、上の「種類へとぶ」リンクの行き先。どの種類にも食品がある
+    const jumps = [...body.matchAll(/<a href="#(group-\d\d)"/g)].map((m) => m[1])
+    const heads = [...body.matchAll(/<h2 id="(group-\d\d)"/g)].map((m) => m[1])
+    expect(jumps).toEqual(heads)
+    expect(heads.length).toBeGreaterThanOrEqual(15)
+    expect(new Set(heads).size).toBe(heads.length)
+    // みりん（成分表では「し好飲料類」）は、調味料に入れる
+    const section = (id: string) => new RegExp(`<h2 id="${id}"[\\s\\S]*?</section>`).exec(body)![0]
+    expect(section('group-17')).toContain('href="/foods/mirin/"')
+    expect(section('group-16')).not.toContain('href="/foods/mirin/"')
+    // ここにない食品は、名前でさがす（はじめのページ）へ
+    expect(body).toMatch(/<a href="\/"[^>]*>食品を名前でさがす<\/a>/)
+  })
+
+  it('はじめのページの最初の HTML（定番の12品と一覧）・同じ種類の食品・食品の一覧・成分のランキングの食品の名前から、ふつうのリンクでつながる', () => {
     const lookup = page('/')
+    for (const id of STAPLE_FOOD_IDS) expect(lookup.body, id).toContain(`<a href="${foodPagePath(id)}"`)
+    expect(lookup.body).toMatch(/<a href="\/foods\/"[^>]*>食品のカロリー・栄養の一覧（\d+品）<\/a>/)
+    // はじめのページの HTML を重くしない（300品ぜんぶは並べない）
+    expect(lookup.body.match(/href="\/foods\/[a-z0-9-]+\/"/g)!.length).toBeLessThanOrEqual(STAPLE_FOOD_IDS.length)
+    const linked = new Map<string, number>()
+    for (const { page: p } of foodPages) {
+      const nav = /<nav[^>]*aria-labelledby="other-foods"[\s\S]*?<\/nav>/.exec(p.body)![0]
+      const links = [...nav.matchAll(/href="(\/foods\/[a-z0-9-]+\/)"/g)].map((m) => m[1])
+      // 同じ種類の食品を12品まで。自分は入れない
+      expect(links.length, p.path).toBeLessThanOrEqual(12)
+      expect(links, p.path).not.toContain(p.path)
+      for (const to of links) linked.set(to, (linked.get(to) ?? 0) + 1)
+      expect(nav, p.path).toMatch(new RegExp(`<a href="/foods/#group-\\d\\d"[^>]*>食品の一覧（${foodPages.length}品）を見る</a>`))
+    }
+    // どの食品のページも、一覧のほかに、ほかの食品のページからリンクされる（種類に1品だけのときは、一覧から）
+    for (const { page: p } of foodPages) expect(linked.get(p.path) ?? 0, p.path).toBeGreaterThanOrEqual(1)
+    // ランキングでは、食品の名前がそのままリンク
     const nutrientPages = pages.filter((p) => /^\/nutrients\/[a-z0-9-]+\/$/.test(p.path))
-    for (const { food, page: p } of foodPages) {
-      const link = `<a href="${p.path}"`
-      expect(lookup.body, p.path).toContain(link)
-      for (const other of foodPages) if (other.page !== p) expect(other.page.body, `${other.page.path} → ${p.path}`).toContain(link)
-      // ランキングでは、食品の名前がそのままリンク
-      const from = nutrientPages.filter((n) => new RegExp(`${link}[^>]*>${food.displayName.replace(/[（）]/g, '\\$&')}</a>`).test(n.body))
-      expect(from.length, p.path).toBeGreaterThanOrEqual(2)
+    for (const id of STAPLE_FOOD_IDS) {
+      const food = catalog.foods.get(id)!
+      const from = nutrientPages.filter((n) => new RegExp(`<a href="${foodPagePath(id)}"[^>]*>${food.displayName.replace(/[（）]/g, '\\$&')}</a>`).test(n.body))
+      expect(from.length, id).toBeGreaterThanOrEqual(2)
     }
     // 食品のページへのリンクは、どれも実際にあるページを指す（ページのない食品の名前は、リンクにしない）
-    for (const p of pages) for (const m of p.body.matchAll(/href="(\/foods\/[a-z-]+\/)"/g)) expect(foodIdFromPath(m[1]), `${p.path} → ${m[1]}`).not.toBeNull()
+    for (const p of pages) for (const m of p.body.matchAll(/href="(\/foods\/[a-z0-9-]+\/)"/g)) expect(foodIdFromPath(m[1]), `${p.path} → ${m[1]}`).not.toBeNull()
+    // どのページのフッターからも、食品の一覧へ
+    for (const p of pages.filter((x) => x.kind === 'static')) expect(/<footer[\s\S]*<\/footer>/.exec(p.body)![0], p.path).toContain('<a href="/foods/"')
   })
 
   it('多くとれる栄養素から成分のランキングへ、使う料理から料理のページへ行ける', () => {
@@ -1505,26 +1597,36 @@ describe('定番の食品のページ（/foods/natto/ など）', () => {
     }
   })
 
-  it('パンくずは「モグシル › 食品の名前」（「食品を調べる」は、はじめのページ）。style 属性は使わない', () => {
+  it('パンくずは「モグシル › 食品のカロリー・栄養（一覧）› 食品の名前」。style 属性は使わない', () => {
     for (const { food, page: p } of foodPages) {
-      expect(p.crumbs).toEqual([{ name: 'モグシル', path: '/' }, { name: food.displayName }])
+      expect(p.crumbs).toEqual([{ name: 'モグシル', path: '/' }, { name: '食品のカロリー・栄養', path: '/foods/' }, { name: food.displayName }])
       expect(p.body, p.path).not.toContain('style=')
     }
     const out = renderDocument(TEMPLATE, page('/foods/natto/'))
     expect(out).toContain('"@type":"BreadcrumbList"')
+    expect(out).toContain('"item":"https://mogushiru.app/foods/"')
     expect(out).toContain('"item":"https://mogushiru.app/foods/natto/"')
     expect(out).toContain('<meta property="og:image" content="https://mogushiru.app/og/foods-natto.png" />')
+    expect(renderDocument(TEMPLATE, index)).toContain('<meta property="og:image" content="https://mogushiru.app/og/foods.png" />')
   })
 
-  it('アプリのプログラムは読まず、「戻る」でアプリの画面にもどるための小さなプログラムだけを読む（ほかの読みもののページは何も読まない）', () => {
+  it('アプリのプログラムは読まず、小さなプログラムだけを読む：食品のページは「戻る」でアプリの画面にもどるため、食品の一覧は以前のアドレス（/foods/#food=…）を送るため', () => {
     const out = renderDocument(TEMPLATE, page('/foods/natto/'))
     expect(out).not.toContain('type="module"')
     expect(out.match(/<script src="[^"]+"[^>]*>/g)).toEqual(['<script src="/back-reload.js" defer>'])
     expect(existsSync(new URL('../../public/back-reload.js', import.meta.url))).toBe(true)
+    const list = renderDocument(TEMPLATE, index)
+    expect(list).not.toContain('type="module"')
+    expect(list.match(/<script src="[^"]+"[^>]*>/g)).toEqual(['<script src="/foods-index.js" defer>'])
+    // 以前の「食品を調べる」は /foods/ だった。そのころのリンク（/foods/#food=04046・#compare=…）を、いまの場所（/#food=04046）へ送る
+    const script = readFileSync(new URL('../../public/foods-index.js', import.meta.url), 'utf8')
+    expect(script).toContain("location.replace('/' + location.hash)")
+    expect(script).toMatch(/\^#\(food\|compare\)=/)
     // 料理の一覧だけは、検索・しぼりこみの小さなプログラムを読む
     // 成分のページのうち、楽天市場の商品の例を出すページは、そのための小さなプログラムを読む（設定があるときだけ。くわしくは「楽天市場でさがす欄」のテスト）
     const shop = (p: SitePage) => (rakutenApi() && p.body.includes('id="shop"') ? RAKUTEN_SHOP_SCRIPT : undefined)
-    for (const p of pages.filter((x) => x.kind === 'static')) expect(p.script, p.path).toBe(foodIdFromPath(p.path) ? '/back-reload.js' : p.path === '/dishes/' ? '/dish-index.js' : shop(p))
+    for (const p of pages.filter((x) => x.kind === 'static'))
+      expect(p.script, p.path).toBe(foodIdFromPath(p.path) ? '/back-reload.js' : p.path === '/foods/' ? '/foods-index.js' : p.path === '/dishes/' ? '/dish-index.js' : shop(p))
     expect(renderDocument(TEMPLATE, page('/nutrients/salt/'))).not.toMatch(/<script src=/)
     expect(renderDocument(TEMPLATE, page('/menus/'))).not.toMatch(/<script src=/)
   })
@@ -1563,7 +1665,7 @@ describe('読みもののページの上のメニューと、アプリへの入�
     expect(current(NOT_FOUND_PAGE())).toBeUndefined()
   })
 
-  it('長いページには、画面の下に追従するボタンがある。料理のページは「この料理を1日の食事に入れる」、食品のページは「この食品を1日の食事に入れる」、ほかは「栄養バランスを計算する」', () => {
+  it('長いページには、画面の下に追従するボタンがある。料理のページは「この料理を1日の食事に入れる」、食品のページは「この食品を1日の食事に入れる」、食品の一覧は「食品を名前でさがす」、ほかは「栄養バランスを計算する」', () => {
     for (const p of reading) {
       const found = sticky(p)
       expect(found, p.path).not.toBeNull()
@@ -1571,6 +1673,7 @@ describe('読みもののページの上のメニューと、アプリへの入�
       const foodId = foodIdFromPath(p.path)
       if (id) expect([found![1], text(found![2])], p.path).toEqual([`/balance/#add=${id}`, 'この料理を1日の食事に入れる'])
       else if (foodId) expect([found![1], text(found![2])], p.path).toEqual([`/balance/#add=food.${foodId}`, 'この食品を1日の食事に入れる'])
+      else if (p.path === '/foods/') expect([found![1], text(found![2])], p.path).toEqual(['/', '食品を名前でさがす'])
       else expect([found![1], text(found![2])], p.path).toEqual(['/balance/', '栄養バランスを計算する'])
     }
     // 404 は短いので出さない

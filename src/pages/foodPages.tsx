@@ -6,84 +6,17 @@ import { FOOD_GROUP_LABEL, RANKING_NUTRIENTS } from '../domain/ranking'
 import { SERVING_NOTE, servingFor, servingText, type Serving } from '../domain/serving'
 import { computeTargets, DEFAULT_PROFILE } from '../domain/targets'
 import type { Food, NutrientKey } from '../domain/types'
-import { FOOD_PAGE_IDS, foodAddPath, foodAppPath, foodPagePath, nutrientPagePath, NUTRIENTS_INDEX_PATH, SITE_NAME, VIEW_PATH } from '../routes'
+import { FOOD_PAGE_IDS, foodAddPath, foodAppPath, foodPagePath, FOODS_INDEX_NAME, FOODS_PAGES_PATH, nutrientPagePath, NUTRIENTS_INDEX_PATH, SITE_NAME, VIEW_PATH } from '../routes'
 import type { DishPageData } from './dishPages'
+import { FOOD_COPY, type FoodCopy } from './foodCopy'
 import { NUTRIENT_COPY } from './nutrientCopy'
 import type { OgCard } from './ogCard'
 import { barWidth, BUTTON, BUTTON_SUB, CARD, LINK, StaticLayout } from './StaticLayout'
 
-// 食品のページ（/foods/<slug>/）。定番の食品（routes.ts の FOOD_PAGE_IDS）について、その食品だけの値を、1食分と100gで出す。
+// 食品のページ（/foods/<slug>/）と、その一覧（/foods/）。よく使う食品（routes.ts の FOOD_PAGE_IDS。約300品）について、その食品だけの値を、1食分と100gで出す。
 // 「納豆 カロリー」「鶏むね肉 100g たんぱく質」のようにさがす人に、はじめの1文で答える。
-// 値は、アプリの「食品を調べる」でその食品をひらいたときと同じ計算（domain/foodDetail.ts）。アプリでは量を変えたり、1日の食事に入れたりできる
-
-// 食品ごとに決めること。
-// focus：タイトルと見出しで、カロリーと並べる成分（その食品でよくさがされるもの）
-// note：成分表のどの状態の値か（生・加熱・何が入っていないか）。数字は書かない（数字は下の「くらべる」の表に、データから出す）
-// related：状態や種類のちがう近い食品（成分表の食品番号）。100gあたりでくらべる表に出す。label は、ふだんの呼び名のない食品の呼び名
-type FoodCopy = { focus: NutrientKey; note: string; related: { id: string; label?: string }[] }
-
-const FOOD_COPY: Record<string, FoodCopy> = {
-  '01088': {
-    focus: 'carb',
-    note: '炊いたあとのごはん（精白米）の重さで計算しています。炊く前の米の重さではありません。',
-    related: [{ id: '01085' }, { id: '01083', label: '米（炊く前の精白米）' }],
-  },
-  '01026': {
-    focus: 'carb',
-    note: '角形の食パンそのままの値です。バターやジャムなどは入っていません。',
-    related: [{ id: '01174' }, { id: '01175' }],
-  },
-  '12004': {
-    focus: 'protein',
-    note: '殻をのぞいた、生の全卵（卵黄と卵白）の値です。',
-    related: [{ id: '12005' }, { id: '12021' }],
-  },
-  '04046': {
-    focus: 'protein',
-    note: '納豆だけの値です。添付のたれ・からしは入っていません。',
-    related: [{ id: '04047', label: 'ひきわり納豆' }],
-  },
-  '13003': {
-    focus: 'calcium',
-    note: 'ふつうの牛乳（成分表の「普通牛乳」）の値です。コップ1杯は200gで計算しています。',
-    related: [{ id: '13005', label: '低脂肪の加工乳' }],
-  },
-  '13025': {
-    focus: 'calcium',
-    note: '砂糖の入っていないプレーンヨーグルト（全脂無糖）の値です。',
-    related: [{ id: '13026' }, { id: '13053', label: 'ヨーグルト（低脂肪・無糖）' }, { id: '13027' }],
-  },
-  '07107': {
-    focus: 'carb',
-    note: '皮をのぞいた、生のバナナの値です。',
-    related: [],
-  },
-  '11220': {
-    focus: 'protein',
-    note: '皮をのぞいた、生のむね肉（若どり）の重さで計算しています。焼くと水分がぬけて軽くなるので、同じ100gでくらべると、カロリーもたんぱく質も多くなります。',
-    related: [{ id: '11219' }, { id: '11288', label: '鶏むね肉（皮なし・焼き）' }],
-  },
-  '10134': {
-    focus: 'protein',
-    note: '生のしろさけの値です。塩ざけは食塩が多く、別の値になります。',
-    related: [{ id: '10136' }, { id: '10139' }],
-  },
-  '04032': {
-    focus: 'protein',
-    note: '木綿豆腐の値です。絹ごし豆腐は水分が多いぶん、同じ重さでくらべるとカロリーもたんぱく質も少なめです。',
-    related: [{ id: '04033' }],
-  },
-  '06263': {
-    focus: 'vitaminC',
-    note: '生のブロッコリー（つぼみの部分）の重さで計算しています。ゆでると、ビタミンCはお湯にとけて少なくなります。',
-    related: [{ id: '06264' }, { id: '06395', label: 'ブロッコリー（電子レンジ）' }],
-  },
-  '02006': {
-    focus: 'carb',
-    note: '皮をむいた、生のさつまいもの重さで計算しています。焼きいもは水分がぬけるぶん、同じ100gでくらべるとカロリーが高くなります。',
-    related: [{ id: '02008' }, { id: '02007', label: 'さつまいも（蒸し）' }],
-  },
-}
+// 値は、アプリの「食品を調べる」でその食品をひらいたときと同じ計算（domain/foodDetail.ts）。アプリでは量を変えたり、1日の食事に入れたりできる。
+// 食品ごとに決めること（カロリーと並べる成分・値の説明・近い食品）は foodCopy.ts
 
 // 載せる成分の数（26）
 const NUTRIENT_COUNT = RANKING_NUTRIENTS.length
@@ -94,6 +27,28 @@ const RICH_MAX = 3
 const RICH_MIN_PERCENT = 15
 // 「この食品を使う料理」に出す数
 const DISH_MAX = 8
+// 「同じ種類の食品」に出す数
+const NEAR_MAX = 12
+
+// 一覧と「同じ種類の食品」で使う食品の種類（成分表の食品群）。みりんは成分表ではアルコール飲料（16）だが、調味料（17）に入れる
+const GROUP_OVERRIDE: Record<string, string> = { '16025': '17' }
+export const foodPageGroup = (food: Pick<Food, 'id' | 'group'>): string => GROUP_OVERRIDE[food.id] ?? food.group
+// 見出しの上の小さな字。菓子・飲み物・調味料は「食材」と言わない
+const kindLabel = (food: Food): string => {
+  const group = foodPageGroup(food)
+  return ['15', '16', '17'].includes(group) ? FOOD_GROUP_LABEL[group] : `食材・${FOOD_GROUP_LABEL[group]}`
+}
+
+// ふだんの単位（1パック・1個・茶わん1杯・大さじ1 など）でない量の呼び名。こういう食品は、100gを先に答える（「キャベツ100gのカロリー」）
+const GENERIC_SERVING = /^(1食分|小鉢1杯|小皿1杯|料理に使う量|薬味の量|つけつゆ|和菓子)/
+// 量の呼び名が食品に合わず、100gを先に答えたほうが分かりやすい食品（しじみ・なめこの「みそ汁1杯分」）
+const LEAD_100_IDS = new Set(['10297', '08021'])
+// 量の呼び名の中の「（ゆで）」「（乾）」。食品の名前にもう書いてあるときは、くり返さない（「うどん（ゆで）1玉（200g）」）
+const STATE_IN_LABEL = /（(ゆで|乾|むき身)）/
+
+// カロリーと並べる成分の呼び名。さがすときの言葉に合わせて、食塩は「塩分」、鉄は「鉄分」、n-3系脂肪酸は「オメガ3脂肪酸」と書く（表の行は成分表の呼び名のまま）
+const FOCUS_LABEL: Partial<Record<NutrientKey, string>> = { salt: '塩分', iron: '鉄分', n3Fat: 'オメガ3脂肪酸' }
+const focusLabel = (key: NutrientKey, label: string): string => FOCUS_LABEL[key] ?? label
 
 export type FoodAmount = { grams: number; text: string; kcal: number }
 
@@ -154,10 +109,12 @@ export function foodPageData(foodId: string, catalog: Pick<Catalog, 'foods'>, di
   const servingRows = rowsByKey(groups)
   const per100 = rowsByKey(groupsFor(food, 100, catalog))
   const kcalOf = (rows: Map<NutrientKey, DetailRow>) => Math.round(rows.get('energyKcal')?.amount ?? 0)
-  const servingAmount: FoodAmount = { grams: serving.grams, text: servingText(serving), kcal: kcalOf(servingRows) }
+  const state = STATE_IN_LABEL.exec(serving.label)?.[0]
+  const servingName = state && food.displayName.includes(state) ? servingText(serving).replace(state, '') : servingText(serving)
+  const servingAmount: FoodAmount = { grams: serving.grams, text: servingName, kcal: kcalOf(servingRows) }
   const hundred: FoodAmount = { grams: 100, text: '100g', kcal: kcalOf(per100) }
-  // ふだんの単位のない食品（「1食分」）は、100gを先に答える。1食分がちょうど100gの食品は、1食分だけ
-  const leadWith100 = serving.label === '1食分' && serving.grams !== 100
+  // ふだんの単位のない食品（「1食分」「小鉢1杯」など）は、100gを先に答える。ふだんの単位があって、それがちょうど100gの食品（バナナ1本）は、1食分だけ
+  const leadWith100 = GENERIC_SERVING.test(serving.label) || LEAD_100_IDS.has(food.id)
   const ratio = pfcRatio(Object.fromEntries([...servingRows].map(([k, r]) => [k, r.amount ?? 0])) as Record<NutrientKey, number>)
   const per100g = (f: Food, key: NutrientKey) => amountOf(key, f.per100g[key])
   return {
@@ -167,7 +124,7 @@ export function foodPageData(foodId: string, catalog: Pick<Catalog, 'foods'>, di
     serving,
     lead: leadWith100 ? hundred : servingAmount,
     other: leadWith100 ? servingAmount : hundred,
-    focus: { key: copy.focus, label: info.label, unit: info.unit },
+    focus: { key: copy.focus, label: focusLabel(copy.focus, info.label), unit: info.unit },
     groups,
     per100,
     pfc: ratio && { p: Math.round(ratio.p), f: Math.round(ratio.f), c: Math.round(ratio.c) },
@@ -199,25 +156,44 @@ export function foodPageData(foodId: string, catalog: Pick<Catalog, 'foods'>, di
   }
 }
 
-// 並び順は、アプリの「定番の食品」と同じ（routes.ts の FOOD_PAGE_IDS の順）
+// 並び順は、食品の一覧に出す順（routes.ts の FOOD_PAGE_IDS の順）
 export const foodPagesFor = (catalog: Pick<Catalog, 'foods'>, dishPages: DishPageData[] = []): FoodPageData[] =>
   FOOD_PAGE_IDS.flatMap((id) => foodPageData(id, catalog, dishPages) ?? [])
 
 const focusAmount = (d: FoodPageData, a: FoodAmount) => {
   const row = a.grams === 100 ? d.per100.get(d.focus.key) : rowsByKey(d.groups).get(d.focus.key)
-  return `${d.focus.label}${amountOf(d.focus.key, row?.amount ?? null)}${d.focus.unit}`
+  // 数字で終わる呼び名（ビタミンB6）は、量の数字とつながって読めないので、間をあける
+  const gap = /\d$/.test(d.focus.label) ? ' ' : ''
+  return `${d.focus.label}${gap}${amountOf(d.focus.key, row?.amount ?? null)}${d.focus.unit}`
 }
 
 // 見出し：「納豆1パック（45g）のカロリーとたんぱく質」「鶏むね肉（皮なし）100gのカロリーとたんぱく質」
-export const foodPageHeading = (d: FoodPageData) => `${d.food.displayName}${d.lead.text}のカロリーと${d.focus.label}`
-export const foodPageTitle = (d: FoodPageData) => `${foodPageHeading(d)}｜${SITE_NAME}`
+// 量の呼び名に食品の名前が入っているとき（もちの「切りもち1個ほど」）は、名前をくり返さない
+export const foodPageHeading = (d: FoodPageData) => `${d.lead.text.includes(d.food.displayName) ? '' : d.food.displayName}${d.lead.text}のカロリーと${d.focus.label}`
+// タイトルは、見出し＋サイトの名前。長くなる食品（40字をこえる）は、サイトの名前をはぶく（検索結果で、うしろが切れないように）
+export const FOOD_TITLE_MAX = 40
+export const foodPageTitle = (d: FoodPageData) => {
+  const full = `${foodPageHeading(d)}｜${SITE_NAME}`
+  return full.length <= FOOD_TITLE_MAX ? full : foodPageHeading(d)
+}
 
 // はじめの文：「納豆のみなら、1パック（45g）で83kcal、たんぱく質7.4gです。」
-export const foodLeadText = (d: FoodPageData) => `${d.food.displayName}のみなら、${d.lead.text}で${d.lead.kcal}kcal、${focusAmount(d, d.lead)}です。`
+// 菓子・飲み物・調味料は、何かをかけたり足したりして食べるものではないので「〜は、」と書く（「ビールは、缶1本（350g）で…」）
+export const foodLeadText = (d: FoodPageData) => {
+  const subject = ['15', '16', '17'].includes(foodPageGroup(d.food)) ? `${d.food.displayName}は、` : `${d.food.displayName}のみなら、`
+  return `${subject}${d.lead.text}で${d.lead.kcal}kcal、${focusAmount(d, d.lead)}です。`
+}
 const foodOtherText = (d: FoodPageData) => (d.other.grams === d.lead.grams ? '' : `${d.other.grams === 100 ? '100gあたり' : d.other.text}では${d.other.kcal}kcal、${focusAmount(d, d.other)}です。`)
 
 export function foodPageDescription(d: FoodPageData): string {
   return `${foodLeadText(d)}${foodOtherText(d)}ビタミン・ミネラルなど${NUTRIENT_COUNT}成分の量と、1日の目安に対する割合をまとめました。食べた量での計算や、1日の食事に入れて栄養バランスを見ることもできます。`
+}
+
+// 共有の画像の見出しは24字まで（scripts/lib/ogImage.tsx の字の大きさで、2行に入る長さ）。名前の長い食品は、成分の名前をはぶく
+const OG_TITLE_MAX = 24
+const foodOgTitle = (d: FoodPageData) => {
+  const name = d.food.displayName
+  return [`${name}のカロリーと${d.focus.label}`, `${name}のカロリー・栄養`, `${name}のカロリー`].find((t) => t.length <= OG_TITLE_MAX) ?? name
 }
 
 // 共有の画像。数字は、タイトルで先に答える量（1食分か100g）のもの
@@ -226,7 +202,7 @@ export function foodOgCard(d: FoodPageData): { card: OgCard; alt: string } {
   const g = (key: NutrientKey) => amountOf(key, rows.get(key)?.amount ?? null)
   return {
     card: {
-      title: `${d.food.displayName}のカロリーと${d.focus.label}`,
+      title: foodOgTitle(d),
       badge: `${d.lead.text} ${d.lead.kcal} kcal`,
       sub: `たんぱく質 ${g('protein')} g・脂質 ${g('fat')} g・炭水化物 ${g('carb')} g`,
       chips: [`${NUTRIENT_COUNT}成分`, d.serving.grams === 100 ? '1日の目安に対する割合' : '1食分と100g'],
@@ -236,8 +212,18 @@ export function foodOgCard(d: FoodPageData): { card: OgCard; alt: string } {
   }
 }
 
-// パンくず。「食品を調べる」は、はじめのページ（/）なので、サイトの名前のすぐ下に食品のページ
-export const foodPageCrumbs = (name: string) => [{ name: SITE_NAME, path: '/' }, { name }]
+// パンくず：モグシル › 食品のカロリー・栄養（一覧）› 食品の名前
+export const foodPageCrumbs = (name: string) => [{ name: SITE_NAME, path: '/' }, { name: FOODS_INDEX_NAME, path: FOODS_PAGES_PATH }, { name }]
+
+// 一覧のページの中の、種類ごとの場所（/foods/#group-06）
+const groupAnchor = (group: string) => `group-${group}`
+
+// 同じ種類の食品（一覧の並びで、この食品のあとに続くものから。最後まで行ったら、先頭にもどる）
+export function nearFoodPages(d: FoodPageData, all: FoodPageData[], max = NEAR_MAX): FoodPageData[] {
+  const group = all.filter((o) => foodPageGroup(o.food) === foodPageGroup(d.food))
+  const at = group.indexOf(d)
+  return [...group.slice(at + 1), ...group.slice(0, Math.max(at, 0))].filter((o) => o !== d).slice(0, max)
+}
 
 // アプリへのボタン
 const CALC_LABEL = '食べた量で計算する'
@@ -328,7 +314,8 @@ function NutrientTable({ d }: { d: FoodPageData }) {
   )
 }
 
-export function FoodPage({ data: d, others }: { data: FoodPageData; others: FoodPageData[] }) {
+// others：同じ種類の食品（nearFoodPages）。total：食品のページの数（一覧へのリンクに書く）
+export function FoodPage({ data: d, others, total }: { data: FoodPageData; others: FoodPageData[]; total: number }) {
   const { food } = d
   const rows = rowsByKey(d.groups)
   const tiles: { key: NutrientKey; label: string }[] = [
@@ -347,9 +334,9 @@ export function FoodPage({ data: d, others }: { data: FoodPageData; others: Food
         <header className={`${CARD} flex flex-col gap-4 sm:flex-row sm:items-center`}>
           <img src={foodImage(food)} alt="" width={144} height={144} className="h-28 w-28 shrink-0 self-center sm:h-36 sm:w-36" />
           <div className="min-w-0 space-y-2">
-            <p className="text-xs font-bold text-coral-ink">食材・{FOOD_GROUP_LABEL[food.group]}</p>
+            <p className="text-xs font-bold text-coral-ink">{kindLabel(food)}</p>
             <h1 className="text-2xl leading-snug font-bold">
-              {food.displayName}
+              {!d.lead.text.includes(food.displayName) && food.displayName}
               <span className="inline-block">{d.lead.text}の</span>
               <span className="inline-block">カロリーと{d.focus.label}</span>
             </h1>
@@ -527,11 +514,11 @@ export function FoodPage({ data: d, others }: { data: FoodPageData; others: Food
           </section>
         )}
 
-        {others.length > 0 && (
-          <nav className={CARD} aria-labelledby="other-foods">
-            <h2 id="other-foods" className="mb-2 text-base font-bold">
-              ほかの定番の食品
-            </h2>
+        <nav className={CARD} aria-labelledby="other-foods">
+          <h2 id="other-foods" className="mb-2 text-base font-bold">
+            同じ種類<span className="inline-block">（{FOOD_GROUP_LABEL[foodPageGroup(food)]}）の食品</span>
+          </h2>
+          {others.length > 0 && (
             <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
               {others.map((o) => (
                 <li key={o.food.id}>
@@ -541,9 +528,119 @@ export function FoodPage({ data: d, others }: { data: FoodPageData; others: Food
                 </li>
               ))}
             </ul>
-          </nav>
-        )}
+          )}
+          <p className="mt-1 text-sm">
+            <a href={`${FOODS_PAGES_PATH}#${groupAnchor(foodPageGroup(food))}`} className={`${LINK} inline-flex min-h-11 items-center`}>
+              食品の一覧（{total}品）を見る
+            </a>
+          </p>
+        </nav>
       </article>
+    </StaticLayout>
+  )
+}
+
+// ---- 食品の一覧（/foods/） ----
+// 食品のページを、種類（成分表の食品群）ごとに並べる。名前の横に、タイトルで先に答える量とカロリーを書く。
+// ここにない食品は、「食品を調べる」（はじめのページ）で名前からさがす
+
+export const FOODS_INDEX_HEADING = '食品のカロリー・栄養の一覧'
+// 一覧のページから、はじめのページ（名前でさがす）へのボタン
+const SEARCH_LABEL = '食品を名前でさがす'
+
+export type FoodGroupSection = { group: string; label: string; foods: FoodPageData[] }
+
+// 種類ごとに分ける。種類の並びも、種類の中の並びも、routes.ts の FOOD_PAGE_IDS の順
+export function foodGroupSections(foods: FoodPageData[]): FoodGroupSection[] {
+  const sections: FoodGroupSection[] = []
+  for (const d of foods) {
+    const group = foodPageGroup(d.food)
+    const section = sections.find((x) => x.group === group)
+    if (section) section.foods.push(d)
+    else sections.push({ group, label: FOOD_GROUP_LABEL[group], foods: [d] })
+  }
+  return sections
+}
+
+export const foodsIndexTitle = (foods: FoodPageData[]) => `食品のカロリー・栄養成分の一覧（${foods.length}品）｜${SITE_NAME}`
+
+export const foodsIndexDescription = (foods: FoodPageData[]) =>
+  `ごはん・パン・肉・魚・野菜・果物・調味料など、よく使う食品${foods.length}品のカロリーと栄養成分の一覧です。食品ごとに、1食分と100gのカロリー、たんぱく質・脂質・炭水化物、ビタミン・ミネラルなど${NUTRIENT_COUNT}成分の量と、1日の目安に対する割合を見られます。`
+
+export function foodsIndexOgCard(foods: FoodPageData[]): { card: OgCard; alt: string } {
+  return {
+    card: {
+      title: 'よく使う食品のカロリー・栄養',
+      sub: `${foods.length}品を、1食分と100gで。${NUTRIENT_COUNT}成分の量と1日の目安に対する割合`,
+      chips: ['ごはん', '食パン', '卵', '納豆', '鶏むね肉', '鮭', 'キャベツ', 'バナナ', '牛乳'],
+      icons: ['01', '10', '11', '04', '06', '07'].map((group) => `/illustrations/food-group/${group}.svg`),
+    },
+    alt: `${FOODS_INDEX_HEADING}。よく使う食品${foods.length}品の、1食分と100gのカロリーと栄養成分`,
+  }
+}
+
+export const foodsIndexCrumbs = () => [{ name: SITE_NAME, path: '/' }, { name: FOODS_INDEX_NAME }]
+
+export function FoodsIndexPage({ foods, allFoods }: { foods: FoodPageData[]; allFoods: number }) {
+  const sections = foodGroupSections(foods)
+  return (
+    <StaticLayout section="foods" cta={{ href: VIEW_PATH.foods, label: SEARCH_LABEL }} crumbs={foodsIndexCrumbs()}>
+      <div className="space-y-4">
+        <header className={`${CARD} space-y-3`}>
+          <h1 className="text-2xl leading-snug font-bold">
+            食品のカロリー・<span className="inline-block">栄養の一覧</span>
+            <span className="inline-block">（{foods.length}品）</span>
+          </h1>
+          <p className="text-sm leading-relaxed">
+            ごはん・パン・肉・魚・野菜・果物・調味料など、よく使う食品{foods.length}品のカロリーと栄養成分を、1食分と100gでまとめました。食品の名前から、{NUTRIENT_COUNT}
+            成分の量と、1日の目安に対する割合を見られます。名前の横は、その量でのカロリーです。
+          </p>
+          <p>
+            <a href={VIEW_PATH.foods} className={BUTTON}>
+              {SEARCH_LABEL}
+            </a>
+          </p>
+          <p className="text-xs leading-relaxed text-ink-soft">
+            ここにない食品も、名前でさがすと同じように見られます（食材{allFoods.toLocaleString('ja-JP')}品と、料理、コンビニ・外食チェーン・メーカーの商品）。
+          </p>
+          <nav aria-label="食品の種類">
+            <ul className="flex flex-wrap gap-2">
+              {sections.map((x) => (
+                <li key={x.group}>
+                  <a href={`#${groupAnchor(x.group)}`} className={JUMP}>
+                    {x.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </header>
+
+        {sections.map((x) => (
+          <section key={x.group} className={CARD} aria-labelledby={groupAnchor(x.group)}>
+            <h2 id={groupAnchor(x.group)} className="mb-2 scroll-mt-4 text-lg font-bold">
+              {x.label}
+              <span className="text-sm font-normal text-ink-soft">（{x.foods.length}品）</span>
+            </h2>
+            <ul className="grid gap-x-6 text-sm sm:grid-cols-2">
+              {x.foods.map((d) => (
+                <li key={d.food.id} className="flex min-h-11 flex-wrap items-center justify-between gap-x-3 border-t border-ink/5">
+                  <a href={d.path} className={LINK}>
+                    {d.food.displayName}
+                  </a>
+                  <span className="ml-auto text-right text-xs whitespace-nowrap text-ink-soft tabular-nums">
+                    {d.lead.text} {d.lead.kcal} kcal
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+
+        <p className="px-1 text-xs leading-relaxed text-ink-soft">
+          出典は、文部科学省「日本食品標準成分表（八訂）増補2023年」です。量は、ふだん1回に食べる量の目安（1個・1枚・茶わん1杯など）か、100gです。品種や季節、作り方で変わるので、目安として見てください。
+        </p>
+      </div>
     </StaticLayout>
   )
 }

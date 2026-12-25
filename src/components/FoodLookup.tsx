@@ -5,7 +5,7 @@ import { itemTotals, type Catalog } from '../domain/nutrition'
 import { nutrientFromQuery } from '../domain/nutrientWords'
 import { RANKING_NUTRIENTS } from '../domain/ranking'
 import type { NutrientKey } from '../domain/types'
-import { foodPagePath, rankingAppPath, VIEW_META } from '../routes'
+import { foodPagePath, FOODS_PAGES_PATH, rankingAppPath, VIEW_META } from '../routes'
 import type { RecentLookup } from '../store/useAppStore'
 import { inAppLink } from './inAppLink'
 import { UiIcon } from './UiIcon'
@@ -617,7 +617,13 @@ export function FoodLookup({
           )}
           {index.staples.length > 0 && (
             <section aria-label="定番の食品" className="space-y-1.5">
-              <h2 className={SECTION_TITLE}>定番の食品</h2>
+              <div className="flex items-center justify-between gap-2">
+                <h2 className={SECTION_TITLE}>定番の食品</h2>
+                {/* 食品の一覧（/foods/。読みもののページ）へ。よく使う食品 約300品を、種類ごとに見られる */}
+                <a href={FOODS_PAGES_PATH} className="flex min-h-11 items-center px-2 text-xs text-ink-soft underline underline-offset-2 lg:min-h-8">
+                  食品の一覧
+                </a>
+              </div>
               <QuickChips cards={index.staples} onOpen={onOpen} />
             </section>
           )}

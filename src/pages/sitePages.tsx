@@ -7,6 +7,8 @@ import {
   ABOUT_PATH,
   DISHES_INDEX_PATH,
   FOOD_SLUG,
+  FOODS_INDEX_NAME,
+  FOODS_PAGES_PATH,
   MENU_PAGES,
   MENUS_INDEX_PATH,
   menuPagePath,
@@ -18,6 +20,7 @@ import {
   SITE_ALT_NAMES,
   SITE_NAME,
   SITE_URL,
+  STAPLE_FOOD_IDS,
   VIEW_META,
   VIEW_PATH,
   type View,
@@ -42,7 +45,20 @@ import {
 import { FOODS_DATA_PATH } from '../data/dataPaths'
 import { OPERATOR_NAME, OPERATOR_URL } from '../site'
 import { ABOUT_DESCRIPTION, ABOUT_HEADING, ABOUT_OG, AboutPage, ABOUT_TITLE } from './aboutPage'
-import { foodOgCard, FoodPage, foodPageCrumbs, foodPageDescription, foodPagesFor, foodPageTitle } from './foodPages'
+import {
+  foodOgCard,
+  FoodPage,
+  foodPageCrumbs,
+  foodPageDescription,
+  foodPagesFor,
+  foodPageTitle,
+  foodsIndexCrumbs,
+  foodsIndexDescription,
+  foodsIndexOgCard,
+  FoodsIndexPage,
+  foodsIndexTitle,
+  nearFoodPages,
+} from './foodPages'
 import { menuGenreDescription, menuGenreOgCard, menuGenreTitle, MenuGenrePage, MenusIndexPage, menusFor, menusIndexOgCard, menusIndexTitle, planMenus } from './menuPages'
 import { NUTRIENT_COPY } from './nutrientCopy'
 import {
@@ -110,6 +126,8 @@ const WEBSITE_JSON_LD = {
 const BACK_RELOAD_SCRIPT = '/back-reload.js'
 // 料理の一覧のページが読むプログラム（public/dish-index.js）。名前の検索・しぼりこみ・並べかえ
 const DISH_INDEX_SCRIPT = '/dish-index.js'
+// 食品の一覧のページが読むプログラム（public/foods-index.js）。このアドレスがアプリの「食品を調べる」だったころのリンク（/foods/#food=…）を、はじめのページへ送る
+const FOODS_INDEX_SCRIPT = '/foods-index.js'
 
 const og = (name: string, made: { card: OgCard; alt: string }): SitePage['og'] => ({ path: `/og/${name}.png`, ...made })
 
@@ -160,21 +178,35 @@ export function buildSitePages({ catalog, prices }: { catalog: Catalog; prices: 
   const menuGroups = MENU_PAGES.map((page) => ({ page, plans: planMenus(menusFor(page), catalog) })).filter((g) => g.plans.length > 0)
   // 献立の例のページから、作り方のページがある料理へリンクする（読む人にも検索エンジンにも、料理のページへの道がふえる）
   const dishPaths = new Map(dishes.map((d) => [d.dish.id, d.path]))
-  // 定番の食品のページ。「食品を調べる」の最初の HTML からも、ふつうのリンクでつなぐ
+  // 食品のページ（約300品）と、その一覧。「食品を調べる」の最初の HTML からは、定番の12品と一覧へ、ふつうのリンクでつなぐ
+  // （300品ぜんぶは入れない。はじめのページの HTML を軽いままにする。ほかの食品へは、一覧と、食品のページどうしのリンクで行ける）
   const foods = foodPagesFor(catalog, dishes)
-  const foodLinks = foods.map((d) => ({ name: `${d.food.displayName}のカロリー・栄養`, path: d.path }))
+  const foodLinks = [
+    ...STAPLE_FOOD_IDS.flatMap((id) => foods.find((d) => d.food.id === id) ?? []).map((d) => ({ name: `${d.food.displayName}のカロリー・栄養`, path: d.path })),
+    { name: `${FOODS_INDEX_NAME}の一覧（${foods.length}品）`, path: FOODS_PAGES_PATH },
+  ]
 
   const pages: SitePage[] = [
     // はじめのページ（/）は食品の検索（2026-12 の見直し）。栄養バランスは /balance/
     // 検索に最初に使う食材のデータは、プログラムを待たずに読みはじめる（遅い回線で、結果が出るまでを短くする。src/data/catalog.ts）
     { ...appPage('foods', [...foodLinks, ...TOP_LINKS]), jsonLd: [WEBSITE_JSON_LD], og: og('top', TOP_OG), preload: [FOODS_DATA_PATH] },
     appPage('menu', TOP_LINKS),
+    {
+      path: FOODS_PAGES_PATH,
+      title: foodsIndexTitle(foods),
+      description: foodsIndexDescription(foods),
+      kind: 'static' as const,
+      body: html(<FoodsIndexPage foods={foods} allFoods={catalog.foods.size} />),
+      crumbs: foodsIndexCrumbs(),
+      og: og('foods', foodsIndexOgCard(foods)),
+      script: FOODS_INDEX_SCRIPT,
+    },
     ...foods.map((d) => ({
       path: d.path,
       title: foodPageTitle(d),
       description: foodPageDescription(d),
       kind: 'static' as const,
-      body: html(<FoodPage data={d} others={foods.filter((o) => o !== d)} />),
+      body: html(<FoodPage data={d} others={nearFoodPages(d, foods)} total={foods.length} />),
       crumbs: foodPageCrumbs(d.food.displayName),
       og: og(`foods-${FOOD_SLUG[d.food.id]}`, foodOgCard(d)),
       script: BACK_RELOAD_SCRIPT,
