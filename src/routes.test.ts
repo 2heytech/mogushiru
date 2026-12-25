@@ -12,6 +12,7 @@ import {
   dishAppPath,
   dishTabFromParam,
   FOOD_PAGE_IDS,
+  STAPLE_FOOD_IDS,
   FOOD_SLUG,
   foodAddPath,
   foodAppPath,
@@ -25,7 +26,6 @@ import {
   MENU_PAGES,
   menuScreenFromState,
   menuScreenState,
-  movedAppPath,
   NUTRIENT_SLUG,
   nutrientFromSlug,
   nutrientPagePath,
@@ -35,6 +35,7 @@ import {
   viewFromLocation,
   withoutAppLinkParam,
 } from './routes'
+import { FOOD_PAGES } from './foodSlugs'
 
 describe('画面の URL', () => {
   it('パスから画面を決める（最後の / はあってもなくてもよい）', () => {
@@ -77,14 +78,6 @@ describe('画面の URL', () => {
     expect(legacyRedirect('/', '#food=04046')).toBeNull()
     // /balance/ では直さない
     expect(legacyRedirect('/balance/', '#menu=washoku')).toBeNull()
-  })
-
-  it('以前の「食品を調べる」（/foods/）は、はじめのページへ送る。食品のページ（/foods/natto/）は送らない', () => {
-    expect(movedAppPath('/foods/')).toBe('/')
-    expect(movedAppPath('/foods')).toBe('/')
-    expect(movedAppPath('/foods/natto/')).toBeNull()
-    expect(movedAppPath('/')).toBeNull()
-    expect(movedAppPath('/balance/')).toBeNull()
   })
 
   it('古い # のリンク（/#ranking など）も開け、アドレス欄を新しい URL に直す', () => {
@@ -198,7 +191,7 @@ describe('食材をくらべる窓の URL', () => {
     expect(url).toBe('/#compare=11275,11076')
     const hash = url.slice(url.indexOf('#'))
     expect(viewFromLocation('/', hash)).toBe('foods')
-    // 以前の /foods/#compare=… も（サーバーが / へ送り、# はブラウザが引きつぐ）
+    // 以前の /foods/#compare=… は、食品の一覧のページ（/foods/）の小さなプログラム（public/foods-index.js）が /#compare=… へ送る
     expect(viewFromLocation('/foods/', hash)).toBe('foods')
     expect(hasAppLinkHash(hash)).toBe(true)
     expect(compareIdsFromParam(appLinkParam('compare', '', hash))).toEqual(['11275', '11076'])
@@ -214,16 +207,37 @@ describe('食材をくらべる窓の URL', () => {
 })
 
 describe('食品のページの URL', () => {
-  it('定番の12食品に、重ならない URL がある（/foods/natto/ など）。並びは「定番の食品」の順', () => {
-    expect(FOOD_PAGE_IDS).toEqual(['01088', '01026', '12004', '04046', '13003', '13025', '07107', '11220', '10134', '04032', '06263', '02006'])
+  it('食品のページには、重ならない URL がある（/foods/natto/ など）。はじめの12品は「定番の食品」', () => {
+    expect(FOOD_PAGE_IDS.length).toBe(FOOD_PAGES.length)
+    expect(FOOD_PAGE_IDS.length).toBeGreaterThanOrEqual(300)
+    expect(new Set(FOOD_PAGE_IDS).size).toBe(FOOD_PAGE_IDS.length)
     const paths = FOOD_PAGE_IDS.map(foodPagePath)
-    expect(new Set(paths).size).toBe(12)
-    for (const path of paths) expect(path).toMatch(/^\/foods\/[a-z-]+\/$/)
+    expect(new Set(paths).size).toBe(FOOD_PAGE_IDS.length)
+    for (const path of paths) expect(path).toMatch(/^\/foods\/[a-z0-9]+(-[a-z0-9]+)*\/$/)
+    for (const id of FOOD_PAGE_IDS) expect(id).toMatch(/^\d{5}$/)
     expect(foodPagePath('04046')).toBe('/foods/natto/')
     expect(foodPagePath('11220')).toBe('/foods/chicken-breast/')
     // ページのない食品
     expect(foodPagePath('04047')).toBeNull()
     expect(Object.keys(FOOD_SLUG).sort()).toEqual([...FOOD_PAGE_IDS].sort())
+  })
+
+  it('定番の12食品（トップの「定番の食品」）には、どれも食品のページがある。公開ずみの URL は変えない', () => {
+    expect(STAPLE_FOOD_IDS).toEqual(['01088', '01026', '12004', '04046', '13003', '13025', '07107', '11220', '10134', '04032', '06263', '02006'])
+    expect(STAPLE_FOOD_IDS.map(foodPagePath)).toEqual([
+      '/foods/rice/',
+      '/foods/bread/',
+      '/foods/egg/',
+      '/foods/natto/',
+      '/foods/milk/',
+      '/foods/yogurt/',
+      '/foods/banana/',
+      '/foods/chicken-breast/',
+      '/foods/salmon/',
+      '/foods/tofu/',
+      '/foods/broccoli/',
+      '/foods/sweet-potato/',
+    ])
   })
 
   it('URL から食品番号に戻せる。アプリでは「食品を調べる」の画面（その食品の栄養素の窓をひらいているあいだのアドレス）', () => {

@@ -1,4 +1,4 @@
-import { ABOUT_PATH, READING_LINKS } from '../routes'
+import { ABOUT_PATH, FOODS_INDEX_NAME, FOODS_PAGES_PATH, READING_LINKS } from '../routes'
 import { OperatorLink } from './OperatorLink'
 
 const LINK = 'font-bold text-coral-ink underline decoration-coral/60 underline-offset-2'
@@ -27,6 +27,10 @@ export function SiteFooter() {
         </div>
       </details>
       <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+        {/* 食品の一覧（/foods/）。食品のページ（約300品）への入口。上のメニューには置かず、ここと、食品のページのパンくずからつなぐ */}
+        <a href={FOODS_PAGES_PATH} className={LINK}>
+          {FOODS_INDEX_NAME}
+        </a>
         {READING_LINKS.map((l) => (
           <a key={l.key} href={l.path} className={LINK}>
             {l.name}

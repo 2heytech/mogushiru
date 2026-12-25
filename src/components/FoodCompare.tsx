@@ -3,7 +3,7 @@ import { COMPARE_BASIS_LABEL, COMPARE_MAX, compareNotes, compareTable, nearFoods
 import type { Catalog } from '../domain/nutrition'
 import { FOOD_GROUP_LABEL } from '../domain/ranking'
 import type { Food, NutrientKey } from '../domain/types'
-import { compareAppPath, FOOD_PAGE_IDS } from '../routes'
+import { compareAppPath, STAPLE_FOOD_IDS } from '../routes'
 import { foodImage } from './illustration'
 import { nutrientInfo } from './labels'
 import { foodLookupGroups, searchFoods } from './lookupCards'
@@ -121,7 +121,7 @@ export function FoodCompare({
   const near = useMemo(() => (foods[0] ? nearFoods(foods[0], catalog.foods.values()) : null), [foods, catalog])
   const notShown = (f: Food) => !shownIds.includes(f.id)
   // まだ1つも選んでいないときは、定番の食材から
-  const staples = useMemo(() => FOOD_PAGE_IDS.flatMap((id) => catalog.foods.get(id) ?? []), [catalog])
+  const staples = useMemo(() => STAPLE_FOOD_IDS.flatMap((id) => catalog.foods.get(id) ?? []), [catalog])
 
   // 名前でさがして足す。文字を打つたびに作り直さないよう、候補のもとは1回だけ作る
   const groups = useMemo(() => foodLookupGroups(catalog), [catalog])
