@@ -397,7 +397,10 @@ export function searchLookup(index: LookupIndex, query: string): LookupResult {
   // のばし棒・小さい字で書いたもの（「ぎょーざ」は市販品の「ギョーザ」だけ）や、見つかったものが少ないとき（「ラメン」）は、ゆるい読みで見つかるほかの種類を足す。
   // 見つかったものが少なければ、言葉を2つに分けて見つかる食材・料理を足す（「おにぎり鮭」は市販品の「おにぎりサケ」だけなので、料理の「鮭おにぎり」）
   const missing = (more: Ranked[] | undefined) => more?.filter((s) => !found.some((f) => f.kind === s.kind)) ?? []
-  if (found.length > 0 && found.length < LOOKUP_KINDS.length && (hasLooseSpelling(query) || hitCount(found) <= FEW_HITS)) found = merge(found, missing(run(index, parseLookupQuery(query, 'loose')!)))
+  // 少ないかどうかは、食材と料理の数で見る。市販品は毎月の取り直しで数が変わり、「ラメン」で市販品が1つふえただけで料理のラーメンが出なくなったため（2027-01）。
+  // 店の名前だけのとき（「まっく」）は、その店の商品も数える（ゆるい読みで まくわうり を足さない）
+  const counted = storeOf(query.trim()) ? found : found.filter((s) => s.kind !== 'product')
+  if (found.length > 0 && found.length < LOOKUP_KINDS.length && (hasLooseSpelling(query) || hitCount(counted) <= FEW_HITS)) found = merge(found, missing(run(index, parseLookupQuery(query, 'loose')!)))
   if (found.length > 0 && hitCount(found) <= FEW_HITS) found = merge(found, missing(bestSplit(index, query)?.found.filter((s) => s.kind !== 'product')))
   const plain = withoutNoiseSuffix(query)
   const noNo = withoutNo(plain ?? query)
