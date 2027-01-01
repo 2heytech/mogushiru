@@ -289,7 +289,7 @@ const FIRST_IDEAL_MENUS: IdealMenu[] = [
     point: 'お昼はおにぎり2個とサラダに、ヨーグルトとキウイを足す。朝と晩の料理で魚・大豆・青菜をとる',
     slots: {
       breakfast: ['rice', 'ready-natto', 'yasai-tomato'],
-      lunch: ['product:seven-040313', 'product:seven-040302', 'product:seven-105215', 'sweets-yogurt-sweet', 'fruit-kiwi'],
+      lunch: ['product:seven-040313', 'product:seven-041249', 'product:seven-105215', 'sweets-yogurt-sweet', 'fruit-kiwi'],
       dinner: ['rice', 'grilled-mackerel', 'ohitashi-komatsuna', 'nimame'],
       other: ['sweets-mixed-nuts'],
     },
