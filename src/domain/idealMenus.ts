@@ -320,7 +320,7 @@ const FIRST_IDEAL_MENUS: IdealMenu[] = [
     point: 'お昼はサンドイッチと蒸し鶏のサラダに、ヨーグルトとバナナを足す。朝と晩の料理で大豆・魚・野菜をとる',
     slots: {
       breakfast: ['genmai-rice', 'ready-natto', 'yasai-tomato'],
-      lunch: ['product:lawson-1532664_1996', 'product:lawson-1530052_1996', 'sweets-yogurt-sweet', 'banana'],
+      lunch: ['product:lawson-1532664_1996', 'product:lawson-1535306_1996', 'sweets-yogurt-sweet', 'banana'],
       dinner: ['rice', 'grilled-salmon', 'hiyayakko', 'yasai-kabocha-ni'],
       other: ['sweets-mixed-nuts', 'mikan'],
     },

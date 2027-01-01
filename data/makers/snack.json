@@ -147,22 +147,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-uha-snack-sn99",
-   "name": "おさつどきっ　モスシェイクコーヒー風味 55g",
-   "maker": "UHA味覚糖",
-   "category": "snack",
-   "url": "https://www.uha-mikakuto.co.jp/catalog/snack/sn99.html",
-   "basis": "1製品55gあたり",
-   "servingAmount": 55,
-   "servingUnit": "g",
-   "energyKcal": 271.0,
-   "protein": 1.2,
-   "fat": 12.9,
-   "carb": 38.4,
-   "salt": 0.08,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-uha-snack-sn02",
    "name": "おさつどきっ　塩バター 65g",
    "maker": "UHA味覚糖",
@@ -408,22 +392,6 @@
    "maker": "UHA味覚糖",
    "category": "snack",
    "url": "https://www.uha-mikakuto.co.jp/catalog/softcandy/pu325.html",
-   "basis": "1粒5.0gあたり",
-   "servingAmount": 5,
-   "servingUnit": "g",
-   "energyKcal": 19.0,
-   "protein": 0.1,
-   "fat": 0.3,
-   "carb": 4.2,
-   "salt": 0.001,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-uha-softcandy-pu324",
-   "name": "ぷっちょ袋　サッカー日本代表カード　ソーダ味 36g（個装紙込み）",
-   "maker": "UHA味覚糖",
-   "category": "snack",
-   "url": "https://www.uha-mikakuto.co.jp/catalog/softcandy/pu324.html",
    "basis": "1粒5.0gあたり",
    "servingAmount": 5,
    "servingUnit": "g",
@@ -686,22 +654,6 @@
    "protein": 0.4,
    "fat": 0.0,
    "carb": 33.6,
-   "salt": 0.02,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-uha-gummy-gu316",
-   "name": "コロロ　スイカ 40g",
-   "maker": "UHA味覚糖",
-   "category": "snack",
-   "url": "https://www.uha-mikakuto.co.jp/catalog/gummy/gu316.html",
-   "basis": "1製品40gあたり",
-   "servingAmount": 40,
-   "servingUnit": "g",
-   "energyKcal": 109.0,
-   "protein": 0.4,
-   "fat": 0.0,
-   "carb": 27.9,
    "salt": 0.02,
    "fetchedAt": "2026-10-14"
   },
@@ -1162,12 +1114,12 @@
    "basis": "1製品40gあたり",
    "servingAmount": 40,
    "servingUnit": "g",
-   "energyKcal": 135.0,
-   "protein": 3.7,
+   "energyKcal": 134.0,
+   "protein": 3.9,
    "fat": 0.0,
-   "carb": 32.1,
+   "carb": 31.7,
    "salt": 0.03,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-uha-other-ot009",
@@ -4996,23 +4948,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901360368792",
-   "name": "アルフォートバニラホワイトチョコ 126g（個装紙込み）",
-   "maker": "ブルボン",
-   "category": "snack",
-   "url": "https://www.bourbon.co.jp/product/detail/36879.html",
-   "basis": "1枚（標準10.1g）当り",
-   "servingAmount": 10.1,
-   "servingUnit": "g",
-   "energyKcal": 54.0,
-   "protein": 0.6,
-   "fat": 3.1,
-   "carb": 6.1,
-   "salt": 0.06,
-   "fiber": 0.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901360353606",
    "name": "アルフォートミニチョコレート 12個",
    "maker": "ブルボン",
@@ -5163,23 +5098,6 @@
    "carb": 30.3,
    "salt": 0.6,
    "fiber": 0.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901360366422",
-   "name": "アーモンドラッシュ 1枚",
-   "maker": "ブルボン",
-   "category": "snack",
-   "url": "https://www.bourbon.co.jp/product/detail/36642.html",
-   "basis": "1枚（標準33g）当り",
-   "servingAmount": 33,
-   "servingUnit": "g",
-   "energyKcal": 198.0,
-   "protein": 4.9,
-   "fat": 15.0,
-   "carb": 11.9,
-   "salt": 0.04,
-   "fiber": 2.3,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -5656,23 +5574,6 @@
    "carb": 2.7,
    "salt": 0.05,
    "fiber": 0.04,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901360368587",
-   "name": "チーズおかきジェノベーゼ風味 76g（個装紙込み）",
-   "maker": "ブルボン",
-   "category": "snack",
-   "url": "https://www.bourbon.co.jp/product/detail/36858.html",
-   "basis": "1枚（標準3.8g）当り",
-   "servingAmount": 3.8,
-   "servingUnit": "g",
-   "energyKcal": 17.0,
-   "protein": 0.3,
-   "fat": 0.5,
-   "carb": 2.8,
-   "salt": 0.07,
-   "fiber": 0.02,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -6503,23 +6404,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901360368594",
-   "name": "ミニカマンベールチーズおかきジェノベーゼ風味ＣＨ 26ｇ",
-   "maker": "ブルボン",
-   "category": "snack",
-   "url": "https://www.bourbon.co.jp/product/detail/36859.html",
-   "basis": "1袋（26g）当り",
-   "servingAmount": 26,
-   "servingUnit": "g",
-   "energyKcal": 120.0,
-   "protein": 2.1,
-   "fat": 4.1,
-   "carb": 18.7,
-   "salt": 0.5,
-   "fiber": 0.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901360344505",
    "name": "ミニチーズおかきCH 28g",
    "maker": "ブルボン",
@@ -6976,23 +6860,6 @@
    "carb": 20.6,
    "salt": 0.2,
    "fiber": 1.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901360368631",
-   "name": "羽衣あられ香るしょうが味 33g",
-   "maker": "ブルボン",
-   "category": "snack",
-   "url": "https://www.bourbon.co.jp/product/detail/36863.html",
-   "basis": "1袋（33g）当り",
-   "servingAmount": 33,
-   "servingUnit": "g",
-   "energyKcal": 137.0,
-   "protein": 2.0,
-   "fat": 2.0,
-   "carb": 27.9,
-   "salt": 0.7,
-   "fiber": 0.3,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -9944,20 +9811,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-lotte-gum-48-detail19",
-   "name": "ドナ 9枚",
-   "maker": "ロッテ",
-   "category": "snack",
-   "url": "https://www.lotte.co.jp/products/catalogue/gum/48/detail19.html",
-   "basis": "1パック（9枚）当り",
-   "energyKcal": 80.0,
-   "protein": 0.0,
-   "fat": 0.0,
-   "carb": 20.1,
-   "salt": 0.004,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-lotte-gum-17-detail03",
    "name": "ドラえもんフーセンガム 5枚",
    "maker": "ロッテ",
@@ -10691,34 +10544,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-sanko-8752",
-   "name": "お米レシピ あまくちの醤油味（44g）",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/8752/",
-   "basis": "1袋当たり",
-   "energyKcal": 274.0,
-   "protein": 1.4,
-   "fat": 20.8,
-   "carb": 20.4,
-   "salt": 0.79,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-sanko-8751",
-   "name": "お米レシピ こだわりの塩味（44g）",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/8751/",
-   "basis": "1袋当たり",
-   "energyKcal": 270.0,
-   "protein": 1.2,
-   "fat": 20.6,
-   "carb": 19.9,
-   "salt": 0.79,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-sanko-5100",
    "name": "じゃこ気分（24枚）",
    "maker": "三幸製菓",
@@ -10780,34 +10605,6 @@
    "carb": 68.5,
    "salt": 1.75,
    "fiber": 0.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-sanko-8066",
-   "name": "もちきゅあ　いちご大福風味（40g）",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/8066/",
-   "basis": "1袋当たり",
-   "energyKcal": 127.0,
-   "protein": 0.0,
-   "fat": 0.1,
-   "carb": 31.5,
-   "salt": 0.09,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-sanko-8065",
-   "name": "もちきゅあ　みたらし団子味（40g）",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/8065/",
-   "basis": "1袋当たり",
-   "energyKcal": 125.0,
-   "protein": 0.4,
-   "fat": 0.1,
-   "carb": 30.7,
-   "salt": 0.76,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -10933,20 +10730,6 @@
    "fat": 0.5,
    "carb": 33.0,
    "salt": 0.61,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-sanko-8679",
-   "name": "ママのイチオシ（108g（5袋詰））",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/8679/",
-   "basis": "1個装当たり",
-   "energyKcal": 105.0,
-   "protein": 3.0,
-   "fat": 4.6,
-   "carb": 12.9,
-   "salt": 0.23,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11093,20 +10876,6 @@
    "fat": 10.9,
    "carb": 39.2,
    "salt": 1.26,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-sanko-9546",
-   "name": "三幸の柿の種　よしもとカレー風味（93g（5袋詰））",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/9546/",
-   "basis": "1個装当たり",
-   "energyKcal": 95.0,
-   "protein": 3.0,
-   "fat": 4.9,
-   "carb": 9.7,
-   "salt": 0.3,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11319,22 +11088,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-sanko-9123",
-   "name": "香り揚げ　えびしお味（14本）",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/9123/",
-   "basis": "100g当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 547.0,
-   "protein": 3.8,
-   "fat": 31.4,
-   "carb": 62.4,
-   "salt": 2.65,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-sanko-9735",
    "name": "香り揚げ　えびしお味（60g（個装紙込み・目安本数13本））",
    "maker": "三幸製菓",
@@ -11348,22 +11101,6 @@
    "fat": 32.3,
    "carb": 62.2,
    "salt": 2.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-sanko-9122",
-   "name": "香り揚げ　甘口醤油味（14本）",
-   "maker": "三幸製菓",
-   "category": "snack",
-   "url": "https://www.sanko-seika.co.jp/product/item/9122/",
-   "basis": "100g当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 490.0,
-   "protein": 3.7,
-   "fat": 22.3,
-   "carb": 68.6,
-   "salt": 1.9,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11408,20 +11145,6 @@
    "fat": 4.7,
    "carb": 6.2,
    "salt": 0.016,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902555264875",
-   "name": "１本アンパンマンペロペロチョコ",
-   "maker": "不二家",
-   "category": "snack",
-   "url": "https://www.fujiya-peko.co.jp/sweets/item/16036.html",
-   "basis": "1本当たり",
-   "energyKcal": 71.0,
-   "protein": 0.8,
-   "fat": 4.8,
-   "carb": 6.1,
-   "salt": 0.017,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11690,22 +11413,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902555269429",
-   "name": "１２個ショコラウェファース（熟成蜜芋）袋",
-   "maker": "不二家",
-   "category": "snack",
-   "url": "https://www.fujiya-peko.co.jp/sweets/item/26942.html",
-   "basis": "1個（標準5.3g）当たり",
-   "servingAmount": 5.3,
-   "servingUnit": "g",
-   "energyKcal": 29.0,
-   "protein": 0.3,
-   "fat": 1.8,
-   "carb": 3.0,
-   "salt": 0.011,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902555267586",
    "name": "１２本ショコラウェファース袋",
    "maker": "不二家",
@@ -11719,22 +11426,6 @@
    "fat": 2.3,
    "carb": 4.5,
    "salt": 0.014,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902555270739",
-   "name": "１２枚カントリーマアム（プリン味）",
-   "maker": "不二家",
-   "category": "snack",
-   "url": "https://www.fujiya-peko.co.jp/sweets/item/27073.html",
-   "basis": "1枚（標準10g）当たり",
-   "servingAmount": 10,
-   "servingUnit": "g",
-   "energyKcal": 48.0,
-   "protein": 0.5,
-   "fat": 2.3,
-   "carb": 6.3,
-   "salt": 0.046,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11797,22 +11488,6 @@
    "fat": 2.6,
    "carb": 8.2,
    "salt": 0.035,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902555269191",
-   "name": "１３粒ミルキーチョコレート（プリン味）袋",
-   "maker": "不二家",
-   "category": "snack",
-   "url": "https://www.fujiya-peko.co.jp/sweets/item/26919.html",
-   "basis": "１粒（標準4.4g)当たり",
-   "servingAmount": 4.4,
-   "servingUnit": "g",
-   "energyKcal": 27.0,
-   "protein": 0.2,
-   "fat": 1.9,
-   "carb": 2.3,
-   "salt": 0.004,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -13435,22 +13110,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901313283325",
-   "name": "27g ほぼメシ とり釜めし風味のおこげせん",
-   "maker": "亀田製菓",
-   "category": "snack",
-   "url": "https://www.kamedaseika.co.jp/product/2215/",
-   "basis": "1袋(27g)当たり",
-   "servingAmount": 27,
-   "servingUnit": "g",
-   "energyKcal": 102.0,
-   "protein": 2.2,
-   "fat": 0.3,
-   "carb": 22.7,
-   "salt": 0.53,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901313207734",
    "name": "28g ハッピーターン",
    "maker": "亀田製菓",
@@ -13480,22 +13139,6 @@
    "fat": 7.8,
    "carb": 19.4,
    "salt": 1.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901313282274",
-   "name": "30g 超カリカリすぎるうす焼 ベーコン＆ペッパー風味",
-   "maker": "亀田製菓",
-   "category": "snack",
-   "url": "https://www.kamedaseika.co.jp/product/2216/",
-   "basis": "1袋(30g)当たり",
-   "servingAmount": 30,
-   "servingUnit": "g",
-   "energyKcal": 125.0,
-   "protein": 1.9,
-   "fat": 2.1,
-   "carb": 24.5,
-   "salt": 0.69,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -13576,22 +13219,6 @@
    "fat": 14.4,
    "carb": 18.2,
    "salt": 0.58,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901313283448",
-   "name": "35g ハッピーターン フライドポテト仕立て",
-   "maker": "亀田製菓",
-   "category": "snack",
-   "url": "https://www.kamedaseika.co.jp/product/2217/",
-   "basis": "1袋(35g)当たり",
-   "servingAmount": 35,
-   "servingUnit": "g",
-   "energyKcal": 176.0,
-   "protein": 1.5,
-   "fat": 8.5,
-   "carb": 23.4,
-   "salt": 0.75,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -13912,22 +13539,6 @@
    "fat": 4.4,
    "carb": 9.0,
    "salt": 0.29,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901313283349",
-   "name": "60g ハッピーターン フライドポテト仕立て",
-   "maker": "亀田製菓",
-   "category": "snack",
-   "url": "https://www.kamedaseika.co.jp/product/2218/",
-   "basis": "1袋(60g)当たり",
-   "servingAmount": 60,
-   "servingUnit": "g",
-   "energyKcal": 301.0,
-   "protein": 2.6,
-   "fat": 14.5,
-   "carb": 40.1,
-   "salt": 1.28,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -17652,23 +17263,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-morinagamilk-parm-10105",
-   "name": "PARM（パルム） ストロベリー＆ホワイトチョコ 80ml",
-   "maker": "森永乳業",
-   "category": "dessert",
-   "url": "https://www.morinagamilk.co.jp/products/icecream/parm/10105.html",
-   "basis": "1本（80ml）当たり",
-   "servingAmount": 80,
-   "servingUnit": "ml",
-   "containerMl": 80,
-   "energyKcal": 182.0,
-   "protein": 1.8,
-   "fat": 11.6,
-   "carb": 17.5,
-   "salt": 0.05,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-morinagamilk-variche-9538",
    "name": "Variche（バリッチェ） チョコ＆ストロベリー 110ml",
    "maker": "森永乳業",
@@ -18165,20 +17759,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902888355714",
-   "name": "チョコフレークアイスバー＜チョコ＞ 90ml",
-   "maker": "森永製菓",
-   "category": "dessert",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2021-09-0015",
-   "basis": "１本当たり",
-   "energyKcal": 254.0,
-   "protein": 2.1,
-   "fat": 15.6,
-   "carb": 26.3,
-   "salt": 0.08,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902888343766",
    "name": "バニラモナカジャンボ １５０ｍｌ",
    "maker": "森永製菓",
@@ -18275,34 +17855,6 @@
    "fat": 21.9,
    "carb": 24.2,
    "salt": 0.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888332616",
-   "name": "砕＜ＭＡＲＩＥ＆キャラメル＞ １２０ｍｌ",
-   "maker": "森永製菓",
-   "category": "dessert",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2026-08-0035",
-   "basis": "１カップ当たり",
-   "energyKcal": 247.0,
-   "protein": 2.8,
-   "fat": 14.2,
-   "carb": 27.1,
-   "salt": 0.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888329715",
-   "name": "砕＜ＭＡＲＩＥ＆ホワイトチョコ＞ １２０ｍｌ",
-   "maker": "森永製菓",
-   "category": "dessert",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2024-08-0019",
-   "basis": "１カップ当たり",
-   "energyKcal": 263.0,
-   "protein": 3.1,
-   "fat": 13.8,
-   "carb": 31.5,
-   "salt": 0.17,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -18727,22 +18279,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902888277627",
-   "name": "シールド乳酸菌タブレット ３３ｇ",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2016-08-0025",
-   "basis": "１粒（標準１．６g）当たり",
-   "servingAmount": 1.6,
-   "servingUnit": "g",
-   "energyKcal": 6.0,
-   "protein": 0.0,
-   "fat": 0.07,
-   "carb": 1.4,
-   "salt": 0.04,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902888276620",
    "name": "ダースプレミアム＜プラリネ＜アーモンド＞＞ ４６ｇ",
    "maker": "森永製菓",
@@ -19111,22 +18647,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902888276897",
-   "name": "ブラックムーンガレットサンド ６個",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2023-09-0007",
-   "basis": "１個（標準２６g）当たり",
-   "servingAmount": 26,
-   "servingUnit": "g",
-   "energyKcal": 129.0,
-   "protein": 1.5,
-   "fat": 7.0,
-   "carb": 14.9,
-   "salt": 0.08,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902888292477",
    "name": "ベイク＜ショコラ＞大袋 １０１ｇ",
    "maker": "森永製菓",
@@ -19303,22 +18823,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902888276927",
-   "name": "ミニデビルズパイ＜ココア＞ ８個",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2026-08-0003",
-   "basis": "１個（標準９．５g）当たり",
-   "servingAmount": 9.5,
-   "servingUnit": "g",
-   "energyKcal": 40.0,
-   "protein": 0.4,
-   "fat": 1.4,
-   "carb": 6.4,
-   "salt": 0.02,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902888270277",
    "name": "ミニムーンライト大袋 １２９ｇ",
    "maker": "森永製菓",
@@ -19364,22 +18868,6 @@
    "fat": 0.45,
    "carb": 3.3,
    "salt": 0.02,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888272790",
-   "name": "ミルクキャラメルクランチバー １本",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2025-08-0091",
-   "basis": "１本（標準２３．５g）当たり",
-   "servingAmount": 23.5,
-   "servingUnit": "g",
-   "energyKcal": 122.0,
-   "protein": 2.9,
-   "fat": 6.7,
-   "carb": 12.5,
-   "salt": 0.16,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -19431,22 +18919,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902888276941",
-   "name": "ムーンライト＜安納芋＞ １４枚（２枚パック×７袋）",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0005",
-   "basis": "１枚（標準８．１g）当たり",
-   "servingAmount": 8.1,
-   "servingUnit": "g",
-   "energyKcal": 43.0,
-   "protein": 0.5,
-   "fat": 2.2,
-   "carb": 5.2,
-   "salt": 0.05,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "49811353",
    "name": "ラムネ ２９ｇ",
    "maker": "森永製菓",
@@ -19459,22 +18931,6 @@
    "protein": 0.0,
    "fat": 0.34,
    "carb": 26.3,
-   "salt": 0.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "49813487",
-   "name": "ラムネ＜ブルーハワイ＞ ２７ｇ",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2024-06-0012",
-   "basis": "１本（２７g）当たり",
-   "servingAmount": 27,
-   "servingUnit": "g",
-   "energyKcal": 101.0,
-   "protein": 0.0,
-   "fat": 0.3,
-   "carb": 24.5,
    "salt": 0.0,
    "fetchedAt": "2026-10-14"
   },
@@ -19524,38 +18980,6 @@
    "fat": 2.1,
    "carb": 7.3,
    "salt": 0.09,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888277313",
-   "name": "半熟ダースストロベリーショコラ ５本",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0001",
-   "basis": "１本（標準７．７g）当たり",
-   "servingAmount": 7.7,
-   "servingUnit": "g",
-   "energyKcal": 40.0,
-   "protein": 0.5,
-   "fat": 2.4,
-   "carb": 4.0,
-   "salt": 0.015,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888277306",
-   "name": "半熟ダースミルクショコラ ５本",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0007",
-   "basis": "１本（標準７．７g）当たり",
-   "servingAmount": 7.7,
-   "servingUnit": "g",
-   "energyKcal": 41.0,
-   "protein": 0.5,
-   "fat": 2.5,
-   "carb": 4.0,
-   "salt": 0.012,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -19620,22 +19044,6 @@
    "fat": 0.48,
    "carb": 3.5,
    "salt": 0.04,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888277429",
-   "name": "塩キャラメル＜バター味＞袋 ６９ｇ",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2025-09-0038",
-   "basis": "１粒（標準４．６g）当たり",
-   "servingAmount": 4.6,
-   "servingUnit": "g",
-   "energyKcal": 19.0,
-   "protein": 0.2,
-   "fat": 0.5,
-   "carb": 3.5,
-   "salt": 0.05,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -19719,22 +19127,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902888276934",
-   "name": "小枝クッキー ４８ｇ",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0004",
-   "basis": "１袋（標準２５g）当たり",
-   "servingAmount": 25,
-   "servingUnit": "g",
-   "energyKcal": 132.0,
-   "protein": 1.5,
-   "fat": 6.8,
-   "carb": 16.1,
-   "salt": 0.04,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902888219498",
    "name": "小枝＜ミルク＞ ４４本（４本×１１袋）",
    "maker": "森永製菓",
@@ -19801,22 +19193,6 @@
    "note": "salt: 0.07〜0.14"
   },
   {
-   "jan": "4902888275913",
-   "name": "焦がしミルクキャラメル １２粒",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2026-04-0009",
-   "basis": "１粒（標準４．９g）当たり",
-   "servingAmount": 4.9,
-   "servingUnit": "g",
-   "energyKcal": 21.0,
-   "protein": 0.2,
-   "fat": 0.5,
-   "carb": 3.8,
-   "salt": 0.012,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902888272554",
    "name": "生ラムネ玉 ３２ｇ",
    "maker": "森永製菓",
@@ -19846,38 +19222,6 @@
    "fat": 1.6,
    "carb": 1.9,
    "salt": 0.012,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888277245",
-   "name": "白樺の小枝 ４４本（４本×１１袋）",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2024-08-0008",
-   "basis": "１小袋（標準５．４g）当たり",
-   "servingAmount": 5.4,
-   "servingUnit": "g",
-   "energyKcal": 29.0,
-   "protein": 0.2,
-   "fat": 1.7,
-   "carb": 3.3,
-   "salt": 0.009,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902888277252",
-   "name": "白樺の小枝ティータイムパック １００ｇ",
-   "maker": "森永製菓",
-   "category": "snack",
-   "url": "https://www.morinaga.co.jp/products/detail.php?id=PRD2024-08-0006",
-   "basis": "１小袋（標準５．４g）当たり",
-   "servingAmount": 5.4,
-   "servingUnit": "g",
-   "energyKcal": 29.0,
-   "protein": 0.2,
-   "fat": 1.7,
-   "carb": 3.3,
-   "salt": 0.009,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -21158,12 +20502,12 @@
    "basis": "1製品（標準17g）当たり",
    "servingAmount": 17,
    "servingUnit": "g",
-   "energyKcal": 71.0,
-   "protein": 0.2,
+   "energyKcal": 70.0,
+   "protein": 0.068,
    "fat": 0.7,
    "carb": 15.9,
-   "salt": 0.0,
-   "fetchedAt": "2026-10-14"
+   "salt": 0.001,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "4901005555266",
@@ -21174,12 +20518,12 @@
    "basis": "1製品（標準17g）当たり",
    "servingAmount": 17,
    "servingUnit": "g",
-   "energyKcal": 71.0,
-   "protein": 0.1,
-   "fat": 0.7,
-   "carb": 16.0,
-   "salt": 0.0,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 70.0,
+   "protein": 0.017,
+   "fat": 0.65,
+   "carb": 16.1,
+   "salt": 0.0007,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "4901005188563",
@@ -24398,22 +23742,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-koikeya-pridepotato-1656-68g",
-   "name": "湖池屋プライドポテト 幻の芋　今金男しゃく　岩塩 68g",
-   "maker": "湖池屋",
-   "category": "snack",
-   "url": "https://koikeya.co.jp/pridepotato_item/index.html#pridepotato_item1656",
-   "basis": "1袋68g当たり",
-   "servingAmount": 68,
-   "servingUnit": "g",
-   "energyKcal": 386.0,
-   "protein": 3.4,
-   "fat": 25.4,
-   "carb": 36.0,
-   "salt": 0.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-koikeya-pridepotato-1629-55g",
    "name": "湖池屋プライドポテト 情熱コンソメ 55g",
    "maker": "湖池屋",
@@ -24998,21 +24326,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-akagi-toppingyu-toppingyu-stick",
-   "name": "トッピンぎゅ～！（スティック） 75ml",
-   "maker": "赤城乳業",
-   "category": "dessert",
-   "url": "https://www.akagi.com/products/toppingyu/toppingyu-stick.html",
-   "basis": "1本／1個当たり",
-   "containerMl": 75,
-   "energyKcal": 171.0,
-   "protein": 1.7,
-   "fat": 8.2,
-   "carb": 22.9,
-   "salt": 0.088,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-akagi-florida-sundae-flrd-s-choco",
    "name": "フロリダサンデー チョコレート（カップ） 210ml",
    "maker": "赤城乳業",
@@ -25057,20 +24370,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-akagi-milcrea-m-milcrea-v",
-   "name": "ミルクレア マダガスカルバニラ（箱） 40ml×6本",
-   "maker": "赤城乳業",
-   "category": "dessert",
-   "url": "https://www.akagi.com/products/milcrea/m_milcrea_v.html",
-   "basis": "1本／1個当たり",
-   "energyKcal": 93.0,
-   "protein": 1.2,
-   "fat": 4.1,
-   "carb": 13.0,
-   "salt": 0.058,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-akagi-milcrea-m-milcrea-crml",
    "name": "ミルクレア 濃厚生キャラメル（箱） 40ml×6本",
    "maker": "赤城乳業",
@@ -25096,21 +24395,6 @@
    "fat": 0.0,
    "carb": 13.0,
    "salt": 0.003,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-akagi-garigari-m-otonagari-peach-stick",
-   "name": "大人なガリガリ君 まる搾り白桃＆黄桃（スティック） 100ml",
-   "maker": "赤城乳業",
-   "category": "dessert",
-   "url": "https://www.akagi.com/products/garigari/m_otonagari_peach_stick.html",
-   "basis": "1本／1個当たり",
-   "containerMl": 100,
-   "energyKcal": 84.0,
-   "protein": 0.2,
-   "fat": 0.1,
-   "carb": 21.3,
-   "salt": 0.009,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -25974,6 +25258,236 @@
    "name": "パフェデザート チョコミント（パフェ） 300ml",
    "maker": "赤城乳業",
    "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.akagi.com/products/parfait/parfait_chocomint.html"
+  },
+  {
+   "name": "おさつどきっ　モスシェイクコーヒー風味 55g",
+   "maker": "UHA味覚糖",
+   "reason": "公式の商品ページがなくなった（「ページが見つかりませんでした」と出る、2027-01-01確認）ため外した https://www.uha-mikakuto.co.jp/catalog/snack/sn99.html"
+  },
+  {
+   "name": "ぷっちょ袋　サッカー日本代表カード　ソーダ味 36g（個装紙込み）",
+   "maker": "UHA味覚糖",
+   "reason": "公式の商品ページがなくなった（「ページが見つかりませんでした」と出る、2027-01-01確認）ため外した https://www.uha-mikakuto.co.jp/catalog/softcandy/pu324.html"
+  },
+  {
+   "name": "コロロ　スイカ 40g",
+   "maker": "UHA味覚糖",
+   "reason": "公式の商品ページがなくなった（「ページが見つかりませんでした」と出る、2027-01-01確認）ため外した https://www.uha-mikakuto.co.jp/catalog/gummy/gu316.html"
+  },
+  {
+   "name": "アルフォートバニラホワイトチョコ 126g（個装紙込み）",
+   "maker": "ブルボン",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.bourbon.co.jp/product/detail/36879.html"
+  },
+  {
+   "name": "アーモンドラッシュ 1枚",
+   "maker": "ブルボン",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.bourbon.co.jp/product/detail/36642.html"
+  },
+  {
+   "name": "チーズおかきジェノベーゼ風味 76g（個装紙込み）",
+   "maker": "ブルボン",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.bourbon.co.jp/product/detail/36858.html"
+  },
+  {
+   "name": "ミニカマンベールチーズおかきジェノベーゼ風味ＣＨ 26ｇ",
+   "maker": "ブルボン",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.bourbon.co.jp/product/detail/36859.html"
+  },
+  {
+   "name": "羽衣あられ香るしょうが味 33g",
+   "maker": "ブルボン",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.bourbon.co.jp/product/detail/36863.html"
+  },
+  {
+   "name": "ドナ 9枚",
+   "maker": "ロッテ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.lotte.co.jp/products/catalogue/gum/48/detail19.html"
+  },
+  {
+   "name": "お米レシピ あまくちの醤油味（44g）",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/8752/"
+  },
+  {
+   "name": "お米レシピ こだわりの塩味（44g）",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/8751/"
+  },
+  {
+   "name": "もちきゅあ　いちご大福風味（40g）",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/8066/"
+  },
+  {
+   "name": "もちきゅあ　みたらし団子味（40g）",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/8065/"
+  },
+  {
+   "name": "ママのイチオシ（108g（5袋詰））",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/8679/"
+  },
+  {
+   "name": "三幸の柿の種　よしもとカレー風味（93g（5袋詰））",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/9546/"
+  },
+  {
+   "name": "香り揚げ　えびしお味（14本）",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/9123/"
+  },
+  {
+   "name": "香り揚げ　甘口醤油味（14本）",
+   "maker": "三幸製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanko-seika.co.jp/product/item/9122/"
+  },
+  {
+   "name": "１本アンパンマンペロペロチョコ",
+   "maker": "不二家",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.fujiya-peko.co.jp/sweets/item/16036.html"
+  },
+  {
+   "name": "１２個ショコラウェファース（熟成蜜芋）袋",
+   "maker": "不二家",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.fujiya-peko.co.jp/sweets/item/26942.html"
+  },
+  {
+   "name": "１２枚カントリーマアム（プリン味）",
+   "maker": "不二家",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.fujiya-peko.co.jp/sweets/item/27073.html"
+  },
+  {
+   "name": "１３粒ミルキーチョコレート（プリン味）袋",
+   "maker": "不二家",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.fujiya-peko.co.jp/sweets/item/26919.html"
+  },
+  {
+   "name": "27g ほぼメシ とり釜めし風味のおこげせん",
+   "maker": "亀田製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.kamedaseika.co.jp/product/2215/"
+  },
+  {
+   "name": "30g 超カリカリすぎるうす焼 ベーコン＆ペッパー風味",
+   "maker": "亀田製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.kamedaseika.co.jp/product/2216/"
+  },
+  {
+   "name": "35g ハッピーターン フライドポテト仕立て",
+   "maker": "亀田製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.kamedaseika.co.jp/product/2217/"
+  },
+  {
+   "name": "60g ハッピーターン フライドポテト仕立て",
+   "maker": "亀田製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.kamedaseika.co.jp/product/2218/"
+  },
+  {
+   "name": "PARM（パルム） ストロベリー＆ホワイトチョコ 80ml",
+   "maker": "森永乳業",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinagamilk.co.jp/products/icecream/parm/10105.html"
+  },
+  {
+   "name": "チョコフレークアイスバー＜チョコ＞ 90ml",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2021-09-0015"
+  },
+  {
+   "name": "砕＜ＭＡＲＩＥ＆キャラメル＞ １２０ｍｌ",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2026-08-0035"
+  },
+  {
+   "name": "砕＜ＭＡＲＩＥ＆ホワイトチョコ＞ １２０ｍｌ",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2024-08-0019"
+  },
+  {
+   "name": "シールド乳酸菌タブレット ３３ｇ",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2016-08-0025"
+  },
+  {
+   "name": "ブラックムーンガレットサンド ６個",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2023-09-0007"
+  },
+  {
+   "name": "ミニデビルズパイ＜ココア＞ ８個",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2026-08-0003"
+  },
+  {
+   "name": "ミルクキャラメルクランチバー １本",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2025-08-0091"
+  },
+  {
+   "name": "ムーンライト＜安納芋＞ １４枚（２枚パック×７袋）",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0005"
+  },
+  {
+   "name": "ラムネ＜ブルーハワイ＞ ２７ｇ",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2024-06-0012"
+  },
+  {
+   "name": "半熟ダースストロベリーショコラ ５本",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0001"
+  },
+  {
+   "name": "半熟ダースミルクショコラ ５本",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0007"
+  },
+  {
+   "name": "塩キャラメル＜バター味＞袋 ６９ｇ",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2025-09-0038"
+  },
+  {
+   "name": "小枝クッキー ４８ｇ",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2026-09-0004"
+  },
+  {
+   "name": "焦がしミルクキャラメル １２粒",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2026-04-0009"
+  },
+  {
+   "name": "白樺の小枝 ４４本（４本×１１袋）",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2024-08-0008"
+  },
+  {
+   "name": "白樺の小枝ティータイムパック １００ｇ",
+   "maker": "森永製菓",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.morinaga.co.jp/products/detail.php?id=PRD2024-08-0006"
+  },
+  {
+   "name": "湖池屋プライドポテト 幻の芋　今金男しゃく　岩塩 68g",
+   "maker": "湖池屋",
+   "reason": "公式の商品一覧に載らなくなった（2027-01-01確認）ため外した https://koikeya.co.jp/pridepotato_item/index.html"
+  },
+  {
+   "name": "トッピンぎゅ～！（スティック） 75ml",
+   "maker": "赤城乳業",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.akagi.com/products/toppingyu/toppingyu-stick.html"
+  },
+  {
+   "name": "ミルクレア マダガスカルバニラ（箱） 40ml×6本",
+   "maker": "赤城乳業",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.akagi.com/products/milcrea/m_milcrea_v.html"
+  },
+  {
+   "name": "大人なガリガリ君 まる搾り白桃＆黄桃（スティック） 100ml",
+   "maker": "赤城乳業",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.akagi.com/products/garigari/m_otonagari_peach_stick.html"
   }
  ]
 }

@@ -853,22 +853,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902885013303",
-   "name": "ペヤング ビタミンちくわのチリソース味やきそば 122g",
-   "maker": "まるか食品",
-   "category": "noodle",
-   "url": "https://www.peyoung.co.jp/products/000229.html",
-   "basis": "1食(122g)当たり",
-   "servingAmount": 122,
-   "servingUnit": "g",
-   "energyKcal": 537,
-   "protein": 9.6,
-   "fat": 26.1,
-   "carb": 65.8,
-   "salt": 3.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902885013686",
    "name": "ペヤング ビビンバ風やきそば 120g",
    "maker": "まるか食品",
@@ -882,22 +866,6 @@
    "fat": 26.3,
    "carb": 65.5,
    "salt": 4.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902885013389",
-   "name": "ペヤング ボンゴレ焼うどん 112g",
-   "maker": "まるか食品",
-   "category": "noodle",
-   "url": "https://www.peyoung.co.jp/products/000222.html",
-   "basis": "1食(112g)当たり",
-   "servingAmount": 112,
-   "servingUnit": "g",
-   "energyKcal": 503,
-   "protein": 9.3,
-   "fat": 25.5,
-   "carb": 59.0,
-   "salt": 3.3,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -1077,22 +1045,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902885013365",
-   "name": "ペヤング 背脂風四川麻婆味やきそば 123g",
-   "maker": "まるか食品",
-   "category": "noodle",
-   "url": "https://www.peyoung.co.jp/products/000219.html",
-   "basis": "1食(123g)当たり",
-   "servingAmount": 123,
-   "servingUnit": "g",
-   "energyKcal": 522,
-   "protein": 10.9,
-   "fat": 24.8,
-   "carb": 63.9,
-   "salt": 4.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4903071003528",
    "name": "ペヤング 豚骨味やきそば 113g",
    "maker": "まるか食品",
@@ -1106,22 +1058,6 @@
    "fat": 27.7,
    "carb": 61.0,
    "salt": 4.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902885013648",
-   "name": "ペヤング 超大盛やきそばキャベツ2倍 247g",
-   "maker": "まるか食品",
-   "category": "noodle",
-   "url": "https://www.peyoung.co.jp/products/000220.html",
-   "basis": "1食(247g)当たり",
-   "servingAmount": 247,
-   "servingUnit": "g",
-   "energyKcal": 1111,
-   "protein": 18.3,
-   "fat": 52.6,
-   "carb": 141.1,
-   "salt": 7.6,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -1189,22 +1125,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902885013105",
-   "name": "ペヤング 超大盛ペヤリタン 249g",
-   "maker": "まるか食品",
-   "category": "noodle",
-   "url": "https://www.peyoung.co.jp/products/000199.html",
-   "basis": "1食(249g)当たり",
-   "servingAmount": 249,
-   "servingUnit": "g",
-   "energyKcal": 1105,
-   "protein": 17.9,
-   "fat": 59.3,
-   "carb": 125.0,
-   "salt": 7.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902885006626",
    "name": "ペヤング 超超超超超超大盛やきそばペタマックス 878g",
    "maker": "まるか食品",
@@ -1234,22 +1154,6 @@
    "fat": 27.2,
    "carb": 58.5,
    "salt": 3.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902885013341",
-   "name": "ペヤング 食物繊維たっぷりヌードル 67g",
-   "maker": "まるか食品",
-   "category": "noodle",
-   "url": "https://www.peyoung.co.jp/products/000207.html",
-   "basis": "1食(67g)当たり",
-   "servingAmount": 67,
-   "servingUnit": "g",
-   "energyKcal": 315,
-   "protein": 7.8,
-   "fat": 16.0,
-   "carb": 36.7,
-   "salt": 3.8,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -1346,22 +1250,6 @@
    "fat": 17.2,
    "carb": 33.2,
    "salt": 3.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901071410636",
-   "name": "ご当地の一杯 富山 ブラック醤油ラーメン 62g (めん50g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003423/",
-   "basis": "1食（62g）あたり",
-   "servingAmount": 62,
-   "servingUnit": "g",
-   "energyKcal": 247,
-   "protein": 6.1,
-   "fat": 8.3,
-   "carb": 37.0,
-   "salt": 4.8,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -1589,38 +1477,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901071410476",
-   "name": "わかめラーメン 旨辛ユッケジャン味 70g (めん60g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003384/",
-   "basis": "1食（70g）あたり",
-   "servingAmount": 70,
-   "servingUnit": "g",
-   "energyKcal": 299,
-   "protein": 6.5,
-   "fat": 12.1,
-   "carb": 42.1,
-   "salt": 5.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901071410452",
-   "name": "わかめラーメン 牛骨コムタン味 70g (めん60g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003383/",
-   "basis": "1食（70g）あたり",
-   "servingAmount": 70,
-   "servingUnit": "g",
-   "energyKcal": 301,
-   "protein": 6.7,
-   "fat": 12.0,
-   "carb": 42.8,
-   "salt": 4.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901071411169",
    "name": "スーパーカップ 1.5倍×にじさんじ 牛キムチチゲ味ラーメン 106g (めん90g)",
    "maker": "エースコック",
@@ -1653,22 +1509,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901071410711",
-   "name": "スーパーカップ1.5倍 あばれ豚骨ラーメン 109g (めん90g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003421/",
-   "basis": "1食（109g）あたり",
-   "servingAmount": 109,
-   "servingUnit": "g",
-   "energyKcal": 514,
-   "protein": 11.9,
-   "fat": 24.3,
-   "carb": 62.0,
-   "salt": 6.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901071410797",
    "name": "スーパーカップ1.5倍 みそラーメン 126g (めん90g)",
    "maker": "エースコック",
@@ -1682,38 +1522,6 @@
    "fat": 18.9,
    "carb": 70.8,
    "salt": 6.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901071410551",
-   "name": "スーパーカップ1.5倍 北海道 コーン塩バター味ラーメン 103g (めん90g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003386/",
-   "basis": "1食（103g）あたり",
-   "servingAmount": 103,
-   "servingUnit": "g",
-   "energyKcal": 457,
-   "protein": 9.3,
-   "fat": 16.6,
-   "carb": 67.5,
-   "salt": 5.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901071410575",
-   "name": "スーパーカップ1.5倍 沖縄 島そば 103g (めん90g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003387/",
-   "basis": "1食（103g）あたり",
-   "servingAmount": 103,
-   "servingUnit": "g",
-   "energyKcal": 448,
-   "protein": 9.2,
-   "fat": 16.8,
-   "carb": 65.1,
-   "salt": 6.2,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -1957,22 +1765,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901071409333",
-   "name": "スープはるさめTrip ナッコプセ味 28g",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003420/",
-   "basis": "1食（28g）あたり",
-   "servingAmount": 28,
-   "servingUnit": "g",
-   "energyKcal": 86,
-   "protein": 1.1,
-   "fat": 1.7,
-   "carb": 16.9,
-   "salt": 1.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901071150167",
    "name": "スープはるさめプチパック ６食入 76g",
    "maker": "エースコック",
@@ -1985,22 +1777,6 @@
    "protein": 0.9,
    "fat": 0.8,
    "carb": 10.3,
-   "salt": 1.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901071406677",
-   "name": "スープはるさめプラス 野菜タンメン 22g",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003385/",
-   "basis": "1食（22g）あたり",
-   "servingAmount": 22,
-   "servingUnit": "g",
-   "energyKcal": 75,
-   "protein": 1.1,
-   "fat": 0.3,
-   "carb": 17.3,
    "salt": 1.5,
    "fetchedAt": "2026-10-14"
   },
@@ -2181,22 +1957,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901071410735",
-   "name": "全国謎めん巡り 川崎アホーメン 91g (めん70g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003417/",
-   "basis": "1食（91g）あたり",
-   "servingAmount": 91,
-   "servingUnit": "g",
-   "energyKcal": 382,
-   "protein": 8.3,
-   "fat": 14.4,
-   "carb": 54.9,
-   "salt": 5.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901071215637",
    "name": "大吉 焼豚しょうゆ 71g (めん60g)",
    "maker": "エースコック",
@@ -2259,22 +2019,6 @@
    "fat": 2.2,
    "carb": 27.6,
    "salt": 3.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4901071410414",
-   "name": "麺欲ハンター 濃辛魚介豚骨ラーメン 大盛り 102g (めん80g)",
-   "maker": "エースコック",
-   "category": "noodle",
-   "url": "https://www.acecook.co.jp/products/003388/",
-   "basis": "1食（102g）あたり",
-   "servingAmount": 102,
-   "servingUnit": "g",
-   "energyKcal": 414,
-   "protein": 10.6,
-   "fat": 13.8,
-   "carb": 61.8,
-   "salt": 7.1,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -3207,22 +2951,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4901734063179",
-   "name": "サッポロ一番 名店の味 天下一品 京都濃厚鶏白湯 タテビッグ 100g（70g）",
-   "maker": "サンヨー食品",
-   "category": "noodle",
-   "url": "https://www.sanyofoods.co.jp/products/11510/",
-   "basis": "1食（100g）当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 443,
-   "protein": 11.2,
-   "fat": 19.4,
-   "carb": 56.0,
-   "salt": 6.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4901734055440",
    "name": "サッポロ一番 名店の味 天下一品 京都濃厚鶏白湯 ミニカップ 天下一品55周年パッケージ 56g（40g）",
    "maker": "サンヨー食品",
@@ -3990,20 +3718,6 @@
    "fetchedAt": "2026-12-01"
   },
   {
-   "jan": "maker-fujipan-uruoiring_caramelnuts",
-   "name": "うるおいリング キャラメルナッツ １個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#uruoiring_caramelnuts",
-   "basis": "1個当たり",
-   "energyKcal": 258,
-   "protein": 6.4,
-   "fat": 6.7,
-   "carb": 43.1,
-   "salt": 0.86,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-fujipan-uruoiringchoco",
    "name": "うるおいリング チョコ １個入",
    "maker": "フジパン",
@@ -4136,12 +3850,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_satsumaimo",
    "basis": "1包装当たり",
-   "energyKcal": 394,
-   "protein": 7.5,
-   "fat": 16.9,
+   "energyKcal": 380,
+   "protein": 7.7,
+   "fat": 15.3,
    "carb": 52.9,
-   "salt": 0.41,
-   "fetchedAt": "2026-10-14"
+   "salt": 0.46,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-anpanman_minisunack_ichigomilk",
@@ -4150,26 +3864,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_minisunack_ichigomilk",
    "basis": "1包装当たり",
-   "energyKcal": 369,
+   "energyKcal": 368,
    "protein": 6.9,
-   "fat": 15.4,
-   "carb": 50.7,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-fujipan-anpanman_minisunack_carrot",
-   "name": "アンパンマンのミニスナック キャロット ７本入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_minisunack_carrot",
-   "basis": "1包装当たり",
-   "energyKcal": 390,
-   "protein": 7.8,
-   "fat": 16.0,
-   "carb": 53.6,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
+   "fat": 15.3,
+   "carb": 50.6,
+   "salt": 0.48,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-anpanman_minisunack_banana",
@@ -4178,12 +3878,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_minisunack_banana",
    "basis": "1包装当たり",
-   "energyKcal": 388,
-   "protein": 7.2,
-   "fat": 15.4,
-   "carb": 55.2,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 392,
+   "protein": 7.9,
+   "fat": 15.9,
+   "carb": 54.2,
+   "salt": 0.48,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-anpanman_minisunack_milkchoco",
@@ -4192,12 +3892,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_minisunack_milkchoco",
    "basis": "1包装当たり",
-   "energyKcal": 425,
-   "protein": 7.5,
-   "fat": 17.4,
-   "carb": 59.6,
-   "salt": 0.49,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 428,
+   "protein": 8.0,
+   "fat": 17.9,
+   "carb": 58.6,
+   "salt": 0.47,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-anpanman_minisunack_yasai",
@@ -4206,12 +3906,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_minisunack_yasai",
    "basis": "1包装当たり",
-   "energyKcal": 420,
-   "protein": 8.2,
-   "fat": 16.8,
-   "carb": 59.1,
-   "salt": 0.54,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 417,
+   "protein": 8.3,
+   "fat": 16.7,
+   "carb": 58.3,
+   "salt": 0.52,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-anpanman_minisunack",
@@ -4220,12 +3920,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#anpanman_minisunack",
    "basis": "1包装当たり",
-   "energyKcal": 384,
-   "protein": 7.7,
-   "fat": 15.5,
-   "carb": 53.3,
-   "salt": 0.48,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 382,
+   "protein": 7.9,
+   "fat": 15.1,
+   "carb": 53.6,
+   "salt": 0.47,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-anpanman_minimushi_milk",
@@ -4332,12 +4032,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#snacksand_egg_kanehukunomentaikoirimayo",
    "basis": "1個当たり",
-   "energyKcal": 139,
-   "protein": 3.1,
-   "fat": 7.3,
+   "energyKcal": 142,
+   "protein": 3.0,
+   "fat": 7.6,
    "carb": 15.3,
    "salt": 0.71,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-snacksand_tamagomayo",
@@ -4430,12 +4130,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#snacksand_teritama",
    "basis": "1個当たり",
-   "energyKcal": 114,
+   "energyKcal": 109,
    "protein": 3.5,
-   "fat": 3.5,
-   "carb": 17.1,
+   "fat": 3.1,
+   "carb": 16.8,
    "salt": 0.73,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-snacksand_teriyakitarutaru",
@@ -4472,12 +4172,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#snacksand_hamutamago",
    "basis": "1個当たり",
-   "energyKcal": 112,
+   "energyKcal": 113,
    "protein": 3.2,
-   "fat": 4.0,
+   "fat": 4.2,
    "carb": 15.7,
    "salt": 0.73,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-snacksand_hamumayo",
@@ -4855,20 +4555,6 @@
    "fat": 9.7,
    "carb": 49.0,
    "salt": 1.58,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-fujipan-fujipansand_tsubuanandmargarine",
-   "name": "フジパンサンド つぶあん＆マーガリン【仙台工場１５周年】 １個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#fujipansand_tsubuanandmargarine",
-   "basis": "1個当たり",
-   "energyKcal": 287,
-   "protein": 5.2,
-   "fat": 10.1,
-   "carb": 43.7,
-   "salt": 0.92,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -5382,26 +5068,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#namakoppe_tappuritamago",
    "basis": "1個当たり",
-   "energyKcal": 231,
-   "protein": 6.7,
-   "fat": 11.5,
-   "carb": 25.1,
-   "salt": 1.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-fujipan-namakoppe_choco",
-   "name": "生こっぺ ちょこ １個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#namakoppe_choco",
-   "basis": "1個当たり",
-   "energyKcal": 313,
-   "protein": 6.9,
-   "fat": 10.3,
-   "carb": 48.2,
-   "salt": 0.94,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 237,
+   "protein": 6.6,
+   "fat": 12.2,
+   "carb": 25.2,
+   "salt": 1.19,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-namakoppe_tunaandmayo",
@@ -5410,26 +5082,12 @@
    "category": "bread",
    "url": "https://www.fujipan.co.jp/product/lineup/index.html#namakoppe_tunaandmayo",
    "basis": "1個当たり",
-   "energyKcal": 199,
-   "protein": 6.6,
-   "fat": 7.4,
-   "carb": 26.4,
-   "salt": 1.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-fujipan-namakoppe",
-   "name": "生こっぺ １個入",
-   "maker": "フジパン",
-   "category": "bread",
-   "url": "https://www.fujipan.co.jp/product/lineup/index.html#namakoppe",
-   "basis": "1個当たり",
-   "energyKcal": 334,
-   "protein": 6.7,
-   "fat": 11.8,
-   "carb": 50.2,
-   "salt": 0.94,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 201,
+   "protein": 6.4,
+   "fat": 7.7,
+   "carb": 26.6,
+   "salt": 1.08,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-fujipan-nama_sweet_potato_danish",
@@ -7009,12 +6667,12 @@
    "category": "bread",
    "url": "https://www.pasconet.co.jp/products/nutrition/",
    "basis": "1本当たり",
-   "energyKcal": 314,
+   "energyKcal": 312,
    "protein": 6.7,
-   "fat": 6.8,
-   "carb": 56.5,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
+   "fat": 6.7,
+   "carb": 56.3,
+   "salt": 0.6,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-pasco-291",
@@ -7051,12 +6709,12 @@
    "category": "bread",
    "url": "https://www.pasconet.co.jp/products/nutrition/",
    "basis": "1本当たり",
-   "energyKcal": 330,
-   "protein": 5.4,
-   "fat": 11.2,
-   "carb": 51.9,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 326,
+   "protein": 5.3,
+   "fat": 11.0,
+   "carb": 51.4,
+   "salt": 0.6,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-pasco-293",
@@ -7093,12 +6751,12 @@
    "category": "bread",
    "url": "https://www.pasconet.co.jp/products/nutrition/",
    "basis": "1本当たり",
-   "energyKcal": 368,
-   "protein": 6.6,
-   "fat": 14.3,
-   "carb": 53.2,
-   "salt": 0.7,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 361,
+   "protein": 6.9,
+   "fat": 12.5,
+   "carb": 55.1,
+   "salt": 0.8,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-pasco-299",
@@ -7107,12 +6765,12 @@
    "category": "bread",
    "url": "https://www.pasconet.co.jp/products/nutrition/",
    "basis": "1本当たり",
-   "energyKcal": 342,
-   "protein": 6.5,
-   "fat": 13.4,
-   "carb": 48.9,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 339,
+   "protein": 5.8,
+   "fat": 13.2,
+   "carb": 49.2,
+   "salt": 0.6,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-pasco-281",
@@ -7937,20 +7595,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-pasco-77",
-   "name": "厚ぎりフレンチ 2個入",
-   "maker": "敷島製パン（Pasco）",
-   "category": "bread",
-   "url": "https://www.pasconet.co.jp/products/nutrition/",
-   "basis": "1包装当たり",
-   "energyKcal": 362,
-   "protein": 7.2,
-   "fat": 14.0,
-   "carb": 51.8,
-   "salt": 1.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-pasco-4549",
    "name": "喫茶店風たまごトースト",
    "maker": "敷島製パン（Pasco）",
@@ -8440,20 +8084,6 @@
    "fat": 16.1,
    "carb": 38.9,
    "salt": 1.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-pasco-5661",
-   "name": "熊本県産和栗のフレンチ 2個入",
-   "maker": "敷島製パン（Pasco）",
-   "category": "bread",
-   "url": "https://www.pasconet.co.jp/products/nutrition/",
-   "basis": "1包装当たり",
-   "energyKcal": 318,
-   "protein": 6.3,
-   "fat": 9.6,
-   "carb": 51.5,
-   "salt": 0.9,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -10674,23 +10304,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105217207",
-   "name": "まねきのえきそば きつね [近畿] 83g(65g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/10621/",
-   "basis": "1食 (83g) 当たり",
-   "servingAmount": 83,
-   "servingUnit": "g",
-   "energyKcal": 364,
-   "protein": 8.7,
-   "fat": 16.1,
-   "carb": 46.1,
-   "salt": 5.6,
-   "fetchedAt": "2026-10-14",
-   "note": "発売地域: 近畿"
-  },
-  {
    "jan": "4902105287125",
    "name": "アンパンマンおうどん やさしいおだし 32g(30g)",
    "maker": "日清食品",
@@ -10787,22 +10400,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105299203",
-   "name": "カップヌードル カレー 感謝の謎肉増量 88g(60g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13861/",
-   "basis": "1食 (88g) 当たり",
-   "servingAmount": 88,
-   "servingUnit": "g",
-   "energyKcal": 433,
-   "protein": 9.4,
-   "fat": 22.2,
-   "carb": 48.9,
-   "salt": 4.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902105278246",
    "name": "カップヌードル シンガポール風ラクサ 80g(60g)",
    "maker": "日清食品",
@@ -10851,22 +10448,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105299210",
-   "name": "カップヌードル シーフードヌードル 感謝のカニカマ増量 76g(60g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13863/",
-   "basis": "1食 (76g) 当たり",
-   "servingAmount": 76,
-   "servingUnit": "g",
-   "energyKcal": 337,
-   "protein": 9.3,
-   "fat": 13.0,
-   "carb": 45.6,
-   "salt": 4.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902105242414",
    "name": "カップヌードル チリトマトヌードル 76g(60g)",
    "maker": "日清食品",
@@ -10896,22 +10477,6 @@
    "fat": 26.6,
    "carb": 61.3,
    "salt": 5.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105299227",
-   "name": "カップヌードル チリトマトヌードル 感謝の謎肉増量 78g(60g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13864/",
-   "basis": "1食 (78g) 当たり",
-   "servingAmount": 78,
-   "servingUnit": "g",
-   "energyKcal": 372,
-   "protein": 9.0,
-   "fat": 17.5,
-   "carb": 44.5,
-   "salt": 4.3,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -10995,22 +10560,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105298169",
-   "name": "カップヌードル レモンシーフードヌードル 73g(60g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13836/",
-   "basis": "1食 (73g) 当たり",
-   "servingAmount": 73,
-   "servingUnit": "g",
-   "energyKcal": 322,
-   "protein": 8.5,
-   "fat": 11.7,
-   "carb": 45.7,
-   "salt": 4.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902105271278",
    "name": "カップヌードル 味噌 82g(60g)",
    "maker": "日清食品",
@@ -11040,22 +10589,6 @@
    "fat": 9.6,
    "carb": 22.9,
    "salt": 2.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105299197",
-   "name": "カップヌードル 感謝の謎肉増量 80g(65g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13862/",
-   "basis": "1食 (80g) 当たり",
-   "servingAmount": 80,
-   "servingUnit": "g",
-   "energyKcal": 379,
-   "protein": 10.8,
-   "fat": 17.6,
-   "carb": 44.3,
-   "salt": 4.9,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11287,38 +10820,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105002605",
-   "name": "チキンラーメンどんぶり 85g(80g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/8721/",
-   "basis": "1食 (85g) 当たり",
-   "servingAmount": 85,
-   "servingUnit": "g",
-   "energyKcal": 386,
-   "protein": 9.6,
-   "fat": 14.9,
-   "carb": 53.3,
-   "salt": 5.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105297032",
-   "name": "チキンラーメンどんぶり 旨辛チゲ味 90g(80g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13834/",
-   "basis": "1食 (90g) 当たり",
-   "servingAmount": 90,
-   "servingUnit": "g",
-   "energyKcal": 415,
-   "protein": 9.7,
-   "fat": 17.7,
-   "carb": 54.3,
-   "salt": 5.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "49698541",
    "name": "チキンラーメンどんぶりミニ 38g(36g)",
    "maker": "日清食品",
@@ -11332,38 +10833,6 @@
    "fat": 7.5,
    "carb": 23.2,
    "salt": 2.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105297056",
-   "name": "チキンラーメンビッグカップ すきやき味 96g(80g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13835/",
-   "basis": "1食 (96g) 当たり",
-   "servingAmount": 96,
-   "servingUnit": "g",
-   "energyKcal": 452,
-   "protein": 10.3,
-   "fat": 19.9,
-   "carb": 57.8,
-   "salt": 5.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105295939",
-   "name": "チキンラーメン汁なしどんぶり スパイス香るドライカレー味 94g(80g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13741/",
-   "basis": "1食 (94g) 当たり",
-   "servingAmount": 94,
-   "servingUnit": "g",
-   "energyKcal": 441,
-   "protein": 9.1,
-   "fat": 20.5,
-   "carb": 55.0,
-   "salt": 4.4,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -11848,22 +11317,6 @@
    "note": "発売地域: 西日本"
   },
   {
-   "jan": "4902105296837",
-   "name": "日清のどん兵衛 特盛和スパイスカレーきつねうどん 120g(96g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13831/",
-   "basis": "1食 (120g) 当たり",
-   "servingAmount": 120,
-   "servingUnit": "g",
-   "energyKcal": 552,
-   "protein": 11.1,
-   "fat": 24.0,
-   "carb": 72.9,
-   "salt": 5.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902105042076",
    "name": "日清のどん兵衛 特盛天ぷらそば [東] 143g(102g)",
    "maker": "日清食品",
@@ -12171,38 +11624,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105295908",
-   "name": "日清の辛どん兵衛 牛だしそば 94g(66g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13781/",
-   "basis": "1食 (94g) 当たり",
-   "servingAmount": 94,
-   "servingUnit": "g",
-   "energyKcal": 379,
-   "protein": 11.5,
-   "fat": 15.6,
-   "carb": 48.1,
-   "salt": 5.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105295892",
-   "name": "日清の辛どん兵衛 豚だしうどん 94g(66g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/13782/",
-   "basis": "1食 (94g) 当たり",
-   "servingAmount": 94,
-   "servingUnit": "g",
-   "energyKcal": 409,
-   "protein": 7.3,
-   "fat": 20.2,
-   "carb": 49.6,
-   "salt": 4.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902105255797",
    "name": "日清ソース焼そばカップ チキンスープ付き 104g(90g)",
    "maker": "日清食品",
@@ -12264,22 +11685,6 @@
    "fat": 21.9,
    "carb": 63.8,
    "salt": 7.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105271940",
-   "name": "日清デカうま 旨辛味噌 106g(90g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/11212/",
-   "basis": "1食 (106g) 当たり",
-   "servingAmount": 106,
-   "servingUnit": "g",
-   "energyKcal": 470,
-   "protein": 9.7,
-   "fat": 17.7,
-   "carb": 67.9,
-   "salt": 7.7,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -12715,38 +12120,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902105256404",
-   "name": "日清麺NIPPON 和歌山特濃豚骨しょうゆ 124g(70g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/11011/",
-   "basis": "1食 (124g) 当たり",
-   "servingAmount": 124,
-   "servingUnit": "g",
-   "energyKcal": 440,
-   "protein": 13.1,
-   "fat": 16.5,
-   "carb": 59.8,
-   "salt": 7.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902105256428",
-   "name": "日清麺NIPPON 横浜家系とんこつ醤油ラーメン 119g(70g)",
-   "maker": "日清食品",
-   "category": "noodle",
-   "url": "https://www.nissin.com/jp/product/items/11012/",
-   "basis": "1食 (119g) 当たり",
-   "servingAmount": 119,
-   "servingUnit": "g",
-   "energyKcal": 410,
-   "protein": 11.2,
-   "fat": 15.0,
-   "carb": 57.6,
-   "salt": 7.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902105284926",
    "name": "日清麺職人 味噌 97g(65g)",
    "maker": "日清食品",
@@ -13068,22 +12441,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902881406895",
-   "name": "明星 チャルメラ スタミナ源たれ にんにく醤油焼そば 109g(90g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13846/",
-   "basis": "1食 (109g) 当たり",
-   "servingAmount": 109,
-   "servingUnit": "g",
-   "energyKcal": 488,
-   "protein": 7.9,
-   "fat": 21.2,
-   "carb": 66.3,
-   "salt": 4.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902881072311",
    "name": "明星 チャルメラ バリカタ麺豚骨 5食パック 82g(70g) ×5食",
    "maker": "明星食品",
@@ -13181,22 +12538,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902881406932",
-   "name": "明星 チャルメラ 焼肉のたれ辛味家 旨辛醤油焼そば 108g(90g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13847/",
-   "basis": "1食 (108g) 当たり",
-   "servingAmount": 108,
-   "servingUnit": "g",
-   "energyKcal": 476,
-   "protein": 7.7,
-   "fat": 19.2,
-   "carb": 68.1,
-   "salt": 5.2,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902881420525",
    "name": "明星 チャルメラどんぶり コーンとんこつラーメン 82g(65g)",
    "maker": "明星食品",
@@ -13227,38 +12568,6 @@
    "fat": 16.8,
    "carb": 44.6,
    "salt": 4.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902881456906",
-   "name": "明星 チャルメラの逸品 大盛 ワンタン麺 芳醇しお 101g( 80g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13091/",
-   "basis": "1食 (101g) 当たり",
-   "servingAmount": 101,
-   "servingUnit": "g",
-   "energyKcal": 369,
-   "protein": 9.9,
-   "fat": 6.4,
-   "carb": 67.9,
-   "salt": 7.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902881456883",
-   "name": "明星 チャルメラの逸品 大盛 ワンタン麺 芳醇しょうゆ 101g( 80g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13090/",
-   "basis": "1食 (101g) 当たり",
-   "servingAmount": 101,
-   "servingUnit": "g",
-   "energyKcal": 369,
-   "protein": 9.7,
-   "fat": 6.2,
-   "carb": 68.6,
-   "salt": 7.0,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -13467,22 +12776,6 @@
    "fat": 6.9,
    "carb": 33.3,
    "salt": 3.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902881454131",
-   "name": "明星 一平ちゃん夜店の焼そば やみつき塩だれ味 今だけ！ガーリックマヨネーズ20％増量 131g(100g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13839/",
-   "basis": "1食 (131g) 当たり",
-   "servingAmount": 131,
-   "servingUnit": "g",
-   "energyKcal": 625,
-   "protein": 11.2,
-   "fat": 32.2,
-   "carb": 72.6,
-   "salt": 4.0,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -13774,22 +13067,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902881053525",
-   "name": "明星 中華三昧 赤坂璃宮 辛涼麺 (カラリャンメン) 127g(90g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13754/",
-   "basis": "1食 (127g) 当たり",
-   "servingAmount": 127,
-   "servingUnit": "g",
-   "energyKcal": 439,
-   "protein": 9.2,
-   "fat": 7.0,
-   "carb": 84.8,
-   "salt": 4.6,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902881056168",
    "name": "明星 中華三昧 重慶飯店 麻辣湯麺 102g(80g)",
    "maker": "明星食品",
@@ -13995,22 +13272,6 @@
    "fat": 4.7,
    "carb": 14.5,
    "salt": 3.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902881405782",
-   "name": "明星 東京デザイン専門学校コラボ 今日もおつ豆さま えだ豆味焼そば 151g(130g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13845/",
-   "basis": "1食 (151g) 当たり",
-   "servingAmount": 151,
-   "servingUnit": "g",
-   "energyKcal": 720,
-   "protein": 14.9,
-   "fat": 32.8,
-   "carb": 91.2,
-   "salt": 6.7,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -14254,22 +13515,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902881056915",
-   "name": "明星 麺神 昆布水つけ麺 地鶏だし醤油味 112g(90g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13756/",
-   "basis": "1食 (112g) 当たり",
-   "servingAmount": 112,
-   "servingUnit": "g",
-   "energyKcal": 397,
-   "protein": 10.0,
-   "fat": 7.7,
-   "carb": 71.8,
-   "salt": 5.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "4902881056892",
    "name": "明星 麺神 濃厚味噌 115g(90g)",
    "maker": "明星食品",
@@ -14299,22 +13544,6 @@
    "fat": 8.1,
    "carb": 72.3,
    "salt": 6.3,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902881408806",
-   "name": "明星 ＮＥＯ油そば 己巳(つちのとみ)監修トリュフ香る鶏油そば 164g(130g)",
-   "maker": "明星食品",
-   "category": "noodle",
-   "url": "https://www.myojofoods.co.jp/products/items/13939/",
-   "basis": "1食 (164g) 当たり",
-   "servingAmount": 164,
-   "servingUnit": "g",
-   "energyKcal": 770,
-   "protein": 11.4,
-   "fat": 36.3,
-   "carb": 99.3,
-   "salt": 6.9,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -19329,20 +18558,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-daiichipan-75d26e18",
-   "name": "マホイップのいちごジャム&ホイップパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 189,
-   "protein": 3.9,
-   "fat": 4.5,
-   "carb": 33.3,
-   "salt": 0.5,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-daiichipan-f2ebe197",
    "name": "ミニクロワッサン クリーム8個入",
    "maker": "第一屋製パン",
@@ -19368,20 +18583,6 @@
    "fat": 2.1,
    "carb": 10.7,
    "salt": 0.1,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-daiichipan-5ed9086f",
-   "name": "メガライチュウXのWクリームパン",
-   "maker": "第一屋製パン",
-   "category": "bread",
-   "url": "https://www.daiichipan.co.jp/products/nutrient/",
-   "basis": "1個当たり",
-   "energyKcal": 222,
-   "protein": 4.2,
-   "fat": 7.9,
-   "carb": 33.8,
-   "salt": 0.4,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -20214,6 +19415,261 @@
    "name": "紅茶チョコラ",
    "maker": "第一屋製パン",
    "reason": "公式の栄養成分一覧に載らなくなった（2026-12-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "ペヤング ビタミンちくわのチリソース味やきそば 122g",
+   "maker": "まるか食品",
+   "reason": "公式の商品ページがなくなった（ない番号のページと同じ HTTP 500 を返す、2027-01-01確認）ため外した https://www.peyoung.co.jp/products/000229.html"
+  },
+  {
+   "name": "ペヤング ボンゴレ焼うどん 112g",
+   "maker": "まるか食品",
+   "reason": "公式の商品ページがなくなった（ない番号のページと同じ HTTP 500 を返す、2027-01-01確認）ため外した https://www.peyoung.co.jp/products/000222.html"
+  },
+  {
+   "name": "ペヤング 背脂風四川麻婆味やきそば 123g",
+   "maker": "まるか食品",
+   "reason": "公式の商品ページがなくなった（ない番号のページと同じ HTTP 500 を返す、2027-01-01確認）ため外した https://www.peyoung.co.jp/products/000219.html"
+  },
+  {
+   "name": "ペヤング 超大盛やきそばキャベツ2倍 247g",
+   "maker": "まるか食品",
+   "reason": "公式の商品ページがなくなった（ない番号のページと同じ HTTP 500 を返す、2027-01-01確認）ため外した https://www.peyoung.co.jp/products/000220.html"
+  },
+  {
+   "name": "ペヤング 超大盛ペヤリタン 249g",
+   "maker": "まるか食品",
+   "reason": "公式の商品ページがなくなった（ない番号のページと同じ HTTP 500 を返す、2027-01-01確認）ため外した https://www.peyoung.co.jp/products/000199.html"
+  },
+  {
+   "name": "ペヤング 食物繊維たっぷりヌードル 67g",
+   "maker": "まるか食品",
+   "reason": "公式の商品ページがなくなった（ない番号のページと同じ HTTP 500 を返す、2027-01-01確認）ため外した https://www.peyoung.co.jp/products/000207.html"
+  },
+  {
+   "name": "ご当地の一杯 富山 ブラック醤油ラーメン 62g (めん50g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003423/"
+  },
+  {
+   "name": "わかめラーメン 旨辛ユッケジャン味 70g (めん60g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003384/"
+  },
+  {
+   "name": "わかめラーメン 牛骨コムタン味 70g (めん60g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003383/"
+  },
+  {
+   "name": "スーパーカップ1.5倍 あばれ豚骨ラーメン 109g (めん90g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003421/"
+  },
+  {
+   "name": "スーパーカップ1.5倍 北海道 コーン塩バター味ラーメン 103g (めん90g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003386/"
+  },
+  {
+   "name": "スーパーカップ1.5倍 沖縄 島そば 103g (めん90g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003387/"
+  },
+  {
+   "name": "スープはるさめTrip ナッコプセ味 28g",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003420/"
+  },
+  {
+   "name": "スープはるさめプラス 野菜タンメン 22g",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003385/"
+  },
+  {
+   "name": "全国謎めん巡り 川崎アホーメン 91g (めん70g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003417/"
+  },
+  {
+   "name": "麺欲ハンター 濃辛魚介豚骨ラーメン 大盛り 102g (めん80g)",
+   "maker": "エースコック",
+   "reason": "公式の商品ページが「掲載終了」になった（2027-01-01確認）ため外した https://www.acecook.co.jp/products/003388/"
+  },
+  {
+   "name": "サッポロ一番 名店の味 天下一品 京都濃厚鶏白湯 タテビッグ 100g（70g）",
+   "maker": "サンヨー食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.sanyofoods.co.jp/products/11510/"
+  },
+  {
+   "name": "うるおいリング キャラメルナッツ １個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "アンパンマンのミニスナック キャロット ７本入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "フジパンサンド つぶあん＆マーガリン【仙台工場１５周年】 １個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "生こっぺ ちょこ １個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "生こっぺ １個入",
+   "maker": "フジパン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.fujipan.co.jp/product/lineup/index.html"
+  },
+  {
+   "name": "厚ぎりフレンチ 2個入",
+   "maker": "敷島製パン（Pasco）",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.pasconet.co.jp/products/nutrition/"
+  },
+  {
+   "name": "熊本県産和栗のフレンチ 2個入",
+   "maker": "敷島製パン（Pasco）",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.pasconet.co.jp/products/nutrition/"
+  },
+  {
+   "name": "まねきのえきそば きつね [近畿] 83g(65g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/10621/"
+  },
+  {
+   "name": "カップヌードル カレー 感謝の謎肉増量 88g(60g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13861/"
+  },
+  {
+   "name": "カップヌードル シーフードヌードル 感謝のカニカマ増量 76g(60g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13863/"
+  },
+  {
+   "name": "カップヌードル チリトマトヌードル 感謝の謎肉増量 78g(60g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13864/"
+  },
+  {
+   "name": "カップヌードル レモンシーフードヌードル 73g(60g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13836/"
+  },
+  {
+   "name": "カップヌードル 感謝の謎肉増量 80g(65g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13862/"
+  },
+  {
+   "name": "チキンラーメンどんぶり 85g(80g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/8721/"
+  },
+  {
+   "name": "チキンラーメンどんぶり 旨辛チゲ味 90g(80g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13834/"
+  },
+  {
+   "name": "チキンラーメンビッグカップ すきやき味 96g(80g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13835/"
+  },
+  {
+   "name": "チキンラーメン汁なしどんぶり スパイス香るドライカレー味 94g(80g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13741/"
+  },
+  {
+   "name": "日清のどん兵衛 特盛和スパイスカレーきつねうどん 120g(96g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13831/"
+  },
+  {
+   "name": "日清の辛どん兵衛 牛だしそば 94g(66g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13781/"
+  },
+  {
+   "name": "日清の辛どん兵衛 豚だしうどん 94g(66g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/13782/"
+  },
+  {
+   "name": "日清デカうま 旨辛味噌 106g(90g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/11212/"
+  },
+  {
+   "name": "日清麺NIPPON 和歌山特濃豚骨しょうゆ 124g(70g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/11011/"
+  },
+  {
+   "name": "日清麺NIPPON 横浜家系とんこつ醤油ラーメン 119g(70g)",
+   "maker": "日清食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissin.com/jp/product/items/11012/"
+  },
+  {
+   "name": "明星 チャルメラ スタミナ源たれ にんにく醤油焼そば 109g(90g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13846/"
+  },
+  {
+   "name": "明星 チャルメラ 焼肉のたれ辛味家 旨辛醤油焼そば 108g(90g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13847/"
+  },
+  {
+   "name": "明星 チャルメラの逸品 大盛 ワンタン麺 芳醇しお 101g( 80g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13091/"
+  },
+  {
+   "name": "明星 チャルメラの逸品 大盛 ワンタン麺 芳醇しょうゆ 101g( 80g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13090/"
+  },
+  {
+   "name": "明星 一平ちゃん夜店の焼そば やみつき塩だれ味 今だけ！ガーリックマヨネーズ20％増量 131g(100g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13839/"
+  },
+  {
+   "name": "明星 中華三昧 赤坂璃宮 辛涼麺 (カラリャンメン) 127g(90g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13754/"
+  },
+  {
+   "name": "明星 東京デザイン専門学校コラボ 今日もおつ豆さま えだ豆味焼そば 151g(130g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13845/"
+  },
+  {
+   "name": "明星 麺神 昆布水つけ麺 地鶏だし醤油味 112g(90g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13756/"
+  },
+  {
+   "name": "明星 ＮＥＯ油そば 己巳(つちのとみ)監修トリュフ香る鶏油そば 164g(130g)",
+   "maker": "明星食品",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.myojofoods.co.jp/products/items/13939/"
+  },
+  {
+   "name": "マホイップのいちごジャム&ホイップパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
+  },
+  {
+   "name": "メガライチュウXのWクリームパン",
+   "maker": "第一屋製パン",
+   "reason": "公式の栄養成分一覧に載らなくなった（2027-01-01確認）ため外した。期間限定・季節の商品の販売終了とみられる https://www.daiichipan.co.jp/products/nutrient/"
   }
  ]
 }

@@ -3235,12 +3235,12 @@
    "basis": "1個（31g）当たり",
    "servingAmount": 31,
    "servingUnit": "g",
-   "energyKcal": 60,
-   "protein": 2.8,
-   "fat": 3.9,
-   "carb": 3.3,
-   "salt": 0.44,
-   "fetchedAt": "2026-10-12"
+   "energyKcal": 63,
+   "protein": 2.9,
+   "fat": 4.1,
+   "carb": 3.7,
+   "salt": 0.42,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "4901001509218",
@@ -3638,7 +3638,7 @@
    "name": "ポカリスエット ペットボトル 500ml",
    "maker": "大塚製薬",
    "category": "drink",
-   "url": "https://www.otsuka.co.jp/nutraceutical/products/pocarisweat/",
+   "url": "https://www.otsuka.co.jp/products/nutraceutical/pocarisweat/",
    "basis": "100ml",
    "servingAmount": 100,
    "servingUnit": "ml",
