@@ -13450,20 +13450,21 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "4902150122051",
+   "jan": "4902150134696",
    "name": "牛焼肉",
    "maker": "ニッスイ",
    "category": "ingredient",
    "url": "https://www.nissui.co.jp/product/00557.html",
-   "basis": "1缶（85g）当たり",
-   "servingAmount": 85,
+   "basis": "1缶（70g）当たり",
+   "servingAmount": 70,
    "servingUnit": "g",
-   "energyKcal": 129,
-   "protein": 14.0,
-   "fat": 5.0,
-   "carb": 7.1,
-   "salt": 1.2,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 122,
+   "protein": 9.3,
+   "fat": 5.5,
+   "carb": 8.6,
+   "salt": 1.5,
+   "fetchedAt": "2027-01-01",
+   "note": "内容量が85gから70gに変わった（公式ページ 2027-01-01確認）"
   },
   {
    "jan": "4902150374542",
@@ -14119,38 +14120,6 @@
    "fat": 5.0,
    "carb": 14.6,
    "salt": 0.8,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902150133743",
-   "name": "MSC紅鮭ほぐし 50g",
-   "maker": "ニッスイ",
-   "category": "side",
-   "url": "https://www.nissui.co.jp/product/01287.html",
-   "basis": "1袋（50g）当たり",
-   "servingAmount": 50,
-   "servingUnit": "g",
-   "energyKcal": 117,
-   "protein": 13.1,
-   "fat": 6.1,
-   "carb": 2.3,
-   "salt": 1.4,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4902150133736",
-   "name": "MSC鮭ほぐし 50g",
-   "maker": "ニッスイ",
-   "category": "side",
-   "url": "https://www.nissui.co.jp/product/01288.html",
-   "basis": "1袋（50g）当たり",
-   "servingAmount": 50,
-   "servingUnit": "g",
-   "energyKcal": 87,
-   "protein": 10.0,
-   "fat": 4.2,
-   "carb": 2.5,
-   "salt": 1.5,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -18288,13 +18257,13 @@
    "basis": "100g当たり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 509,
-   "protein": 25.3,
-   "fat": 45.2,
-   "carb": 0.5,
-   "salt": 4.7,
-   "fiber": 0.4,
-   "fetchedAt": "2026-10-14"
+   "energyKcal": 508,
+   "protein": 24.6,
+   "fat": 44.9,
+   "carb": 2.7,
+   "salt": 4.2,
+   "fiber": 2.6,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-primaham-0187",
@@ -19256,22 +19225,6 @@
    "fat": 2.0,
    "carb": 10.4,
    "salt": 1.9,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "4970050071755",
-   "name": "お椀で食べる冷やしおでん 183g(固形量82g)",
-   "maker": "一正蒲鉾",
-   "category": "side",
-   "url": "https://www.ichimasa.co.jp/products/products_item.asp?id=1388",
-   "basis": "1袋(183g)当たり",
-   "servingAmount": 183,
-   "servingUnit": "g",
-   "energyKcal": 54,
-   "protein": 2.7,
-   "fat": 1.5,
-   "carb": 7.5,
-   "salt": 1.5,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -21771,23 +21724,6 @@
    "carb": 0.4,
    "salt": 3.0,
    "sodiumMg": 1169,
-   "fetchedAt": "2026-10-14"
-  },
-  {
-   "jan": "maker-marudai-01580",
-   "name": "具のっけ亭 蒸し鶏ほぐし",
-   "maker": "丸大食品",
-   "category": "side",
-   "url": "https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01580",
-   "basis": "100g当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 100,
-   "protein": 21.3,
-   "fat": 1.4,
-   "carb": 0.5,
-   "salt": 1.7,
-   "sodiumMg": 670,
    "fetchedAt": "2026-10-14"
   },
   {
@@ -30628,22 +30564,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-yonekyu-22",
-   "name": "ごちそうフランク236g",
-   "maker": "米久",
-   "category": "ingredient",
-   "url": "https://www.yonekyu.co.jp/product/detail.html?pdid=22",
-   "basis": "100g当たり",
-   "servingAmount": 100,
-   "servingUnit": "g",
-   "energyKcal": 281,
-   "protein": 11.7,
-   "fat": 22.8,
-   "carb": 7.0,
-   "salt": 2.0,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-yonekyu-260",
    "name": "ごちそうフランク398g",
    "maker": "米久",
@@ -34123,6 +34043,31 @@
    "name": "レンジで簡単大きなロールキャベツ",
    "maker": "米久",
    "reason": "公式の商品ページがなくなった（HTTP 404、2026-12-01確認）ため外した https://www.yonekyu.co.jp/product/detail.html?pdid=589"
+  },
+  {
+   "name": "MSC紅鮭ほぐし 50g",
+   "maker": "ニッスイ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissui.co.jp/product/01287.html"
+  },
+  {
+   "name": "MSC鮭ほぐし 50g",
+   "maker": "ニッスイ",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.nissui.co.jp/product/01288.html"
+  },
+  {
+   "name": "お椀で食べる冷やしおでん 183g(固形量82g)",
+   "maker": "一正蒲鉾",
+   "reason": "公式の商品ページがなくなった（「商品情報が見つかりませんでした」の検索ページに移る、2027-01-01確認）ため外した https://www.ichimasa.co.jp/products/products_item.asp?id=1388"
+  },
+  {
+   "name": "具のっけ亭 蒸し鶏ほぐし",
+   "maker": "丸大食品",
+   "reason": "公式の商品ページに商品が載らなくなった（2027-01-01確認）ため外した https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01580"
+  },
+  {
+   "name": "ごちそうフランク236g",
+   "maker": "米久",
+   "reason": "公式の商品ページがなくなった（HTTP 404、2027-01-01確認）ため外した https://www.yonekyu.co.jp/product/detail.html?pdid=22"
   }
  ]
 }

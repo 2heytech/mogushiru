@@ -1,7 +1,7 @@
 {
  "store": "ファミリーマート",
  "site": "https://www.family.co.jp/",
- "fetchedAt": "2026-12-01",
+ "fetchedAt": "2027-01-01",
  "items": [
   {
    "store": "famima",
@@ -16,7 +16,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -31,7 +31,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -46,7 +46,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -61,7 +61,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -76,7 +76,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -91,7 +91,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -106,7 +106,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -121,7 +121,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -136,7 +136,7 @@
     "salt": 0.28
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -151,7 +151,7 @@
     "salt": 0.1
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -166,7 +166,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -181,7 +181,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -196,7 +196,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -211,7 +211,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -226,7 +226,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -241,7 +241,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -256,7 +256,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -271,7 +271,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -286,7 +286,7 @@
     "salt": 0.17
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -301,7 +301,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -316,22 +316,7 @@
     "salt": 0.03
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "0211529",
-   "name": "シャインマスカットフラッペ",
-   "url": "https://www.family.co.jp/goods/cafe/0211529.html",
-   "label": {
-    "energyKcal": 219,
-    "protein": 1.7,
-    "fat": 5.2,
-    "carb": 42.3,
-    "salt": 0.11
-   },
-   "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -346,7 +331,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -361,7 +346,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -376,7 +361,7 @@
     "salt": 0.07
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -391,7 +376,7 @@
     "salt": 0.14
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -406,7 +391,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -421,7 +406,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -436,7 +421,7 @@
     "salt": 0.11
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -451,7 +436,7 @@
     "salt": 0.1
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -466,7 +451,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -481,7 +466,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -496,7 +481,7 @@
     "salt": 0.19
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -511,7 +496,7 @@
     "salt": 0.03
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -526,7 +511,7 @@
     "salt": 0.13
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -541,7 +526,7 @@
     "salt": 0.04
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -556,7 +541,7 @@
     "salt": 0.9
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -571,7 +556,7 @@
     "salt": 0.9
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -586,7 +571,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -601,7 +586,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -616,22 +601,7 @@
     "salt": 1.4
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "0240680",
-   "name": "スライムまん（てりやき味）",
-   "url": "https://www.family.co.jp/goods/chukaman/0240680.html",
-   "label": {
-    "energyKcal": 186.5,
-    "protein": 7.1,
-    "fat": 4.7,
-    "carb": 28.6,
-    "salt": 0.8
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -646,7 +616,7 @@
     "salt": 1.6
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -661,7 +631,7 @@
     "salt": 1.4
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -676,7 +646,7 @@
     "salt": 0.6
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -691,7 +661,7 @@
     "salt": 1.8
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -706,7 +676,7 @@
     "salt": 1.8
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -721,7 +691,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -736,7 +706,7 @@
     "salt": 0.6
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -751,7 +721,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -766,22 +736,7 @@
     "salt": 1.2
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "0252423",
-   "name": "味仙本店監修　台湾ミンチカツ",
-   "url": "https://www.family.co.jp/goods/friedfoods/0252423.html",
-   "label": {
-    "energyKcal": 253.2,
-    "protein": 6.4,
-    "fat": 18.4,
-    "carb": 15.6,
-    "salt": 1.1
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -796,7 +751,7 @@
     "salt": 1.1
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -811,7 +766,7 @@
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -826,7 +781,7 @@
     "salt": 1.9
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -841,7 +796,7 @@
     "salt": 2
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -856,7 +811,7 @@
     "salt": 1.7
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -871,7 +826,7 @@
     "salt": 1.4
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -886,22 +841,22 @@
     "salt": 1.1
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "0255820",
-   "name": "ころじゃが（ハーブソルト味）",
-   "url": "https://www.family.co.jp/goods/friedfoods/0255820.html",
+   "code": "0255844",
+   "name": "ファミマプレミアムチキン",
+   "url": "https://www.family.co.jp/goods/friedfoods/0255844.html",
    "label": {
-    "energyKcal": 250.8,
-    "protein": 2,
-    "fat": 15,
-    "carb": 26.9,
-    "salt": 1.8
+    "energyKcal": 241.9,
+    "protein": 20.7,
+    "fat": 12.4,
+    "carb": 11.9,
+    "salt": 2
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -916,37 +871,22 @@
     "salt": 1.6
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "0256247",
-   "name": "グラタンコロッケ",
-   "url": "https://www.family.co.jp/goods/friedfoods/0256247.html",
+   "code": "0256810",
+   "name": "直火焼ローストチキンレッグ",
+   "url": "https://www.family.co.jp/goods/friedfoods/0256810.html",
    "label": {
-    "energyKcal": 230,
-    "protein": 4.8,
-    "fat": 16.2,
-    "carb": 16.2,
-    "salt": 0.5
+    "energyKcal": 205.4,
+    "protein": 23.4,
+    "fat": 9,
+    "carb": 7.9,
+    "salt": 1.9
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "0256254",
-   "name": "ファミから（麻辣味）",
-   "url": "https://www.family.co.jp/goods/friedfoods/0256254.html",
-   "label": {
-    "energyKcal": 109,
-    "protein": 7,
-    "fat": 6,
-    "carb": 6.8,
-    "salt": 0.8
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -961,7 +901,7 @@
     "salt": 0.004
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -976,7 +916,7 @@
     "salt": 0
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -991,7 +931,7 @@
     "salt": 0.03
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1006,7 +946,7 @@
     "salt": 0.5
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1021,7 +961,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1036,7 +976,7 @@
     "salt": 0.8
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1051,7 +991,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1066,7 +1006,7 @@
     "salt": 1
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1081,7 +1021,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1096,7 +1036,7 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1111,7 +1051,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1126,7 +1066,7 @@
     "salt": 0.2
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1190,6 +1130,36 @@
   },
   {
    "store": "famima",
+   "code": "0411080",
+   "name": "大きなおむすび　高菜明太子マヨネーズ",
+   "url": "https://www.family.co.jp/goods/omusubi/0411080.html",
+   "label": {
+    "energyKcal": 318,
+    "protein": 4.7,
+    "fat": 5.7,
+    "carb": 62.4,
+    "salt": 1.4
+   },
+   "category": "onigiri",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "0411134",
+   "name": "具だくさん！明太子と漬けサーモン",
+   "url": "https://www.family.co.jp/goods/omusubi/0411134.html",
+   "label": {
+    "energyKcal": 196,
+    "protein": 4.5,
+    "fat": 1.7,
+    "carb": 41,
+    "salt": 0.9
+   },
+   "category": "onigiri",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
    "code": "0411189",
    "name": "SPAM®むすび　ツナマヨネーズ",
    "url": "https://www.family.co.jp/goods/omusubi/0411189.html",
@@ -1205,33 +1175,18 @@
   },
   {
    "store": "famima",
-   "code": "0411295",
-   "name": "焦がし醤油たれまぶし飯　国産海苔の佃煮おむすび",
-   "url": "https://www.family.co.jp/goods/omusubi/0411295.html",
+   "code": "0411479",
+   "name": "野沢菜たくあんおむすび",
+   "url": "https://www.family.co.jp/goods/omusubi/0411479.html",
    "label": {
-    "energyKcal": 179,
-    "protein": 3.4,
+    "energyKcal": 169,
+    "protein": 2.4,
     "fat": 1,
-    "carb": 39.4,
-    "salt": 1.1
+    "carb": 38,
+    "salt": 1.3
    },
    "category": "onigiri",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
-   "code": "0411318",
-   "name": "梅（おかか入り）おむすび",
-   "url": "https://www.family.co.jp/goods/omusubi/0411318.html",
-   "label": {
-    "energyKcal": 183,
-    "protein": 2.6,
-    "fat": 1.1,
-    "carb": 40.9,
-    "salt": 1.2
-   },
-   "category": "onigiri",
-   "fetchedAt": "2026-10-11"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1325,36 +1280,6 @@
   },
   {
    "store": "famima",
-   "code": "0411783",
-   "name": "久世福商店監修　だしむすび　本枯節おかかマヨネーズ",
-   "url": "https://www.family.co.jp/goods/omusubi/0411783.html",
-   "label": {
-    "energyKcal": 201,
-    "protein": 3.3,
-    "fat": 2.9,
-    "carb": 40.6,
-    "salt": 0.9
-   },
-   "category": "onigiri",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "0412070",
-   "name": "久世福商店監修　だしむすび　鶏そぼろ",
-   "url": "https://www.family.co.jp/goods/omusubi/0412070.html",
-   "label": {
-    "energyKcal": 189,
-    "protein": 3.9,
-    "fat": 1.4,
-    "carb": 40.4,
-    "salt": 0.7
-   },
-   "category": "onigiri",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
    "code": "0412087",
    "name": "焼おむすび　牛焼肉",
    "url": "https://www.family.co.jp/goods/omusubi/0412087.html",
@@ -1400,21 +1325,6 @@
   },
   {
    "store": "famima",
-   "code": "0415804",
-   "name": "【長野県・山梨県】なす味噌おむすび",
-   "url": "https://www.family.co.jp/goods/omusubi/0415804.html",
-   "label": {
-    "energyKcal": 199,
-    "protein": 3.2,
-    "fat": 2,
-    "carb": 42.6,
-    "salt": 1.1
-   },
-   "category": "onigiri",
-   "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
    "code": "0510011",
    "name": "手巻寿司　納豆",
    "url": "https://www.family.co.jp/goods/sushi/0510011.html",
@@ -1430,18 +1340,33 @@
   },
   {
    "store": "famima",
-   "code": "0510547",
-   "name": "生ハム寿司",
-   "url": "https://www.family.co.jp/goods/sushi/0510547.html",
+   "code": "0510110",
+   "name": "手巻寿司　サーモン（青まぜ）",
+   "url": "https://www.family.co.jp/goods/sushi/0510110.html",
    "label": {
-    "energyKcal": 225,
-    "protein": 5.4,
-    "fat": 4.8,
-    "carb": 40.2,
-    "salt": 1.8
+    "energyKcal": 168,
+    "protein": 3.6,
+    "fat": 1.8,
+    "carb": 34.5,
+    "salt": 1.4
    },
    "category": "bento",
-   "fetchedAt": "2026-11-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "0510370",
+   "name": "炙り焼ベーコン寿司",
+   "url": "https://www.family.co.jp/goods/sushi/0510370.html",
+   "label": {
+    "energyKcal": 231,
+    "protein": 5.4,
+    "fat": 6.7,
+    "carb": 37.7,
+    "salt": 1.6
+   },
+   "category": "bento",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1472,6 +1397,21 @@
    },
    "category": "bento",
    "fetchedAt": "2026-12-01"
+  },
+  {
+   "store": "famima",
+   "code": "0514644",
+   "name": "こだわり納豆の納豆細巻寿司",
+   "url": "https://www.family.co.jp/goods/sushi/0514644.html",
+   "label": {
+    "energyKcal": 407,
+    "protein": 12.8,
+    "fat": 5,
+    "carb": 79.7,
+    "salt": 3.5
+   },
+   "category": "bento",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1565,21 +1505,6 @@
   },
   {
    "store": "famima",
-   "code": "0614009",
-   "name": "【関東の一部】炙り焼き鳥丼（むねもも）麦飯",
-   "url": "https://www.family.co.jp/goods/obento/0614009.html",
-   "label": {
-    "energyKcal": 449,
-    "protein": 25.9,
-    "fat": 5,
-    "carb": 76.6,
-    "salt": 4
-   },
-   "category": "bento",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
    "code": "0614146",
    "name": "鶏のうまみ！鶏そぼろ弁当",
    "url": "https://www.family.co.jp/goods/obento/0614146.html",
@@ -1599,14 +1524,14 @@
    "name": "特製ダレの炙り焼牛カルビ重",
    "url": "https://www.family.co.jp/goods/obento/0614207.html",
    "label": {
-    "energyKcal": 702,
-    "protein": 19.6,
-    "fat": 21.7,
-    "carb": 107.3,
-    "salt": 2.8
+    "energyKcal": 694,
+    "protein": 16.1,
+    "fat": 21.9,
+    "carb": 108.4,
+    "salt": 2.9
    },
    "category": "bento",
-   "fetchedAt": "2026-10-11"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1655,18 +1580,18 @@
   },
   {
    "store": "famima",
-   "code": "0730013",
-   "name": "【関東】バジル香る！ガパオライス（麦入りごはん）",
-   "url": "https://www.family.co.jp/goods/obento/0730013.html",
+   "code": "0730044",
+   "name": "旨辛豚ニラあんかけごはん",
+   "url": "https://www.family.co.jp/goods/obento/0730044.html",
    "label": {
-    "energyKcal": 497,
-    "protein": 14.1,
-    "fat": 15.1,
-    "carb": 78,
-    "salt": 3.4
+    "energyKcal": 466,
+    "protein": 13,
+    "fat": 12.1,
+    "carb": 76.9,
+    "salt": 3.6
    },
    "category": "bento",
-   "fetchedAt": "2026-10-11"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1805,63 +1730,48 @@
   },
   {
    "store": "famima",
-   "code": "0810081",
-   "name": "【関東の一部】武蔵野風冷しつけ汁肉うどん",
-   "url": "https://www.family.co.jp/goods/noodle/0810081.html",
+   "code": "0810173",
+   "name": "【関東・東海・関西】北海道産そば粉のざるそば",
+   "url": "https://www.family.co.jp/goods/noodle/0810173.html",
    "label": {
-    "energyKcal": 466,
-    "protein": 13.7,
-    "fat": 10.1,
-    "carb": 81.6,
-    "salt": 5
+    "energyKcal": 317,
+    "protein": 15.2,
+    "fat": 2.2,
+    "carb": 60.6,
+    "salt": 2.7
    },
    "category": "noodle",
-   "fetchedAt": "2026-10-11"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "0810104",
-   "name": "【関東】横浜家系豚骨醤油ラーメン",
-   "url": "https://www.family.co.jp/goods/noodle/0810104.html",
+   "code": "0810180",
+   "name": "【関東・東海・関西】北海道産そば粉の冷しとろろそば",
+   "url": "https://www.family.co.jp/goods/noodle/0810180.html",
    "label": {
-    "energyKcal": 476,
-    "protein": 22.6,
-    "fat": 17.6,
-    "carb": 58.2,
-    "salt": 6.8
-   },
-   "category": "noodle",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
-   "code": "0810234",
-   "name": "石臼挽きそば粉の冷しとろろそば",
-   "url": "https://www.family.co.jp/goods/noodle/0810234.html",
-   "label": {
-    "energyKcal": 328,
-    "protein": 15.9,
-    "fat": 1.9,
-    "carb": 63.4,
+    "energyKcal": 311,
+    "protein": 14,
+    "fat": 2.5,
+    "carb": 59.7,
     "salt": 2.5
    },
    "category": "noodle",
-   "fetchedAt": "2026-10-11"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "0810272",
-   "name": "お手軽！冷しぶっかけそば",
-   "url": "https://www.family.co.jp/goods/noodle/0810272.html",
+   "code": "0810197",
+   "name": "【関東・東海・関西】北海道産そば粉のお手軽！冷しぶっかけそば",
+   "url": "https://www.family.co.jp/goods/noodle/0810197.html",
    "label": {
-    "energyKcal": 223,
-    "protein": 10.8,
+    "energyKcal": 220,
+    "protein": 9.6,
     "fat": 3.8,
-    "carb": 37.8,
-    "salt": 2.9
+    "carb": 38,
+    "salt": 2.7
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1880,48 +1790,18 @@
   },
   {
    "store": "famima",
-   "code": "0812283",
-   "name": "こだわりだしのかき揚げうどん",
-   "url": "https://www.family.co.jp/goods/noodle/0812283.html",
+   "code": "0812153",
+   "name": "北海道仕込みの4種味噌　味噌ラーメン",
+   "url": "https://www.family.co.jp/goods/noodle/0812153.html",
    "label": {
-    "energyKcal": 505,
-    "protein": 13.3,
-    "fat": 14.3,
-    "carb": 82.6,
-    "salt": 5.1
+    "energyKcal": 504,
+    "protein": 21.5,
+    "fat": 14.5,
+    "carb": 73.3,
+    "salt": 6.6
    },
    "category": "noodle",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
-   "code": "0812320",
-   "name": "【関東・九州】まろやかなクリームで味わう　明太クリームうどん",
-   "url": "https://www.family.co.jp/goods/noodle/0812320.html",
-   "label": {
-    "energyKcal": 436,
-    "protein": 13.2,
-    "fat": 11.3,
-    "carb": 71.4,
-    "salt": 3.7
-   },
-   "category": "noodle",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
-   "code": "0812542",
-   "name": "大盛　辛みそまぜそば",
-   "url": "https://www.family.co.jp/goods/noodle/0812542.html",
-   "label": {
-    "energyKcal": 629,
-    "protein": 22,
-    "fat": 17.5,
-    "carb": 98.8,
-    "salt": 5.3
-   },
-   "category": "noodle",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -1934,21 +1814,6 @@
     "fat": 14.9,
     "carb": 44.1,
     "salt": 4
-   },
-   "category": "noodle",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "0813228",
-   "name": "増量　北海道仕込みの4種味噌　味噌ラーメン",
-   "url": "https://www.family.co.jp/goods/noodle/0813228.html",
-   "label": {
-    "energyKcal": 500,
-    "protein": 20.6,
-    "fat": 14.4,
-    "carb": 74.7,
-    "salt": 6.8
    },
    "category": "noodle",
    "fetchedAt": "2026-12-01"
@@ -1970,21 +1835,6 @@
   },
   {
    "store": "famima",
-   "code": "0820363",
-   "name": "ファミマ・ザ・ミートソース",
-   "url": "https://www.family.co.jp/goods/pasta/0820363.html",
-   "label": {
-    "energyKcal": 464,
-    "protein": 18.3,
-    "fat": 14.9,
-    "carb": 66.5,
-    "salt": 3.5
-   },
-   "category": "noodle",
-   "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
    "code": "0820448",
    "name": "きのことベーコンの醤油パスタ",
    "url": "https://www.family.co.jp/goods/pasta/0820448.html",
@@ -1997,6 +1847,36 @@
    },
    "category": "noodle",
    "fetchedAt": "2026-12-01"
+  },
+  {
+   "store": "famima",
+   "code": "0820509",
+   "name": "大盛　濃い濃いベーコンナポリタン",
+   "url": "https://www.family.co.jp/goods/pasta/0820509.html",
+   "label": {
+    "energyKcal": 624,
+    "protein": 16.6,
+    "fat": 24,
+    "carb": 87.8,
+    "salt": 4.1
+   },
+   "category": "noodle",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "0820516",
+   "name": "ベーコンとブロッコリーのペペロンチーノ",
+   "url": "https://www.family.co.jp/goods/pasta/0820516.html",
+   "label": {
+    "energyKcal": 461,
+    "protein": 15.3,
+    "fat": 18,
+    "carb": 62,
+    "salt": 3.7
+   },
+   "category": "noodle",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2015,18 +1895,18 @@
   },
   {
    "store": "famima",
-   "code": "0821629",
-   "name": "増量　大盛　明太子スパゲティ",
-   "url": "https://www.family.co.jp/goods/pasta/0821629.html",
+   "code": "0821582",
+   "name": "大盛　明太子スパゲティ",
+   "url": "https://www.family.co.jp/goods/pasta/0821582.html",
    "label": {
-    "energyKcal": 671,
-    "protein": 24.2,
-    "fat": 22.9,
-    "carb": 95.1,
-    "salt": 6
+    "energyKcal": 641,
+    "protein": 23.8,
+    "fat": 18.9,
+    "carb": 97,
+    "salt": 7.1
    },
    "category": "noodle",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2060,21 +1940,6 @@
   },
   {
    "store": "famima",
-   "code": "0823012",
-   "name": "【関東の一部】甘いタレがからむ　大盛牛すき風焼うどん",
-   "url": "https://www.family.co.jp/goods/noodle/0823012.html",
-   "label": {
-    "energyKcal": 647,
-    "protein": 22.2,
-    "fat": 14,
-    "carb": 110,
-    "salt": 5.6
-   },
-   "category": "noodle",
-   "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
    "code": "0823180",
    "name": "大盛　ねぎ盛り塩焼そば",
    "url": "https://www.family.co.jp/goods/noodle/0823180.html",
@@ -2105,21 +1970,6 @@
   },
   {
    "store": "famima",
-   "code": "0823333",
-   "name": "もっちり食感の醤油焼うどん",
-   "url": "https://www.family.co.jp/goods/noodle/0823333.html",
-   "label": {
-    "energyKcal": 411,
-    "protein": 15.8,
-    "fat": 7.7,
-    "carb": 71.4,
-    "salt": 4.5
-   },
-   "category": "noodle",
-   "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
    "code": "0823340",
    "name": "生パスタ　濃い濃いカルボナーラ",
    "url": "https://www.family.co.jp/goods/pasta/0823340.html",
@@ -2135,18 +1985,18 @@
   },
   {
    "store": "famima",
-   "code": "0823364",
-   "name": "麺のコシが決め手！ソース焼そば",
-   "url": "https://www.family.co.jp/goods/noodle/0823364.html",
+   "code": "0825245",
+   "name": "【関東の一部・東海の一部・北陸】大盛　富士宮やきそば",
+   "url": "https://www.family.co.jp/goods/noodle/0825245.html",
    "label": {
-    "energyKcal": 513,
-    "protein": 14.4,
-    "fat": 13.1,
-    "carb": 86.6,
-    "salt": 6.1
+    "energyKcal": 709,
+    "protein": 20.7,
+    "fat": 20.7,
+    "carb": 112.5,
+    "salt": 6.8
    },
    "category": "noodle",
-   "fetchedAt": "2026-10-11"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2192,21 +2042,6 @@
    },
    "category": "sandwich",
    "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
-   "code": "0910590",
-   "name": "5種のフルーツミックスサンド",
-   "url": "https://www.family.co.jp/goods/sandwich/0910590.html",
-   "label": {
-    "energyKcal": 239,
-    "protein": 4.3,
-    "fat": 10.9,
-    "carb": 31.6,
-    "salt": 0.5
-   },
-   "category": "sandwich",
-   "fetchedAt": "2026-11-01"
   },
   {
    "store": "famima",
@@ -2270,51 +2105,6 @@
   },
   {
    "store": "famima",
-   "code": "0920070",
-   "name": "トルティーヤ　ローストチキンとハムチーズ",
-   "url": "https://www.family.co.jp/goods/sandwich/0920070.html",
-   "label": {
-    "energyKcal": 338,
-    "protein": 12.8,
-    "fat": 14.3,
-    "carb": 41.1,
-    "salt": 2.3
-   },
-   "category": "sandwich",
-   "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
-   "code": "0920087",
-   "name": "たんぱく質が摂れる！サラダチキンロール",
-   "url": "https://www.family.co.jp/goods/sandwich/0920087.html",
-   "label": {
-    "energyKcal": 311,
-    "protein": 25.4,
-    "fat": 11.1,
-    "carb": 30.1,
-    "salt": 2.2
-   },
-   "category": "sandwich",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "0920131",
-   "name": "石窯パリジャン2種ハム&マスカルポーネ",
-   "url": "https://www.family.co.jp/goods/sandwich/0920131.html",
-   "label": {
-    "energyKcal": 247,
-    "protein": 10.3,
-    "fat": 7.6,
-    "carb": 35.2,
-    "salt": 1.7
-   },
-   "category": "sandwich",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
    "code": "0920223",
    "name": "石窯パリジャンサンド（ハム&チーズ）",
    "url": "https://www.family.co.jp/goods/sandwich/0920223.html",
@@ -2330,33 +2120,18 @@
   },
   {
    "store": "famima",
-   "code": "0920407",
-   "name": "グラタンコロッケバーガー",
-   "url": "https://www.family.co.jp/goods/sandwich/0920407.html",
+   "code": "0920391",
+   "name": "【関東・東海・関西】根菜チキンのサラダラップ",
+   "url": "https://www.family.co.jp/goods/sandwich/0920391.html",
    "label": {
-    "energyKcal": 403,
-    "protein": 7.9,
-    "fat": 22.8,
-    "carb": 42.6,
-    "salt": 2.4
+    "energyKcal": 292,
+    "protein": 7.5,
+    "fat": 19.1,
+    "carb": 24,
+    "salt": 1.6
    },
    "category": "sandwich",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "1022254",
-   "name": "【関東・東海】生姜香る具だくさん中華スープ",
-   "url": "https://www.family.co.jp/goods/deli/1022254.html",
-   "label": {
-    "energyKcal": 119,
-    "protein": 9.3,
-    "fat": 3.9,
-    "carb": 13.5,
-    "salt": 3.6
-   },
-   "category": "side",
-   "fetchedAt": "2026-11-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2387,6 +2162,21 @@
    },
    "category": "side",
    "fetchedAt": "2026-12-01"
+  },
+  {
+   "store": "famima",
+   "code": "1022391",
+   "name": "ふんわりつくねの和風スープ",
+   "url": "https://www.family.co.jp/goods/deli/1022391.html",
+   "label": {
+    "energyKcal": 192,
+    "protein": 11.6,
+    "fat": 7.9,
+    "carb": 19.8,
+    "salt": 3.1
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2465,6 +2255,21 @@
   },
   {
    "store": "famima",
+   "code": "1032642",
+   "name": "ボロネーゼラザニア",
+   "url": "https://www.family.co.jp/goods/deli/1032642.html",
+   "label": {
+    "energyKcal": 293,
+    "protein": 13.9,
+    "fat": 12.5,
+    "carb": 31.9,
+    "salt": 2.6
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
    "code": "1130034",
    "name": "混ぜて食べる！ネバネバサラダ（ゆずぽん酢）",
    "url": "https://www.family.co.jp/goods/sidedishes/1130034.html",
@@ -2495,21 +2300,6 @@
   },
   {
    "store": "famima",
-   "code": "1130058",
-   "name": "ふんわりオムレツ野菜とトマトのソース",
-   "url": "https://www.family.co.jp/goods/sidedishes/1130058.html",
-   "label": {
-    "energyKcal": 184,
-    "protein": 6.3,
-    "fat": 13.1,
-    "carb": 10.4,
-    "salt": 1.3
-   },
-   "category": "side",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
    "code": "1130072",
    "name": "食物繊維3.1g　シャキシャキ根菜サラダ",
    "url": "https://www.family.co.jp/goods/sidedishes/1130072.html",
@@ -2525,6 +2315,36 @@
   },
   {
    "store": "famima",
+   "code": "1130157",
+   "name": "海老とイカの明太子スパゲティサラダ",
+   "url": "https://www.family.co.jp/goods/sidedishes/1130157.html",
+   "label": {
+    "energyKcal": 214,
+    "protein": 7.4,
+    "fat": 10.8,
+    "carb": 22.4,
+    "salt": 2.1
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "1130201",
+   "name": "ごま油塩だれの豚タン",
+   "url": "https://www.family.co.jp/goods/sidedishes/1130201.html",
+   "label": {
+    "energyKcal": 82,
+    "protein": 5.9,
+    "fat": 5.5,
+    "carb": 2.3,
+    "salt": 1.2
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
    "code": "1132441",
    "name": "チキン&たまご&ブロッコリーサラダ",
    "url": "https://www.family.co.jp/goods/sidedishes/1132441.html",
@@ -2537,36 +2357,6 @@
    },
    "category": "side",
    "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "1132533",
-   "name": "特製ダレの味付けたまご",
-   "url": "https://www.family.co.jp/goods/sidedishes/1132533.html",
-   "label": {
-    "energyKcal": 181,
-    "protein": 13.6,
-    "fat": 13.2,
-    "carb": 2.1,
-    "salt": 2.2
-   },
-   "category": "side",
-   "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
-   "code": "1132571",
-   "name": "【関東】海老とイカの明太子スパゲティサラダ",
-   "url": "https://www.family.co.jp/goods/sidedishes/1132571.html",
-   "label": {
-    "energyKcal": 218,
-    "protein": 7.7,
-    "fat": 11,
-    "carb": 22.9,
-    "salt": 1.9
-   },
-   "category": "side",
-   "fetchedAt": "2026-10-11"
   },
   {
    "store": "famima",
@@ -2660,36 +2450,6 @@
   },
   {
    "store": "famima",
-   "code": "1160840",
-   "name": "こだわり肉シュウマイ",
-   "url": "https://www.family.co.jp/goods/sidedishes/1160840.html",
-   "label": {
-    "energyKcal": 379,
-    "protein": 15,
-    "fat": 24,
-    "carb": 26.6,
-    "salt": 2.2
-   },
-   "category": "side",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
-   "code": "1160925",
-   "name": "揚げ出し豆腐",
-   "url": "https://www.family.co.jp/goods/sidedishes/1160925.html",
-   "label": {
-    "energyKcal": 232,
-    "protein": 12.5,
-    "fat": 14.4,
-    "carb": 13.9,
-    "salt": 1.5
-   },
-   "category": "side",
-   "fetchedAt": "2026-11-01"
-  },
-  {
-   "store": "famima",
    "code": "1161076",
    "name": "牛肉の旨みとごま油香る　旨甘チャプチェ",
    "url": "https://www.family.co.jp/goods/sidedishes/1161076.html",
@@ -2705,18 +2465,18 @@
   },
   {
    "store": "famima",
-   "code": "1170627",
-   "name": "ゴーヤーと野菜チャンプルー",
-   "url": "https://www.family.co.jp/goods/sidedishes/1170627.html",
+   "code": "1171136",
+   "name": "お肉たっぷり肉豆腐",
+   "url": "https://www.family.co.jp/goods/sidedishes/1171136.html",
    "label": {
-    "energyKcal": 242,
-    "protein": 8.6,
-    "fat": 17.1,
-    "carb": 14.5,
-    "salt": 2.5
+    "energyKcal": 197,
+    "protein": 12.2,
+    "fat": 11.4,
+    "carb": 12.2,
+    "salt": 1.7
    },
    "category": "side",
-   "fetchedAt": "2026-10-11"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2750,21 +2510,6 @@
   },
   {
    "store": "famima",
-   "code": "1211023",
-   "name": "野菜スティック（味噌マヨ）",
-   "url": "https://www.family.co.jp/goods/salad/1211023.html",
-   "label": {
-    "energyKcal": 133,
-    "protein": 1.5,
-    "fat": 11.3,
-    "carb": 7,
-    "salt": 1.1
-   },
-   "category": "side",
-   "fetchedAt": "2026-10-11"
-  },
-  {
-   "store": "famima",
    "code": "1212471",
    "name": "パリパリ麺サラダ",
    "url": "https://www.family.co.jp/goods/salad/1212471.html",
@@ -2795,21 +2540,6 @@
   },
   {
    "store": "famima",
-   "code": "1212594",
-   "name": "コーンと枝豆のサラダ",
-   "url": "https://www.family.co.jp/goods/salad/1212594.html",
-   "label": {
-    "energyKcal": 65,
-    "protein": 4.6,
-    "fat": 2.5,
-    "carb": 7.3,
-    "salt": 0.2
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
    "code": "1212648",
    "name": "3種のネバネバサラダ",
    "url": "https://www.family.co.jp/goods/salad/1212648.html",
@@ -2822,6 +2552,21 @@
    },
    "category": "side",
    "fetchedAt": "2026-12-01"
+  },
+  {
+   "store": "famima",
+   "code": "1212686",
+   "name": "白菜と大根のさっぱり酢サラダ",
+   "url": "https://www.family.co.jp/goods/salad/1212686.html",
+   "label": {
+    "energyKcal": 37,
+    "protein": 1.8,
+    "fat": 2.2,
+    "carb": 3.2,
+    "salt": 1.4
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2855,48 +2600,93 @@
   },
   {
    "store": "famima",
-   "code": "1222371",
-   "name": "甘辛唐揚げマヨパスタサラダ",
-   "url": "https://www.family.co.jp/goods/salad/1222371.html",
+   "code": "1222432",
+   "name": "明太子パスタサラダ",
+   "url": "https://www.family.co.jp/goods/salad/1222432.html",
    "label": {
-    "energyKcal": 305,
-    "protein": 11.7,
-    "fat": 12.9,
-    "carb": 36.4,
-    "salt": 2.9
+    "energyKcal": 243,
+    "protein": 10.1,
+    "fat": 9.2,
+    "carb": 31.1,
+    "salt": 3.3
    },
    "category": "side",
-   "fetchedAt": "2026-11-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "1222418",
-   "name": "トマトドレで食べる！ベーコンのパスタサラダ",
-   "url": "https://www.family.co.jp/goods/salad/1222418.html",
+   "code": "n-【東京都の一部・神奈川県の一部】スパイス香る国産鶏むね肉のチリコンカンサンド",
+   "name": "【東京都の一部・神奈川県の一部】スパイス香る国産鶏むね肉のチリコンカンサンド",
+   "url": "https://www.family.co.jp/goods/safety/goods040.html",
    "label": {
-    "energyKcal": 194,
-    "protein": 7.2,
-    "fat": 7.2,
-    "carb": 26.4,
-    "salt": 1.7
+    "energyKcal": 308,
+    "protein": 19.7,
+    "fat": 13.5,
+    "carb": 28.9,
+    "salt": 1.6
    },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "category": "sandwich",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-Ｗペッパーつくね串",
-   "name": "Ｗペッパーつくね串",
-   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "code": "n-【東京都の一部・神奈川県の一部】たんぱく質が摂れる　ケイジャンチキンのラップ",
+   "name": "【東京都の一部・神奈川県の一部】たんぱく質が摂れる　ケイジャンチキンのラップ",
+   "url": "https://www.family.co.jp/goods/safety/goods040.html",
    "label": {
-    "energyKcal": 228,
-    "protein": 13.3,
-    "fat": 12,
-    "carb": 16.9,
+    "energyKcal": 310,
+    "protein": 16.5,
+    "fat": 15,
+    "carb": 28.6,
+    "salt": 1.5
+   },
+   "category": "sandwich",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-【東京都の一部・神奈川県の一部】プロテインミールパック　鶏むね肉とゆで玉子",
+   "name": "【東京都の一部・神奈川県の一部】プロテインミールパック　鶏むね肉とゆで玉子",
+   "url": "https://www.family.co.jp/goods/safety/goods090.html",
+   "label": {
+    "energyKcal": 239,
+    "protein": 21.9,
+    "fat": 9.5,
+    "carb": 17.7,
+    "salt": 1.6
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-【東北・関東】全粒粉サンド　2種のハムとチーズ",
+   "name": "【東北・関東】全粒粉サンド　2種のハムとチーズ",
+   "url": "https://www.family.co.jp/goods/safety/goods040.html",
+   "label": {
+    "energyKcal": 239,
+    "protein": 10.7,
+    "fat": 11.7,
+    "carb": 23.6,
     "salt": 2
    },
+   "category": "sandwich",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-【関東・東海・九州】まろやか黒酢の酸辣湯",
+   "name": "【関東・東海・九州】まろやか黒酢の酸辣湯",
+   "url": "https://www.family.co.jp/goods/safety/goods100.html",
+   "label": {
+    "energyKcal": 149,
+    "protein": 7.4,
+    "fat": 4.3,
+    "carb": 21.5,
+    "salt": 3.3
+   },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2911,7 +2701,7 @@
     "salt": 0.11
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2926,7 +2716,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2941,7 +2731,7 @@
     "salt": 0.14
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2956,7 +2746,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2971,7 +2761,7 @@
     "salt": 0.09
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -2986,7 +2776,7 @@
     "salt": 0.12
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3001,7 +2791,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3016,7 +2806,7 @@
     "salt": 0.03
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3031,7 +2821,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3046,7 +2836,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3061,7 +2851,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3076,7 +2866,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3091,7 +2881,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3106,7 +2896,7 @@
     "salt": 0.01
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3121,7 +2911,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3136,7 +2926,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3151,7 +2941,7 @@
     "salt": 0.18
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3166,7 +2956,7 @@
     "salt": 0.18
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3181,7 +2971,7 @@
     "salt": 0.2
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3196,7 +2986,7 @@
     "salt": 0.12
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3211,7 +3001,22 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-から揚げ巻（マヨネーズ付）",
+   "name": "から揚げ巻（マヨネーズ付）",
+   "url": "https://www.family.co.jp/goods/safety/goods030.html",
+   "label": {
+    "energyKcal": 460,
+    "protein": 10.2,
+    "fat": 10.6,
+    "carb": 81.6,
+    "salt": 3.4
+   },
+   "category": "bento",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3226,7 +3031,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3241,22 +3046,22 @@
     "salt": 0.37
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-クリスピーチキン（麻辣湯味）",
-   "name": "クリスピーチキン（麻辣湯味）",
+   "code": "n-グラタンコロッケ",
+   "name": "グラタンコロッケ",
    "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
    "label": {
-    "energyKcal": 164,
-    "protein": 11.5,
-    "fat": 7.4,
-    "carb": 12.9,
-    "salt": 1.2
+    "energyKcal": 230,
+    "protein": 4.8,
+    "fat": 16.2,
+    "carb": 16.2,
+    "salt": 0.5
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3271,7 +3076,52 @@
     "salt": 0.14
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-ころじゃが（ハーブソルト味）",
+   "name": "ころじゃが（ハーブソルト味）",
+   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "label": {
+    "energyKcal": 250.8,
+    "protein": 2,
+    "fat": 15,
+    "carb": 26.9,
+    "salt": 1.8
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-シャインマスカットフラッペ",
+   "name": "シャインマスカットフラッペ",
+   "url": "https://www.family.co.jp/goods/safety/cafe.html",
+   "label": {
+    "energyKcal": 219,
+    "protein": 1.7,
+    "fat": 5.2,
+    "carb": 42.3,
+    "salt": 0.11
+   },
+   "category": "drink",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-シュウマイ串",
+   "name": "シュウマイ串",
+   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "label": {
+    "energyKcal": 208,
+    "protein": 10.1,
+    "fat": 13.2,
+    "carb": 12.2,
+    "salt": 1.7
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3286,22 +3136,22 @@
     "salt": 0.09
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-スパイス香るタコスまん",
-   "name": "スパイス香るタコスまん",
+   "code": "n-スライムまん（てりやき味）",
+   "name": "スライムまん（てりやき味）",
    "url": "https://www.family.co.jp/goods/safety/chukaman.html",
    "label": {
-    "energyKcal": 200,
-    "protein": 8,
-    "fat": 6.3,
-    "carb": 27.8,
-    "salt": 0.9
+    "energyKcal": 186.5,
+    "protein": 7.1,
+    "fat": 4.7,
+    "carb": 28.6,
+    "salt": 0.8
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3316,7 +3166,7 @@
     "salt": 0.08
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3331,7 +3181,22 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-たんぱく質が摂れる！黒胡椒チキンのサラダ",
+   "name": "たんぱく質が摂れる！黒胡椒チキンのサラダ",
+   "url": "https://www.family.co.jp/goods/safety/goods080.html",
+   "label": {
+    "energyKcal": 160,
+    "protein": 16.1,
+    "fat": 9.2,
+    "carb": 4,
+    "salt": 2
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3346,7 +3211,7 @@
     "salt": 0.2
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3361,7 +3226,37 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-トルティーヤ　テリヤキチキンとハムチーズ",
+   "name": "トルティーヤ　テリヤキチキンとハムチーズ",
+   "url": "https://www.family.co.jp/goods/safety/goods040.html",
+   "label": {
+    "energyKcal": 400,
+    "protein": 13.2,
+    "fat": 21.7,
+    "carb": 39.8,
+    "salt": 2.3
+   },
+   "category": "sandwich",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-ぱくっと寿司　ねぎとろわさび",
+   "name": "ぱくっと寿司　ねぎとろわさび",
+   "url": "https://www.family.co.jp/goods/safety/goods030.html",
+   "label": {
+    "energyKcal": 178,
+    "protein": 4.9,
+    "fat": 2.2,
+    "carb": 35.1,
+    "salt": 1.8
+   },
+   "category": "bento",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3376,7 +3271,7 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3391,7 +3286,37 @@
     "salt": 0.11
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-ファミから（麻辣味）",
+   "name": "ファミから（麻辣味）",
+   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "label": {
+    "energyKcal": 109,
+    "protein": 7,
+    "fat": 6,
+    "carb": 6.8,
+    "salt": 0.8
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-ファミチキ（黒トリュフ味）",
+   "name": "ファミチキ（黒トリュフ味）",
+   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "label": {
+    "energyKcal": 244.5,
+    "protein": 13.2,
+    "fat": 14.2,
+    "carb": 16.1,
+    "salt": 1.7
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3406,7 +3331,7 @@
     "salt": 0.12
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3421,7 +3346,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3436,7 +3361,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3451,7 +3376,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3466,7 +3391,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3481,7 +3406,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3496,7 +3421,7 @@
     "salt": 0.04
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3511,7 +3436,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3526,7 +3451,7 @@
     "salt": 0.02
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3541,7 +3466,22 @@
     "salt": 0
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-ほうれん草クリームのグラタン",
+   "name": "ほうれん草クリームのグラタン",
+   "url": "https://www.family.co.jp/goods/safety/goods100.html",
+   "label": {
+    "energyKcal": 307,
+    "protein": 13.9,
+    "fat": 12.1,
+    "carb": 37.4,
+    "salt": 2.7
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3556,7 +3496,7 @@
     "salt": 0.09
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3571,22 +3511,7 @@
     "salt": 0.27
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "n-リュウジの至高のレシピ　とろたま牛すきまん",
-   "name": "リュウジの至高のレシピ　とろたま牛すきまん",
-   "url": "https://www.family.co.jp/goods/safety/chukaman.html",
-   "label": {
-    "energyKcal": 230,
-    "protein": 7.4,
-    "fat": 7.7,
-    "carb": 32.8,
-    "salt": 1.3
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3601,7 +3526,7 @@
     "salt": 0.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3616,7 +3541,37 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-台湾ルーローまん",
+   "name": "台湾ルーローまん",
+   "url": "https://www.family.co.jp/goods/safety/chukaman.html",
+   "label": {
+    "energyKcal": 221,
+    "protein": 7.6,
+    "fat": 7.8,
+    "carb": 30,
+    "salt": 1.1
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-味仙本店監修　台湾ミンチカツ",
+   "name": "味仙本店監修　台湾ミンチカツ",
+   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "label": {
+    "energyKcal": 253.2,
+    "protein": 6.4,
+    "fat": 18.4,
+    "carb": 15.6,
+    "salt": 1.1
+   },
+   "category": "side",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3631,7 +3586,7 @@
     "salt": 0.4
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3646,7 +3601,22 @@
     "salt": 0.1
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
+  },
+  {
+   "store": "famima",
+   "code": "n-大盛　黒マー油が香る豚骨焼ラーメン",
+   "name": "大盛　黒マー油が香る豚骨焼ラーメン",
+   "url": "https://www.family.co.jp/goods/safety/goods060.html",
+   "label": {
+    "energyKcal": 629,
+    "protein": 21.3,
+    "fat": 24.7,
+    "carb": 84.6,
+    "salt": 6.3
+   },
+   "category": "noodle",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3661,127 +3631,82 @@
     "salt": 0.17
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-森永製菓監修バター香るホットケーキまん",
-   "name": "森永製菓監修バター香るホットケーキまん",
+   "code": "n-森永製菓監修ホットケーキまん（いちご）",
+   "name": "森永製菓監修ホットケーキまん（いちご）",
    "url": "https://www.family.co.jp/goods/safety/chukaman.html",
    "label": {
-    "energyKcal": 179,
-    "protein": 3.1,
-    "fat": 5.3,
-    "carb": 29.8,
-    "salt": 0.3
+    "energyKcal": 182,
+    "protein": 3.7,
+    "fat": 6.2,
+    "carb": 27.8,
+    "salt": 0.2
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-森永製菓監修ホットケーキまん（あんバター）",
-   "name": "森永製菓監修ホットケーキまん（あんバター）",
+   "code": "n-極旨　黒豚まん焦がし醤油",
+   "name": "極旨　黒豚まん焦がし醤油",
    "url": "https://www.family.co.jp/goods/safety/chukaman.html",
    "label": {
-    "energyKcal": 187,
-    "protein": 4.2,
-    "fat": 5.6,
-    "carb": 30,
-    "salt": 0.3
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "n-極旨　黒豚まんカレー",
-   "name": "極旨　黒豚まんカレー",
-   "url": "https://www.family.co.jp/goods/safety/chukaman.html",
-   "label": {
-    "energyKcal": 271,
-    "protein": 9.5,
-    "fat": 9.2,
-    "carb": 37.5,
+    "energyKcal": 274,
+    "protein": 9.2,
+    "fat": 9.1,
+    "carb": 38.7,
     "salt": 1.3
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-極旨　黒豚まんチーズ",
-   "name": "極旨　黒豚まんチーズ",
-   "url": "https://www.family.co.jp/goods/safety/chukaman.html",
+   "code": "n-炙り焼チキンと青菜ごはん（麦入り）",
+   "name": "炙り焼チキンと青菜ごはん（麦入り）",
+   "url": "https://www.family.co.jp/goods/safety/goods020.html",
    "label": {
-    "energyKcal": 267,
-    "protein": 10.3,
-    "fat": 9.6,
-    "carb": 34.9,
-    "salt": 1.4
+    "energyKcal": 511,
+    "protein": 25.3,
+    "fat": 10.8,
+    "carb": 80.3,
+    "salt": 2.7
    },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "category": "bento",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-炭火焼きとり　かわ（タレ）",
-   "name": "炭火焼きとり　かわ（タレ）",
-   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "code": "n-焦がし醤油仕立て焼きとうもろこしとツナのパスタ",
+   "name": "焦がし醤油仕立て焼きとうもろこしとツナのパスタ",
+   "url": "https://www.family.co.jp/goods/safety/goods070.html",
    "label": {
-    "energyKcal": 159,
-    "protein": 5.9,
-    "fat": 13.2,
-    "carb": 4.3,
-    "salt": 0.8
+    "energyKcal": 450,
+    "protein": 18.5,
+    "fat": 12.5,
+    "carb": 67.8,
+    "salt": 3.4
    },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "category": "noodle",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
-   "code": "n-炭火焼きとり　かわ（塩）",
-   "name": "炭火焼きとり　かわ（塩）",
-   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
+   "code": "n-焼おむすび　とうもろこし",
+   "name": "焼おむすび　とうもろこし",
+   "url": "https://www.family.co.jp/goods/safety/goods010.html",
    "label": {
-    "energyKcal": 131,
-    "protein": 5.7,
-    "fat": 11.1,
-    "carb": 2,
-    "salt": 0.9
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "n-炭火焼きとり　もも（タレ）",
-   "name": "炭火焼きとり　もも（タレ）",
-   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
-   "label": {
-    "energyKcal": 76.9,
-    "protein": 7.7,
-    "fat": 4,
-    "carb": 2.5,
+    "energyKcal": 193,
+    "protein": 3.5,
+    "fat": 1.3,
+    "carb": 42.2,
     "salt": 1.3
    },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
-  },
-  {
-   "store": "famima",
-   "code": "n-炭火焼きとり　もも（塩）",
-   "name": "炭火焼きとり　もも（塩）",
-   "url": "https://www.family.co.jp/goods/safety/friedfoods.html",
-   "label": {
-    "energyKcal": 83.2,
-    "protein": 8.1,
-    "fat": 5,
-    "carb": 1.6,
-    "salt": 1.3
-   },
-   "category": "side",
-   "fetchedAt": "2026-12-01"
+   "category": "onigiri",
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3796,7 +3721,7 @@
     "salt": 0.15
    },
    "category": "drink",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   },
   {
    "store": "famima",
@@ -3811,7 +3736,7 @@
     "salt": 0.7
    },
    "category": "side",
-   "fetchedAt": "2026-12-01"
+   "fetchedAt": "2027-01-01"
   }
  ]
 }

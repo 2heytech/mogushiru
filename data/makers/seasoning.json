@@ -7393,13 +7393,13 @@
    "basis": "100gあたり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 73,
+   "energyKcal": 68,
    "protein": 2.2,
-   "fat": 1.3,
+   "fat": 0.8,
    "carb": 14.0,
    "salt": 0.81,
    "fiber": 1.9,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-kikkoman-k451515",
@@ -10251,19 +10251,19 @@
   },
   {
    "jan": "maker-hanamaruki-hanamaruya-tohu",
-   "name": "はなまる屋カップ とうふ 23.2g",
+   "name": "はなまる屋カップ とうふ 22.6g",
    "maker": "ハナマルキ",
    "category": "seasoning",
    "url": "https://www.hanamaruki.co.jp/products/cup_soup/hanamaruya_tohu/",
-   "basis": "1食23.2g当り",
-   "servingAmount": 23.2,
+   "basis": "1食22.6g当り",
+   "servingAmount": 22.6,
    "servingUnit": "g",
-   "energyKcal": 40,
-   "protein": 2.9,
-   "fat": 1.2,
+   "energyKcal": 38,
+   "protein": 2.6,
+   "fat": 1.1,
    "carb": 4.3,
    "salt": 2.3,
-   "fetchedAt": "2026-10-14",
+   "fetchedAt": "2027-01-01",
    "note": "表示は推定値"
   },
   {
@@ -10285,19 +10285,19 @@
   },
   {
    "jan": "maker-hanamaruki-hanamaruya-horenso",
-   "name": "はなまる屋カップ ほうれん草 22.7g",
+   "name": "はなまる屋カップ ほうれん草 22.3g",
    "maker": "ハナマルキ",
    "category": "seasoning",
    "url": "https://www.hanamaruki.co.jp/products/cup_soup/hanamaruya_horenso/",
-   "basis": "1食22.7g当り",
-   "servingAmount": 22.7,
+   "basis": "1食22.3g当り",
+   "servingAmount": 22.3,
    "servingUnit": "g",
-   "energyKcal": 38,
-   "protein": 2.6,
-   "fat": 1.1,
-   "carb": 4.4,
+   "energyKcal": 36,
+   "protein": 2.5,
+   "fat": 1.0,
+   "carb": 4.2,
    "salt": 2.3,
-   "fetchedAt": "2026-10-14",
+   "fetchedAt": "2027-01-01",
    "note": "表示は推定値"
   },
   {
@@ -15550,13 +15550,13 @@
    "basis": "可食部100gあたり",
    "servingAmount": 100,
    "servingUnit": "g",
-   "energyKcal": 26,
+   "energyKcal": 27,
    "protein": 1.0,
-   "fat": 1.7,
+   "fat": 1.8,
    "carb": 1.7,
    "salt": 1.9,
-   "sodiumMg": 752.0,
-   "fetchedAt": "2026-10-14"
+   "sodiumMg": 751.0,
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-mizkan-7319",
@@ -34405,22 +34405,6 @@
    "fetchedAt": "2026-10-14"
   },
   {
-   "jan": "maker-nagatanien-1052",
-   "name": "アンパンマンミニパック 野菜とけこむひき肉カレー 100g（50g×2袋）",
-   "maker": "永谷園",
-   "category": "seasoning",
-   "url": "https://www.nagatanien.co.jp/product/detail/1052/",
-   "basis": "1袋（50g）当たり(推定値)",
-   "servingAmount": 50,
-   "servingUnit": "g",
-   "energyKcal": 36,
-   "protein": 1.8,
-   "fat": 0.6,
-   "carb": 5.7,
-   "salt": 0.7,
-   "fetchedAt": "2026-10-14"
-  },
-  {
    "jan": "maker-nagatanien-125",
    "name": "アンパンマンミニパックカレー ポークあまくち 100g（2袋入）",
    "maker": "永谷園",
@@ -35342,12 +35326,12 @@
    "basis": "1袋（210g）当たり",
    "servingAmount": 210,
    "servingUnit": "g",
-   "energyKcal": 168,
-   "protein": 4.0,
-   "fat": 6.4,
-   "carb": 23.7,
+   "energyKcal": 161,
+   "protein": 4.1,
+   "fat": 5.4,
+   "carb": 23.8,
    "salt": 2.6,
-   "fetchedAt": "2026-10-14"
+   "fetchedAt": "2027-01-01"
   },
   {
    "jan": "maker-nagatanien-127",
@@ -36874,6 +36858,11 @@
    "name": "「鍋キューブ®」 鶏だしコク醤油 7個入 62g",
    "maker": "味の素",
    "reason": "公式の商品ページがなくなった（https://www.ajinomoto.co.jp/products/error/400.html に転送、2026-12-01確認）ため外した https://www.ajinomoto.co.jp/products/detail/?ProductName=nabe_15"
+  },
+  {
+   "name": "アンパンマンミニパック 野菜とけこむひき肉カレー 100g（50g×2袋）",
+   "maker": "永谷園",
+   "reason": "公式の商品ページがなくなった（商品情報のトップに移る、2027-01-01確認）ため外した https://www.nagatanien.co.jp/product/detail/1052/"
   }
  ]
 }
