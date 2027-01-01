@@ -439,6 +439,17 @@ describe('あいまい検索（2026-12）', () => {
     expect(search('ほげほげ')).toEqual([])
   })
 
+  it('名前の途中にしか一致しないときは、見つかった数が多くても、ゆるい読みでほかの種類を足す（「ラメン」で、商品の「キャラめん」のほかに料理のラーメン）', () => {
+    const c = catalog({
+      dishes: new Map([dish('d-ramen', 'ラーメン', 'らーめん')].map((d) => [d.id, d])),
+      products: new Map(['テスト キャラめん A', 'テスト キャラめん B', 'テスト キャラめん C', 'テスト キャラめん D'].map((name, i) => product(`490000000010${i}`, name)).map((p) => [p.jan, p])),
+    })
+    expect(search('ラメン', c).map((s) => s.kind)).toEqual(['dish', 'product'])
+    expect(names('ラメン', 'dish', c)).toEqual(['ラーメン'])
+    // 語の先頭から一致するものがあれば、足さない（「キャラ」で、ゆるい読みの料理を出さない）
+    expect(search('キャラめん', c).map((s) => s.kind)).toEqual(['product'])
+  })
+
   it('店の名前といっしょに入れた言葉が、その店の商品になければ、店の名前を外してさがし、そう知らせる', () => {
     const r = result('セブン サラダチキン', store())
     expect(r.sections.find((s) => s.kind === 'product')?.hits.map((h) => h.card.name)).toEqual(['サラダチキン プレーン'])
